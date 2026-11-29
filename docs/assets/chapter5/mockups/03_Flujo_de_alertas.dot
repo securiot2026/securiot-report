@@ -1,5 +1,63 @@
-digraph G { graph [rankdir=LR,bgcolor="white",pad="0.25",nodesep="0.45",ranksep="0.7"]; node [fontname="Arial",fontsize=13,style="rounded,filled",fillcolor="#eafafa",color="#16bcbc",fontcolor="#172333",margin="0.18,0.12"]; edge [fontname="Arial",color="#177d88",fontsize=11,arrowsize=0.8];   Inicio [label="Acceder a la aplicación",shape=box];
-  Alertas [label="Abrir listado de alertas",shape=box];
-  Seleccion [label="Seleccionar una alerta",shape=box];
-  Detalle [label="Consultar detalle y estado",shape=box];
-  Regreso [label="Regresar al listado",shape=box]; Inicio -> Alertas -> Seleccion -> Detalle -> Regreso; }
+digraph SecurIoT_Alerts {
+  graph [label="UF-03  |  CONSULTA Y ATENCIÓN DE ALERTAS\nConsulta actual + atención planificada (US-09 / US-14)", labelloc=t, fontsize=22, fontname="Arial Bold", fontcolor="#172B4D", bgcolor="#FFFFFF", rankdir=TB, pad="0.4", nodesep="0.34", ranksep="0.47", splines=polyline, compound=true, newrank=true];
+  node [fontname="Arial", fontsize=11.5, shape=box, style="rounded,filled", fillcolor="#EAF5FF", color="#3B82B5", fontcolor="#162E46", penwidth=1.25, margin="0.19,0.13"];
+  edge [fontname="Arial", fontsize=10, color="#516D83", fontcolor="#3E556C", arrowsize=0.72, penwidth=1.2];
+  start [label="Usuario autenticado", shape=oval, fillcolor="#DFF8EA", color="#298458"];
+  origen [label="¿Cómo llega a\nlas alertas?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+  menu [label="Abrir módulo Alertas\ndesde el menú"];
+  aviso [label="Abrir alertas para consultar\nun evento comunicado"];
+  listar [label="Consultar alertas de\nzonas autorizadas"];
+  carga [label="¿Se obtuvo\nel listado?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+  error [label="Mostrar fallo de consulta\nReintentar", fillcolor="#FFF1F0", color="#CD6258"];
+  filtros [label="Aplicar filtros disponibles\nEstado, zona o severidad\n(según interfaz disponible)"];
+  resultados [label="¿Hay alertas que\ncoincidan?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+  empty [label="Estado vacío\nNo se encontraron alertas", fillcolor="#F3F4F6", color="#7B8997"];
+  limpiar [label="Limpiar filtros o modificar\ncriterios de búsqueda"];
+  seleccionar [label="Seleccionar alerta\npriorizando las activas"];
+  detail [label="Revisar detalle\nZona, dispositivo, hora,\nseveridad y estado"];
+  situacion [label="¿Alerta activa\no resuelta?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+  resolved [label="RESUELTA\nConsultar información disponible\ny volver al listado", fillcolor="#E6F9F2", color="#298458"];
+  active [label="ACTIVA\nEvaluar gravedad y contexto", fillcolor="#FFF1F0", color="#CD6258"];
+  requiere [label="¿Requiere\nrespuesta operativa?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+  observar [label="Mantener seguimiento\ny volver al listado"];
+  actuar [label="Ejecutar protocolo de vigilancia\nsegún procedimiento de la sede"];
+  finish [label="Finalizar revisión / regresar al listado", shape=doubleoctagon, fillcolor="#DFF8EA", color="#298458"];
+  subgraph cluster_futuro {
+    label="FUNCIONALIDAD PREVISTA  |  No disponible en la API documentada"; style="rounded,dashed"; color="#B69ACE"; bgcolor="#FBF8FF"; fontname="Arial Bold"; fontsize=12;
+    regresp [label="Registrar nota y responsable\nde la atención (US-09 / US-14)", fillcolor="#F4EFFF", color="#9366B5", style="rounded,filled,dashed"];
+    confirmar [label="¿Registro de respuesta\naceptado?", shape=diamond, style="filled,dashed", fillcolor="#F4EFFF", color="#9366B5"];
+    fallo [label="Conservar información para\nreintento posterior (US-14)", fillcolor="#F4EFFF", color="#9366B5", style="rounded,filled,dashed"];
+    atendida [label="Mostrar atención registrada\ny estado actualizado", fillcolor="#F4EFFF", color="#9366B5", style="rounded,filled,dashed"];
+    regresp -> confirmar [style=dashed];
+    confirmar -> fallo [label="No", style=dashed];
+    fallo -> regresp [style=dashed];
+    confirmar -> atendida [label="Sí", style=dashed];
+  }
+  start -> origen;
+  origen -> menu [label="Desde panel"];
+  origen -> aviso [label="Tras aviso"];
+  menu -> listar;
+  aviso -> listar;
+  listar -> carga;
+  carga -> error [label="No"];
+  error -> listar;
+  carga -> filtros [label="Sí"];
+  filtros -> resultados;
+  resultados -> empty [label="No"];
+  empty -> limpiar;
+  limpiar -> filtros;
+  resultados -> seleccionar [label="Sí"];
+  seleccionar -> detail -> situacion;
+  situacion -> resolved [label="Resuelta"];
+  resolved -> finish;
+  situacion -> active [label="Activa"];
+  active -> requiere;
+  requiere -> observar [label="No"];
+  observar -> finish;
+  requiere -> actuar [label="Sí"];
+  actuar -> finish [label="Flujo actual"];
+  actuar -> regresp [label="Diseño futuro", color="#9366B5", fontcolor="#9366B5", style=dashed];
+  atendida -> finish [style=dashed];
+  nota [label="Línea sólida = navegación y consulta documentadas.\nLínea punteada morada = atención y cierre definidos en User Stories,\npero sin endpoint REST de resolución en la API del sprint documentado.", shape=note, fillcolor="#F5F3EF", color="#A19A90", fontsize=10];
+  finish -> nota [style=invis];
+}

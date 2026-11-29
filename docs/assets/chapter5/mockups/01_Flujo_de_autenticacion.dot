@@ -1,5 +1,77 @@
-digraph G { graph [rankdir=LR,bgcolor="white",pad="0.25",nodesep="0.45",ranksep="0.7"]; node [fontname="Arial",fontsize=13,style="rounded,filled",fillcolor="#eafafa",color="#16bcbc",fontcolor="#172333",margin="0.18,0.12"]; edge [fontname="Arial",color="#177d88",fontsize=11,arrowsize=0.8];   Inicio [label="Abrir aplicación",shape=box];
-  Credenciales [label="Ingresar correo y contraseña",shape=box];
-  Validar [label="¿Credenciales válidas?",shape=diamond];
-  Panel [label="Acceder a la aplicación",shape=box];
-  Error [label="Mostrar error de acceso",shape=box]; Inicio -> Credenciales -> Validar; Validar -> Panel [label="Sí"]; Validar -> Error [label="No"]; Error -> Credenciales; }
+digraph SecurIoT_Auth {
+  graph [label="UF-01  |  AUTENTICACIÓN Y RECUPERACIÓN DE ACCESO\nPropuesta UX alineada a los mockups de SecurIoT", labelloc=t, fontsize=22, fontname="Arial Bold", fontcolor="#172B4D", bgcolor="#FFFFFF", rankdir=TB, pad="0.35", nodesep="0.33", ranksep="0.48", splines=polyline, compound=true, newrank=true];
+  node [fontname="Arial", fontsize=11.5, shape=box, style="rounded,filled", fillcolor="#EAF5FF", color="#3B82B5", fontcolor="#162E46", penwidth=1.25, margin="0.19,0.13"];
+  edge [fontname="Arial", fontsize=10, color="#516D83", fontcolor="#3E556C", arrowsize=0.72, penwidth=1.2];
+  inicio [label="Abrir SecurIoT", shape=oval, fillcolor="#DFF8EA", color="#298458"];
+  vigente [label="¿Sesión\nvigente?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+  tiene [label="¿Tiene\ncuenta?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+  panel [label="Panel principal\nAcceso según permisos", shape=doubleoctagon, fillcolor="#DFF8EA", color="#298458"];
+  inicio -> vigente;
+  vigente -> panel [label="Sí"];
+  vigente -> tiene [label="No"];
+
+  subgraph cluster_registro {
+    label="ALTA DE CUENTA  |  Diseño de pantallas"; labelloc=t; color="#B9D9E9"; style="rounded,dashed"; bgcolor="#F8FCFF"; fontname="Arial Bold"; fontsize=12;
+    registro [label="Abrir Crear cuenta\ne ingresar datos"];
+    regval [label="¿Datos del formulario\nválidos?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+    regerror [label="Mostrar validación\ny corregir campos", fillcolor="#FFF1F0", color="#CD6258"];
+    enviar [label="Solicitar verificación\nde correo"];
+    codigo [label="Introducir código\nrecibido por correo"];
+    codval [label="¿Código válido\ny vigente?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+    coderr [label="Avisar código incorrecto o vencido\nReintentar o reenviar", fillcolor="#FFF1F0", color="#CD6258"];
+    clave [label="Configurar contraseña"];
+    claveval [label="¿Cumple validaciones\nde contraseña?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+    claveerr [label="Mostrar requisitos\ny corregir", fillcolor="#FFF1F0", color="#CD6258"];
+    registrada [label="Confirmación de cuenta\nIr a Iniciar sesión", fillcolor="#E6F9F2", color="#298458"];
+    registro -> regval;
+    regval -> regerror [label="No"];
+    regerror -> registro;
+    regval -> enviar [label="Sí"];
+    enviar -> codigo -> codval;
+    codval -> coderr [label="No"];
+    coderr -> codigo [label="Nuevo intento"];
+    codval -> clave [label="Sí"];
+    clave -> claveval;
+    claveval -> claveerr [label="No"];
+    claveerr -> clave;
+    claveval -> registrada [label="Sí"];
+  }
+  subgraph cluster_login {
+    label="INICIO DE SESIÓN  |  Web y móvil"; labelloc=t; color="#B9D9E9"; style="rounded"; bgcolor="#F8FCFF"; fontname="Arial Bold"; fontsize=12;
+    login [label="Pantalla Iniciar sesión\nCorreo + contraseña"];
+    loginval [label="¿Credenciales correctas\ny usuario activo?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+    error [label="Mensaje de acceso denegado\nConservar correo ingresado", fillcolor="#FFF1F0", color="#CD6258"];
+    elegir [label="¿Reintentar o recuperar\ncontraseña?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+    login -> loginval;
+    loginval -> error [label="No"];
+    error -> elegir;
+    elegir -> login [label="Reintentar"];
+  }
+  subgraph cluster_recuperacion {
+    label="RECUPERACIÓN DE CONTRASEÑA  |  Diseño y API"; labelloc=t; color="#B9D9E9"; style="rounded"; bgcolor="#F8FCFF"; fontname="Arial Bold"; fontsize=12;
+    recuperar [label="Seleccionar Olvidé mi contraseña\ne indicar correo"];
+    solicitud [label="Solicitar enlace de recuperación\ny revisar correo"];
+    enlace [label="¿Enlace válido\ny vigente?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+    vencido [label="Informar enlace inválido o vencido\nSolicitar otro", fillcolor="#FFF1F0", color="#CD6258"];
+    nueva [label="Ingresar nueva contraseña\ny confirmar"];
+    nuevaval [label="¿Contraseña aceptada?", shape=diamond, style=filled, fillcolor="#FFF1CC", color="#C88D25"];
+    nuevaerr [label="Mostrar error y corregir", fillcolor="#FFF1F0", color="#CD6258"];
+    ok [label="Contraseña restablecida\nRegresar al inicio de sesión", fillcolor="#E6F9F2", color="#298458"];
+    recuperar -> solicitud -> enlace;
+    enlace -> vencido [label="No"];
+    vencido -> solicitud;
+    enlace -> nueva [label="Sí"];
+    nueva -> nuevaval;
+    nuevaval -> nuevaerr [label="No"];
+    nuevaerr -> nueva;
+    nuevaval -> ok [label="Sí"];
+  }
+  tiene -> login [label="Sí"];
+  tiene -> registro [label="No"];
+  registrada -> login;
+  loginval -> panel [label="Sí"];
+  elegir -> recuperar [label="Recuperar"];
+  ok -> login;
+  nota [label="Alcance: el alta de cuenta y la verificación se muestran en mockups;\nla API documentada expone login, forgot-password y reset-password.", shape=note, fillcolor="#F5F3EF", color="#A19A90", fontsize=10];
+  panel -> nota [style=invis];
+}
