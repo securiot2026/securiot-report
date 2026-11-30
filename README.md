@@ -5130,6 +5130,135 @@ A partir de la sesión de validación realizada a Julieta Cordero, de 40 años y
 En relación con el diseño visual y la presentación de datos, Julieta destacó la conveniencia de la interfaz con fondo oscuro, remarcando que evita el deslumbramiento visual al transitar por patios y pasillos con poca iluminación. Asimismo, valoró la claridad de las etiquetas y el contraste del indicador rojo para alertas activas, lo que le permitió identificar la severidad del evento de forma instantánea y sin recurrir a códigos o tecnicismos confusos. 
 Frente al escenario de intrusión simulado, la entrevistada manifestó que contar con información contextual previa —zona específica, dispositivo activado y marca horaria exacta— elimina la incertidumbre de acudir a ciegas ante un aviso de garita. Concluyó afirmando que la solución optimiza notablemente su jornada al mitigar las falsas alarmas que provocan traslados innecesarios y erradicar los casi 30 minutos que invierte redactando reportes manuales en cuadernos de novedades.
 
+
+##### Entrevista 2: Samuel Alzamora
+
+| Dato | Información |
+|---|---|
+| **Nombres y apellidos** | Samuel Alzamora |
+| **Edad** |26 años |
+| **Distrito de residencia** |Surco |
+| **Segmento** | Personal de Vigilancia In Situ |
+| **Medio de entrevista** | Google Meet |
+| **Inicio** | 00:00 |
+| **Duración** | 2:41 |
+| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAEAJEeHu53S5hLa3V_4VhMASdrX0z6ZONSXE2kOoupATI?e=mluf2T&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAEAJEeHu53S5hLa3V_4VhMASdrX0z6ZONSXE2kOoupATI?e=mluf2T&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+
+**Evidencia de entrevista**
+
+<p align="center">
+  <img src="docs/assets/chapter6/valid-interviews/validation_alzamora.png" alt="Entrevista_S_Alzamora" width="700"/>
+</p>
+
+**Resumen de la entrevista**
+
+A partir de la sesión de validación realizada a Samuel Alzamora sobre la aplicación móvil de SECURIOT, se evidenció una percepción favorable hacia la propuesta orientada a facilitar la supervisión y la atención de incidentes. El participante señaló que la organización de la información resulta clara y permite identificar qué está ocurriendo de forma sencilla, sin tener que revisar múltiples elementos de manera engorrosa.
+En cuanto a la respuesta ante alertas, Samuel destacó que poder consultar desde el teléfono móvil datos como la zona, la hora y el tipo de incidente responde a su necesidad de contar con mayor información previa antes de desplazarse físicamente al lugar. Asimismo, indicó que la navegación de la aplicación le pareció bastante clara y le permitió ubicar las alertas sin mayor dificultad.
+Como oportunidades de mejora, sugirió resaltar aún más las alertas o elementos de mayor urgencia, hacer las notificaciones visualmente más notorias y lograr que el sistema ayude a distinguir mejor las falsas alarmas, un aspecto que consideró clave en la labor de vigilancia. Finalmente, afirmó que la solución tiene un alto potencial para el personal de vigilancia al brindar información ordenada y mayor contexto para responder, señalando que restaría evaluarla en un entorno real para comprobar su rapidez y confiabilidad en operación.
+
+
+
+##### Entrevista 3: Fabian Oliva
+
+| Dato | Información |
+|---|---|
+| **Nombres y apellidos** | Fabian Oliva |
+| **Edad** |25 años |
+| **Distrito de residencia** |La Molina |
+| **Segmento** | Personal de Vigilancia In Situ |
+| **Medio de entrevista** | Google Meet |
+| **Inicio** | 00:00 |
+| **Duración** | 2:43 |
+| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDw6UWXbFZVSaQ7YU8bn7RSAQ-_xCgerYA47xOMDnKmo5s?e=5Oyai6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDw6UWXbFZVSaQ7YU8bn7RSAQ-_xCgerYA47xOMDnKmo5s?e=5Oyai6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+
+**Evidencia de entrevista**
+
+<p align="center">
+  <img src="docs/assets/chapter6/valid-interviews/validation_oliva.png" alt="Entrevista_F_Oliva" width="700"/>
+</p>
+
+**Resumen de la entrevista**
+
+A partir de la sesión de validación realizada a Fabián sobre la propuesta de SECURIOT, se observó una impresión positiva hacia el enfoque de usar tecnología para no limitarse únicamente a grabar o revisar cámaras, sino detectar posibles incidentes y generar alertas ante situaciones sospechosas en las instalaciones de una empresa. El participante indicó que comprendió claramente el problema que busca resolver la solución y destacó que la información se presenta de forma organizada, con secciones fáciles de identificar y un diseño que ayuda a entender su contenido.
+En cuanto a las funcionalidades y oportunidades de mejora, Fabián señaló que lo más útil de la propuesta es poder consultar alertas y revisar la información de los incidentes desde una plataforma, facilitando que los responsables de seguridad se enteren con mayor rapidez de lo que sucede. Como sugerencias, propuso incluir explicaciones más breves en algunas funciones, añadir una guía breve para usuarios nuevos y dar mayor visibilidad o destaque a las alertas importantes. Finalmente, concluyó que el sistema tiene un buen potencial por la claridad de su propuesta y la utilidad de sus funciones, remarcando la importancia de probarlo en un entorno real para comprobar su confiabilidad.
+
+---
+
+#### Segmento 3: Gerente o Dueño de Pyme Industrial
+
+##### Entrevista 1: Aldair Salas
+
+| Dato | Información |
+|---|---|
+| **Nombres y apellidos** | Aldair Salas |
+| **Edad** | 30 años |
+| **Distrito de residencia** |Barranco |
+| **Segmento** | Gerente o Dueño de Pyme Industrial |
+| **Medio de entrevista** | Google Meet |
+| **Inicio** | 00:00 |
+| **Duración** | 2:28 |
+| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCVlvrfdZ7BT4lKxxpR97mDAQ2CNTOpMTfTDxRu0dRiTA4?e=sx3pd9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCVlvrfdZ7BT4lKxxpR97mDAQ2CNTOpMTfTDxRu0dRiTA4?e=sx3pd9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+
+**Evidencia de entrevista**
+
+<p align="center">
+  <img src="docs/assets/chapter6/valid-interviews/validation_salas.png" alt="Entrevista_A_Salas" width="700"/>
+</p>
+
+**Resumen de la entrevista**
+
+A partir de la sesión de validación realizada a Aldair Salas sobre la propuesta de SECURIOT, se evidenció una valoración positiva hacia la idea de reunir distintas funciones de seguridad en una sola plataforma, señalando que esto facilita la supervisión del negocio frente al problema de tener herramientas separadas. El participante indicó que tanto la landing page como el panel web le resultaron bastante entendibles y le permitieron identificar las secciones principales sin mayor confusión.
+En relación con las funcionalidades, Aldair destacó la importancia de contar con un historial de incidentes para revisar eventos anteriores y mantener un mejor control, especialmente en negocios que almacenan mercadería. Como punto de mejora, sugirió incorporar explicaciones breves en las funciones clave para orientar a quienes utilicen la plataforma por primera vez. Finalmente, consideró que la solución puede aportar valor a un negocio al sincronizar información y facilitar la consulta de eventos de seguridad, subrayando la necesidad de comprobar su funcionamiento en situaciones reales.
+
+##### Entrevista 2: Alonso Muñiz
+
+| Dato | Información |
+|---|---|
+| **Nombres y apellidos** | Alonso Muñiz |
+| **Edad** | 28 años |
+| **Distrito de residencia** |Breña |
+| **Segmento** | Gerente o Dueño de Pyme Industrial |
+| **Medio de entrevista** | Google Meet |
+| **Inicio** | 00:00 |
+| **Duración** | 2:17 |
+| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAs2bjM05RCQ4ddhl0wiOSdAbRo6T0Twq3tmv57Uz8BHHM?e=mz9BN3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAs2bjM05RCQ4ddhl0wiOSdAbRo6T0Twq3tmv57Uz8BHHM?e=mz9BN3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+
+**Evidencia de entrevista**
+
+<p align="center">
+  <img src="docs/assets/chapter6/valid-interviews/validation_muniz.png" alt="Entrevista_A_Muñiz" width="700"/>
+</p>
+
+**Resumen de la entrevista**
+
+A partir de la sesión de validación realizada a Alonso sobre la propuesta de SECURIOT, se evidenció una impresión favorable hacia la solución orientada a mejorar la seguridad empresarial mediante tecnología, permitiendo consultar información sobre posibles incidentes desde una plataforma. El participante señaló que comprendió claramente el problema que busca resolver el proyecto, enfocado en detectar situaciones sospechosas y actuar con mayor rapidez sin depender únicamente de las cámaras de seguridad.
+En cuanto a la usabilidad y funcionalidades, Alonso consideró que la navegación de la aplicación web resulta intuitiva y con secciones bien organizadas, destacando las alertas como la función más útil al permitir conocer cuándo ocurre un incidente y sus detalles sin revisar constantemente las cámaras. Como mejoras, sugirió diferenciar mejor las alertas más importantes frente al resto e incorporar una pequeña guía o indicaciones para usuarios nuevos. Finalmente, afirmó que la propuesta puede aportar valor —especialmente en empresas con almacenes o múltiples zonas por supervisar, remarcando la importancia de validar su funcionamiento en situaciones reales.
+
+##### Entrevista 3: 
+
+| Dato | Información |
+|---|---|
+| **Nombres y apellidos** | Alonso Muñiz |
+| **Edad** | 28 años |
+| **Distrito de residencia** |Breña |
+| **Segmento** | Gerente o Dueño de Pyme Industrial |
+| **Medio de entrevista** | Google Meet |
+| **Inicio** | 00:00 |
+| **Duración** | 2:17 |
+| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+
+**Evidencia de entrevista**
+
+<p align="center">
+  <img src="docs/assets/chapter6/valid-interviews/validation_uribe.png" alt="Entrevista_R_Uribe" width="700"/>
+</p>
+
+**Resumen de la entrevista**
+
+A partir de la sesión de validación realizada a Renzo sobre la propuesta de SECURIOT, se evidenció una impresión favorable hacia el uso de tecnología para mejorar la seguridad y consultar información desde una plataforma centralizada. El participante señaló que comprendió claramente el problema que busca resolver el proyecto, enfocado en detectar posibles incidentes y avisar a los responsables para reaccionar con rapidez sin depender únicamente de las cámaras.
+En cuanto a la usabilidad y funcionalidades, Renzo consideró que la navegación en la aplicación web fue bastante sencilla de entender gracias a secciones bien organizadas, destacando el sistema de alertas como la función más útil al permitir identificar posibles incidentes y conocer en qué zona ocurrieron para apoyar a los encargados de seguridad. Como oportunidades de mejora, sugirió hacer que las alertas más urgentes destaquen más visualmente e incorporar breves explicaciones que ayuden a quienes ingresan por primera vez a comprender todas las funciones. Finalmente, afirmó que la solución puede ser útil especialmente en empresas que necesiten supervisar distintas áreas, remarcando la importancia de probarla en un entorno real para obtener validaciones más certeras.
+
+
 ---
 
 
