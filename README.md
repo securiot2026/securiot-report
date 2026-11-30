@@ -5324,7 +5324,7 @@ Esta sección contiene el video publicado, su guion y la lista de tomas.
 
 ## Video About-the-Team
 
-**Video About-the-Team:** [Ver video en YouTube](https://youtu.be/5TD9vOI6m1M). El video presenta a los integrantes de Centinela Labs y el aporte de cada uno al proyecto SecurIoT.
+**Video About-the-Team:** [https://youtu.be/5TD9vOI6m1M](https://youtu.be/5TD9vOI6m1M). El video presenta a los integrantes de Centinela Labs y el aporte de cada uno al proyecto SecurIoT.
 
 <div style="page-break-after: always;"></div>
 
