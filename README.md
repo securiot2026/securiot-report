@@ -5227,7 +5227,7 @@ La evaluación se basa en los recorridos y las evidencias visuales documentadas 
 
 Esta sección contiene el video publicado, su guion y la lista de tomas.
 
-**Video About-the-Product:** [Ver video en YouTube](https://youtu.be/pE8DRYCYCKA). El video también está incrustado en la sección "Video" de la Landing Page (https://securiot-landing.juan-tech.com).
+**Video About-the-Product:** [https://youtu.be/pE8DRYCYCKA](https://youtu.be/pE8DRYCYCKA). El video también está incrustado en la sección "Video" de la Landing Page (https://securiot-landing.juan-tech.com).
 
 **Duración objetivo:** 3 minutos (180 segundos). **Idioma:** español. **Solo muestra funciones que existen** en los despliegues, con datos de demostración. La pasarela de pago es una simulación y la narración lo dice.
 
