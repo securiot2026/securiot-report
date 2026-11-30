@@ -23,7 +23,7 @@
 <p align="center" style="line-height:1.5;margin:0;font-size:12pt;">&nbsp;</p>
 <p align="center" style="line-height:1.5;margin:0;font-size:12pt;">&nbsp;</p>
 <p align="center" style="line-height:1.5;margin:0;font-size:12pt;">&nbsp;</p>
-<p align="center" style="font-family:Aptos,Calibri,'Helvetica Neue',Arial,sans-serif;font-size:12pt;font-weight:700;line-height:1.5;margin:0;text-align:center;">Período 202620</p>
+<p align="center" style="font-family:Aptos,Calibri,'Helvetica Neue',Arial,sans-serif;font-size:12pt;font-weight:700;line-height:1.5;margin:0;text-align:center;">Noviembre de 2026 · Período 202620</p>
 
 </div>
 
@@ -400,7 +400,11 @@ En los repositorios de código, todos los Pull Requests integrados tienen como a
   - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
+  - [Anexo A. Síntesis estadística de las entrevistas de Needfinding](#anexo-a-síntesis-estadística-de-las-entrevistas-de-needfinding)
+  - [Anexo B. Matriz de trazabilidad: hipótesis, hallazgos y requisitos](#anexo-b-matriz-de-trazabilidad-hipótesis-hallazgos-y-requisitos)
+  - [Anexo C. Riesgos y supuestos pendientes de validación](#anexo-c-riesgos-y-supuestos-pendientes-de-validación)
   - [Anexo D. Individual Member Performance Report](#anexo-d-individual-member-performance-report)
+  - [Anexo E. Videos de Exposiciones](#anexo-e-videos-de-exposiciones)
 
 <div style="page-break-after: always;"></div>
 
@@ -1077,7 +1081,8 @@ Todas las entrevistas fueron realizadas de manera virtual mediante **Google Meet
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 4:23 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1106,6 +1111,7 @@ Finaliza expresando interés en incorporar una solución con visión computariza
 | **Inicio** | 00:00 |
 | **Duración** | 4:20 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1134,6 +1140,7 @@ Finaliza mostrando una postura favorable hacia una solución automatizada con vi
 | **Inicio** | 00:00 |
 | **Duración** | 4:19 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1164,6 +1171,7 @@ Finaliza expresando interés en una plataforma con visión computarizada e IA pa
 | **Inicio** | 00:00 |
 | **Duración** | 3:29 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1192,6 +1200,7 @@ Finaliza mostrando una actitud receptiva hacia la implementación de una aplicac
 | **Inicio** | 00:00 |
 | **Duración** | 4:11 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1216,6 +1225,7 @@ A partir de la entrevista realizada a Christopher Cabán, de 41 años y resident
 | **Inicio** | 00:00 |
 | **Duración** | 4:46 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1250,6 +1260,7 @@ Respecto a SECURIOT, considera que las alertas deben ser rápidas, claras y cont
 | **Inicio** | 00:00 |
 | **Duración** | 13:09 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1278,6 +1289,7 @@ Al evaluar nuevas tecnologías, considera importantes factores como la confiabil
 | **Inicio** | 00:00 |
 | **Duración** | 14:42 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -1306,6 +1318,7 @@ Aldair considera beneficioso disponer de una plataforma que permita visualizar r
 | **Inicio** | 00:00 |
 | **Duración** | 4:57 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F) https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgBbxkOsndgNRaV7xCYUdO-0AbelM7Yy4CNRRWLcTLsXNRI?e=edMZ5F |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -3061,7 +3074,7 @@ La asignación respeta las restricciones de la placa real. El GPIO 12 queda libr
 
 **Figura 5.8.** Circuito del SecurIoT Vision Node en Wokwi. Fuente: elaboración propia.
 
-Los archivos fuente de la simulación se versionan en [`docs/assets/chapter5/iot-device/wokwi/`](docs/assets/chapter5/iot-device/wokwi/): `diagram.json` (componentes y cableado), `ov2640.chip.json` (definición de pines del chip de cámara) y `ov2640.chip.c` (lógica del chip). La simulación se reproduce creando un proyecto ESP32 en Wokwi, reemplazando `diagram.json` y agregando los dos archivos del chip personalizado. Al iniciarla, el monitor serial muestra `OV2640 (placeholder visual de SecurIoT) listo`, lo que confirma que el chip de cámara cargó.
+La simulación utiliza `diagram.json` (componentes y cableado), `ov2640.chip.json` (definición de pines del chip de cámara) y `ov2640.chip.c` (lógica del chip). Para reproducirla se requiere el proyecto ESP32 de Wokwi con estos tres archivos. Al iniciar la simulación, el monitor serial muestra `OV2640 (placeholder visual de SecurIoT) listo` cuando el chip de cámara carga.
 
 Como el chip de cámara no produce imágenes y Wokwi no tiene acceso a la red de la sede, la simulación valida el cableado, el movimiento de los tres servos, los patrones del LED y los tonos del buzzer. El flujo real cámara → Edge → respuesta se valida por separado con el arnés `scripts/run_test_folder.py` del repositorio `securiot-edge-api`, que reproduce frames de prueba contra `POST /frames`.
 
@@ -3600,7 +3613,7 @@ Estas capturas corresponden a ejecución en navegador y no a una instalación An
 
 *Figura. Alertas activas de severidad media asociadas a la zona y al dispositivo de prueba.*
 
-**Video de demostración (navegación del Sprint 1):** [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u202319698_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202319698%5Fupc%5Fedu%5Fpe%2FDocuments%2FNavegacionn%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E329daffe%2Df48c%2D4f32%2D9c0a%2D36be55468514)
+**Video de demostración (navegación del Sprint 1):** [https://upcedupe-my.sharepoint.com/personal/u202319698_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202319698%5Fupc%5Fedu%5Fpe%2FDocuments%2FNavegacionn%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E329daffe%2Df48c%2D4f32%2D9c0a%2D36be55468514](https://upcedupe-my.sharepoint.com/personal/u202319698_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202319698%5Fupc%5Fedu%5Fpe%2FDocuments%2FNavegacionn%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E329daffe%2Df48c%2D4f32%2D9c0a%2D36be55468514)
 
 La grabación tiene una duración de **4 minutos y 16 segundos** y muestra la
 navegación de la Web App en el entorno local: inicio de sesión, consulta de zonas,
@@ -5020,9 +5033,9 @@ Al culminar las actividades de interacción, se formulan las siguientes pregunta
 
 ### 6.3.2. Registro de Entrevistas
 
-En esta sección se presenta el registro de las entrevistas de validación realizadas a los 3 segmentos objetivos de la solución planteada. Para cada participante se incluyen sus datos generales, la evidencia visual de la sesión, el enlace correspondiente a la grabación y un resumen descriptivo de los principales hallazgos obtenidos.
+En esta sección se registran las entrevistas de validación documentadas para los segmentos de administración de seguridad patrimonial y vigilancia in situ. Cada ficha incluye los datos del participante, una captura de la sesión, el enlace a su grabación y un resumen de los hallazgos.
 
-Todas las entrevistas fueron realizadas de manera virtual mediante **Google Meet**. Las grabaciones correspondientes se almacenan en **Google Drive**.
+Las entrevistas se realizaron mediante **Google Meet**. Las fichas enlazan las grabaciones compartidas mediante **OneDrive**.
 
 #### Segmento 1: Administrador de Seguridad Patrimonial
 
@@ -5037,7 +5050,8 @@ Todas las entrevistas fueron realizadas de manera virtual mediante **Google Meet
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 1:58 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCdn_eHAzp0T432Nlt3dXd5ARHuWI9ZaPJNtIBp06Hu3T8?e=YPc21r&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCdn_eHAzp0T432Nlt3dXd5ARHuWI9ZaPJNtIBp06Hu3T8?e=YPc21r&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCdn_eHAzp0T432Nlt3dXd5ARHuWI9ZaPJNtIBp06Hu3T8?e=YPc21r&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCdn_eHAzp0T432Nlt3dXd5ARHuWI9ZaPJNtIBp06Hu3T8?e=YPc21r&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -5063,7 +5077,8 @@ Frente al escenario simulado de apertura imprevista de puerta, la participante e
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 4:04 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDfA5YPkv0yS6KU5JmKJRaaAaBMWtzpAuZNEblXAh_5Jmo?e=lPzz5t&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDfA5YPkv0yS6KU5JmKJRaaAaBMWtzpAuZNEblXAh_5Jmo?e=lPzz5t&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDfA5YPkv0yS6KU5JmKJRaaAaBMWtzpAuZNEblXAh_5Jmo?e=lPzz5t&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDfA5YPkv0yS6KU5JmKJRaaAaBMWtzpAuZNEblXAh_5Jmo?e=lPzz5t&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -5089,7 +5104,8 @@ Frente al flujo de detección y notificación de incidentes, la participante enf
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 3:57 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCRqNhpnRuXTZ6n0u4wVlGuAU8qies24YjyxxgRogGWkVA?e=lNm8cE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCRqNhpnRuXTZ6n0u4wVlGuAU8qies24YjyxxgRogGWkVA?e=lNm8cE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCRqNhpnRuXTZ6n0u4wVlGuAU8qies24YjyxxgRogGWkVA?e=lNm8cE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCRqNhpnRuXTZ6n0u4wVlGuAU8qies24YjyxxgRogGWkVA?e=lNm8cE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -5117,7 +5133,8 @@ Frente al flujo de detección de intrusiones, el entrevistado resaltó que conta
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 2:46 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQD5GSdtyTOxQadCHSjN3Bt4AZw1RWgXO09ePTMQ6Nx6aYg?e=dwxa5l&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQD5GSdtyTOxQadCHSjN3Bt4AZw1RWgXO09ePTMQ6Nx6aYg?e=dwxa5l&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQD5GSdtyTOxQadCHSjN3Bt4AZw1RWgXO09ePTMQ6Nx6aYg?e=dwxa5l&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQD5GSdtyTOxQadCHSjN3Bt4AZw1RWgXO09ePTMQ6Nx6aYg?e=dwxa5l&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
 **Evidencia de entrevista**
 
 <p align="center">
@@ -5528,6 +5545,19 @@ La numeración de épicas sigue el patrón del Product Backlog (EP-0n correspond
 | Entrada de un competidor global o una capa de IA de un incumbente | Análisis competitivo | Consolidar clientes pyme, precio accesible y soporte local | Roadmap posterior a TB2 |
 | Disposición a pagar la suscripción sin comprobar | Pregunta 7 del Lean UX Canvas | Preguntas de precio en las Validation Interviews | TB1 |
 
+<div style="page-break-after: always;"></div>
+
 ## Anexo D. Individual Member Performance Report
 
 Informe individual del Team Leader, Juan Angulo, con su alcance por repositorio, entregables, evidencias, decisiones, dificultades y mejoras: [docs/individual-reports/juan-angulo.md](docs/individual-reports/juan-angulo.md).
+
+<div style="page-break-after: always;"></div>
+
+## Anexo E. Videos de Exposiciones
+
+| Entrega | Enlace a la exposición grabada |
+| --- | --- |
+| AV1 | Pendiente de incorporar al informe. |
+| TB1 | Pendiente de incorporar al informe. |
+| AV2 | Pendiente de incorporar al informe. |
+| TB2 | Pendiente de incorporar al informe. |
