@@ -5234,17 +5234,17 @@ En relación con las funcionalidades, Aldair destacó la importancia de contar c
 A partir de la sesión de validación realizada a Alonso sobre la propuesta de SECURIOT, se evidenció una impresión favorable hacia la solución orientada a mejorar la seguridad empresarial mediante tecnología, permitiendo consultar información sobre posibles incidentes desde una plataforma. El participante señaló que comprendió claramente el problema que busca resolver el proyecto, enfocado en detectar situaciones sospechosas y actuar con mayor rapidez sin depender únicamente de las cámaras de seguridad.
 En cuanto a la usabilidad y funcionalidades, Alonso consideró que la navegación de la aplicación web resulta intuitiva y con secciones bien organizadas, destacando las alertas como la función más útil al permitir conocer cuándo ocurre un incidente y sus detalles sin revisar constantemente las cámaras. Como mejoras, sugirió diferenciar mejor las alertas más importantes frente al resto e incorporar una pequeña guía o indicaciones para usuarios nuevos. Finalmente, afirmó que la propuesta puede aportar valor —especialmente en empresas con almacenes o múltiples zonas por supervisar, remarcando la importancia de validar su funcionamiento en situaciones reales.
 
-##### Entrevista 3: 
+##### Entrevista 3: Renzo Uribe
 
 | Dato | Información |
 |---|---|
-| **Nombres y apellidos** | Alonso Muñiz |
+| **Nombres y apellidos** | Renzo Uribe |
 | **Edad** | 28 años |
-| **Distrito de residencia** |Breña |
+| **Distrito de residencia** |El Agustino |
 | **Segmento** | Gerente o Dueño de Pyme Industrial |
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
-| **Duración** | 2:17 |
+| **Duración** | 2:43 |
 | **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
 
 **Evidencia de entrevista**
