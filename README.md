@@ -4616,6 +4616,8 @@ El Sprint 3 toma como entrada los contratos REST que dejó el Sprint 2 y el Prod
 
 US-07 cierra en este Sprint porque su criterio de aceptación exige que el administrador configure las reglas, y eso depende de la pantalla de la Web App. US-14 se cubre con las funciones que el personal de vigilancia necesita desde el teléfono: control manual, feed de cámara y ocupación. US-03 se cubre con las pantallas de detalle del dispositivo.
 
+**Criterio de cumplimiento para la revisión.** Demostrar tres recorridos: crear y probar una regla, consultar la última imagen con su marca temporal y enviar un comando desde la App Móvil con confirmación de entrega. Los recorridos y el demo se enlazan en [6.2.3.6](#6236-execution-evidence-for-sprint-review).
+
 **Alcance técnico complementario (23 de octubre al 12 de noviembre de 2026).** Además de las historias anteriores, el Sprint 3 incorporó trabajo que no tenía historia propia, pero que surgió de operar el sistema con el ESP32-CAM y la Web App en uso: cerrar brechas de control, de aprovisionamiento, de presencia del dispositivo, de cuentas y de automatización de entregas. Los repositorios lo registran entre el 23 de octubre y el 12 de noviembre de 2026. La siguiente tabla lo agrupa por frente.
 
 | Frente | Objetivo | Repositorios |
@@ -4634,7 +4636,19 @@ Este trabajo es complementario: no se le asignaron Story Points, por lo que la v
 
 El Sprint 3 mantiene los mismos siete aspectos. El trabajo se concentró en **Web App**, **Mobile**, **Cloud API** y **Edge/IoT**.
 
-La matriz del Sprint 1 (sección 6.2.1.2) sigue vigente como referencia de liderazgo por aspecto. Como en el Sprint 2, los commits de código quedaron registrados bajo `Sve-nnN`. En paralelo, `rommelDN` aportó al repositorio del firmware la vista de la simulación física en Wokwi, y el resto del equipo avanzó en el informe.
+La matriz usa los liderazgos vigentes según [6.2.1.2](#6212-aspect-leaders-and-collaborators) (**L**) y recoge las colaboraciones técnicas documentadas en este sprint (**C**). El guion indica que el informe no identifica una colaboración técnica para ese aspecto. Los aportes al informe se recogen en [Project Report Collaboration Insights](#project-report-collaboration-insights).
+
+| Integrante | GitHub | Landing | Web App | Cloud API | Edge/IoT | Mobile | Testing/QA | DevOps |
+| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Salcedo Champi, Matías | `matiAAsc` | L | — | — | — | — | — | — |
+| Santillán, Melina | `melinaasantillan` | — | L | — | — | — | — | — |
+| Angulo Abud, Juan | `Sve-nnN` | C | C | L | C | C | C | C |
+| Osores, Pietro | `Maximoff19` | — | — | — | L | — | — | — |
+| Aquino Solórzano, Daniel | `DanielAquinoSolorzano` | — | — | — | C | L | — | — |
+| Nikaido, Javier | `MassiFlip` | — | — | — | — | — | L | — |
+| Hurtado Balcazar, Rommel | `rommelDN` | — | — | — | C | — | — | L |
+
+El backlog registra la consola local de Osores (T-06.6) y la colaboración de Aquino (T-SEC.1). El informe registra el aporte de Hurtado a la simulación del firmware en Wokwi.
 
 #### 6.2.3.3. Sprint Backlog 3
 
@@ -4642,41 +4656,41 @@ El Sprint Backlog 3 separa las tareas de las historias que sumaron **19 SP** de 
 
 **Tablero del Sprint (Trello):** https://trello.com/b/EzAo1DBl/securiot-product-backlog
 
-| Story Id | Story Title | Task Id | Task / Description | Requisito | Estimation (Hours) | Assigned To | Status |
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| US-03 | Detalle de un dispositivo | T-03.1 | Endpoint `GET /frames/latest/<device_id>` en la Edge API con un solo frame en memoria por dispositivo | FEED-03, FEED-04 | NR | Angulo (`Sve-nnN`) | Done |
-| US-03 | | T-03.2 | Proxy `GET /api/v1/devices/:id/frame` en la Cloud API sin almacenamiento propio | FEED-03 | NR | Angulo (`Sve-nnN`) | Done |
-| US-03 | | T-03.3 | Pantalla de feed en vivo de la Web App con consulta cada 5 segundos y hora de recepción registrada por Edge | FEED-01 | NR | Angulo (`Sve-nnN`) | Done |
-| US-03 | | T-03.4 | Contador de ocupación de la zona en el feed de la Web App | EXTR-02 | NR | Angulo (`Sve-nnN`) | Done |
-| US-07 | Configuración de reglas de alerta | T-07.4 | Endpoint `POST /rules/<id>/dry-run` en la Edge API para probar la acción de una regla | RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
-| US-07 | | T-07.5 | Proxy de crear, listar, editar, eliminar y probar reglas en la Cloud API | RULE-01 a RULE-04, RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
-| US-07 | | T-07.6 | Pantalla de reglas en la Web App con alta, edición, baja, activación, última ejecución y prueba manual | RULE-01 a RULE-04, RULE-10, RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
-| US-14 | Aplicación móvil para el personal de vigilancia | T-14.1 | Endpoints de estado de comandos y de ocupación en la Edge API, con sus proxies en la Cloud API | CTRL-05, EXTR-02 | NR | Angulo (`Sve-nnN`) | Done |
-| US-14 | | T-14.2 | Pantalla de control en la App Móvil: pan/tilt, luz y buzzer con estado pendiente y entregado | CTRL-01, CTRL-02, CTRL-03, CTRL-05 | NR | Angulo (`Sve-nnN`) | Done |
-| US-14 | | T-14.3 | Feed de cámara con indicador de frescura y contador de ocupación en la App Móvil | FEED-02, FEED-05, EXTR-02 | NR | Angulo (`Sve-nnN`) | Done |
+| US-03 | Detalle de un dispositivo | T-03.1 | Último frame en Edge | Endpoint `GET /frames/latest/<device_id>` en la Edge API con un solo frame en memoria por dispositivo<br>Requisito: FEED-03, FEED-04 | NR | Angulo (`Sve-nnN`) | Done |
+| US-03 | | T-03.2 | Proxy del frame | Proxy `GET /api/v1/devices/:id/frame` en la Cloud API sin almacenamiento propio<br>Requisito: FEED-03 | NR | Angulo (`Sve-nnN`) | Done |
+| US-03 | | T-03.3 | Feed en la Web App | Pantalla de feed en vivo de la Web App con consulta cada 5 segundos y hora de recepción registrada por Edge<br>Requisito: FEED-01 | NR | Angulo (`Sve-nnN`) | Done |
+| US-03 | | T-03.4 | Ocupación en la Web App | Contador de ocupación de la zona en el feed de la Web App<br>Requisito: EXTR-02 | NR | Angulo (`Sve-nnN`) | Done |
+| US-07 | Configuración de reglas de alerta | T-07.4 | Prueba de reglas en Edge | Endpoint `POST /rules/<id>/dry-run` en la Edge API para probar la acción de una regla<br>Requisito: RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
+| US-07 | | T-07.5 | Proxy de reglas | Proxy de crear, listar, editar, eliminar y probar reglas en la Cloud API<br>Requisito: RULE-01 a RULE-04, RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
+| US-07 | | T-07.6 | Pantalla de reglas | Pantalla de reglas en la Web App con alta, edición, baja, activación, última ejecución y prueba manual<br>Requisito: RULE-01 a RULE-04, RULE-10, RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
+| US-14 | Aplicación móvil para el personal de vigilancia | T-14.1 | Estado y ocupación en las APIs | Endpoints de estado de comandos y de ocupación en la Edge API, con sus proxies en la Cloud API<br>Requisito: CTRL-05, EXTR-02 | NR | Angulo (`Sve-nnN`) | Done |
+| US-14 | | T-14.2 | Control desde el móvil | Pantalla de control en la App Móvil: pan/tilt, luz y buzzer con estado pendiente y entregado<br>Requisito: CTRL-01, CTRL-02, CTRL-03, CTRL-05 | NR | Angulo (`Sve-nnN`) | Done |
+| US-14 | | T-14.3 | Feed móvil | Feed de cámara con indicador de frescura y contador de ocupación en la App Móvil<br>Requisito: FEED-02, FEED-05, EXTR-02 | NR | Angulo (`Sve-nnN`) | Done |
 
 **Tareas del alcance complementario.** La siguiente tabla continúa el Sprint Backlog 3. Las tareas se identifican por el requisito que cubren cuando existe uno, y por el frente de trabajo cuando no.
 
-| Story Id | Story Title | Task Id | Task / Description | Requisito | Estimation (Hours) | Assigned To | Status |
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| US-07 | Configuración de reglas de alerta | T-07.7 | La prueba de una regla con la opción `execute` encola luz, buzzer y puerta en el dispositivo, resuelve la zona real y marca la alerta como `[Dry-run]` | RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
-| US-07 | | T-07.8 | Casilla «Ejecutar en el dispositivo» en la pantalla de reglas de la Web App, con indicación del modo seleccionado | RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
-| US-06 | Gestión de personas autorizadas | T-06.5 | Motivos de rechazo por fotografía en `POST /faces` y su lista en la Web App | Reconocimiento facial | NR | Angulo (`Sve-nnN`) | Done |
-| US-06 | | T-06.6 | Consola local en la Edge API para monitorear la cámara y registrar rostros | Reconocimiento facial | NR | Osores (`Maximoff19`) | Done |
-| US-21 | Procesamiento en el borde tolerante a desconexión | T-21.4 | Latido cada 30 s desde la Edge, `sensor_type: heartbeat` en `/telemetry` y regla común de presencia en la Cloud API | EXTR-01 | NR | Angulo (`Sve-nnN`) | Done |
-| US-21 | | T-21.5 | Página de QR de configuración (`/devices/:id/setup`) y endpoint `setup-payload` para el portal cautivo | Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
-| US-21 | | T-21.6 | Identificadores de dispositivo y zona capturados en el portal y persistidos en memoria no volátil | Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
-| US-21 | | T-21.7 | Botón de restablecimiento en GPIO12, estados del LED y reapertura del portal tras 120 s sin WiFi | Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
-| US-21 | | T-21.8 | WiFi sin ahorro de energía y tiempos de espera acotados en las llamadas a la Edge API | — | NR | Angulo (`Sve-nnN`) | Done |
-| US-21 | | T-21.9 | Actualización OTA, partición con dos ranuras y espejo del registro por TCP | Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
-| US-14 | Aplicación móvil para el personal de vigilancia | T-14.4 | Comandos `door` (`open` o `close`) en Edge, Cloud, firmware, Web y App Móvil, con rampa suave de la puerta | CTRL-04 | NR | Angulo (`Sve-nnN`) | Done |
-| US-14 | | T-14.5 | Movimiento suave del pan/tilt con un perfil de 50 Hz sin bloqueo | CTRL-01 | NR | Angulo (`Sve-nnN`) | Done |
-| US-14 | | T-14.6 | Errores tipados y localizados cuando falta la URL del Edge o no responde, y comandos fallidos visibles en la App Móvil | CTRL-05 | NR | Angulo (`Sve-nnN`) | Done |
-| Técnica | Cuentas | T-AUTH.1 | Recuperación y restablecimiento de contraseña con token de un solo uso, límite de intentos y páginas en la Web App | Autenticación | NR | Angulo (`Sve-nnN`) | Done |
-| Técnica | Cuentas | T-AUTH.2 | Rotación de la clave de un dispositivo, solo para su propietario | Autenticación | NR | Angulo (`Sve-nnN`) | Done |
-| Técnica | Notificaciones | T-ALR.1 | Correo al administrador cuando el motor crea una alerta o un dispositivo pasa a fuera de línea, con límite de uno cada 10 minutos | EXTR-01 | NR | Angulo (`Sve-nnN`) | Done |
-| Técnica | Entrega continua | T-OPS.1 | Workflows de GitHub Actions: CI en cuatro repositorios y CD hacia Dokploy en la Cloud API y la Web App | — | NR | Angulo (`Sve-nnN`) | Done |
-| Técnica | Seguridad | T-SEC.1 | Retirar la tarea `.vscode` y la falsa fuente ofuscada | — | NR | Aquino (`DanielAquinoSolorzano`), Angulo (`Sve-nnN`) | Done |
+| US-07 | Configuración de reglas de alerta | T-07.7 | Acción del dry-run | La prueba de una regla con la opción `execute` encola luz, buzzer y puerta en el dispositivo, resuelve la zona real y marca la alerta como `[Dry-run]`<br>Requisito: RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
+| US-07 | | T-07.8 | Modo de prueba en Web | Casilla «Ejecutar en el dispositivo» en la pantalla de reglas de la Web App, con indicación del modo seleccionado<br>Requisito: RULE-11 | NR | Angulo (`Sve-nnN`) | Done |
+| US-06 | Gestión de personas autorizadas | T-06.5 | Motivos de rechazo | Motivos de rechazo por fotografía en `POST /faces` y su lista en la Web App<br>Requisito: Reconocimiento facial | NR | Angulo (`Sve-nnN`) | Done |
+| US-06 | | T-06.6 | Consola Edge | Consola local en la Edge API para monitorear la cámara y registrar rostros<br>Requisito: Reconocimiento facial | NR | Osores (`Maximoff19`) | Done |
+| US-21 | Procesamiento en el borde tolerante a desconexión | T-21.4 | Latido de presencia | Latido cada 30 s desde la Edge, `sensor_type: heartbeat` en `/telemetry` y regla común de presencia en la Cloud API<br>Requisito: EXTR-01 | NR | Angulo (`Sve-nnN`) | Done |
+| US-21 | | T-21.5 | QR de configuración | Página de QR de configuración (`/devices/:id/setup`) y endpoint `setup-payload` para el portal cautivo<br>Requisito: Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
+| US-21 | | T-21.6 | Persistencia de configuración | Identificadores de dispositivo y zona capturados en el portal y persistidos en memoria no volátil<br>Requisito: Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
+| US-21 | | T-21.7 | Restablecimiento y portal | Botón de restablecimiento en GPIO12, estados del LED y reapertura del portal tras 120 s sin WiFi<br>Requisito: Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
+| US-21 | | T-21.8 | Estabilidad de WiFi | WiFi sin ahorro de energía y tiempos de espera acotados en las llamadas a la Edge API | NR | Angulo (`Sve-nnN`) | Done |
+| US-21 | | T-21.9 | Actualización OTA | Actualización OTA, partición con dos ranuras y espejo del registro por TCP<br>Requisito: Aprovisionamiento | NR | Angulo (`Sve-nnN`) | Done |
+| US-14 | Aplicación móvil para el personal de vigilancia | T-14.4 | Control manual de puerta | Comandos `door` (`open` o `close`) en Edge, Cloud, firmware, Web y App Móvil, con rampa suave de la puerta<br>Requisito: CTRL-04 | NR | Angulo (`Sve-nnN`) | Done |
+| US-14 | | T-14.5 | Movimiento de servos | Movimiento suave del pan/tilt con un perfil de 50 Hz sin bloqueo<br>Requisito: CTRL-01 | NR | Angulo (`Sve-nnN`) | Done |
+| US-14 | | T-14.6 | Errores de comandos | Errores tipados y localizados cuando falta la URL del Edge o no responde, y comandos fallidos visibles en la App Móvil<br>Requisito: CTRL-05 | NR | Angulo (`Sve-nnN`) | Done |
+| Técnica | Cuentas | T-AUTH.1 | Recuperación de contraseña | Recuperación y restablecimiento de contraseña con token de un solo uso, límite de intentos y páginas en la Web App<br>Requisito: Autenticación | NR | Angulo (`Sve-nnN`) | Done |
+| Técnica | Cuentas | T-AUTH.2 | Rotación de clave | Rotación de la clave de un dispositivo, solo para su propietario<br>Requisito: Autenticación | NR | Angulo (`Sve-nnN`) | Done |
+| Técnica | Notificaciones | T-ALR.1 | Correos de alerta | Correo al administrador cuando el motor crea una alerta o un dispositivo pasa a fuera de línea, con límite de uno cada 10 minutos<br>Requisito: EXTR-01 | NR | Angulo (`Sve-nnN`) | Done |
+| Técnica | Entrega continua | T-OPS.1 | CI y despliegue | Workflows de GitHub Actions: CI en cuatro repositorios y CD hacia Dokploy en la Cloud API y la Web App | NR | Angulo (`Sve-nnN`) | Done |
+| Técnica | Seguridad | T-SEC.1 | Limpieza de repositorios | Retirar la tarea `.vscode` y la falsa fuente ofuscada | NR | Aquino (`DanielAquinoSolorzano`), Angulo (`Sve-nnN`) | Done |
 
 **Done** indica que el código está integrado en `develop`. La verificación física y la evidencia visual se describen por separado en [6.2.3.6](#6236-execution-evidence-for-sprint-review).
 
@@ -4684,17 +4698,17 @@ El Sprint Backlog 3 separa las tareas de las historias que sumaron **19 SP** de 
 
 Durante el Sprint 3 se implementaron el feed de cámara, las pantallas del motor de reglas y la pantalla de control de la App Móvil. Las ramas se integraron en `develop` siguiendo GitFlow. La siguiente tabla lista los commits por repositorio.
 
-| Repository | Branch | Commit Id | Commit Message | Committed on | Backlog |
-| --- | --- | --- | --- | --- | --- |
-| securiot2026/securiot-edge-api | develop | [`731c2cf`](https://github.com/securiot2026/securiot-edge-api/commit/731c2cf) | feat(09): expose latest captured frame via `GET /frames/latest/<device_id>` | 2026-09-17 | T-03.1 |
-| securiot2026/securiot-edge-api | develop | [`2bc85ad`](https://github.com/securiot2026/securiot-edge-api/commit/2bc85ad) | feat(10): add rule dry-run endpoint (RULE-11) | 2026-09-17 | T-07.4 |
-| securiot2026/securiot-edge-api | develop | [`ea08d9a`](https://github.com/securiot2026/securiot-edge-api/commit/ea08d9a) | feat(11): add command status and occupancy endpoints for Mobile | 2026-09-17 | T-14.1 |
-| securiot2026/securiot-cloud-api | develop | [`5bc8cf0`](https://github.com/securiot2026/securiot-cloud-api/commit/5bc8cf0) | feat(09): proxy latest device frame from Edge API | 2026-09-17 | T-03.2 |
-| securiot2026/securiot-cloud-api | develop | [`45a02f5`](https://github.com/securiot2026/securiot-cloud-api/commit/45a02f5) | feat(10): proxy rule CRUD + dry-run to the device Edge API | 2026-09-17 | T-07.5 |
-| securiot2026/securiot-cloud-api | develop | [`fed223e`](https://github.com/securiot2026/securiot-cloud-api/commit/fed223e) | feat(11): proxy command status and occupancy to Edge | 2026-09-17 | T-14.1 |
-| securiot2026/securiot-web-app | develop | [`419d851`](https://github.com/securiot2026/securiot-web-app/commit/419d851) | feat(10): rules CRUD + dry-run and live camera feed screens | 2026-09-17 | T-03.3, T-07.6 |
-| securiot2026/securiot-web-app | develop | [`c9d253b`](https://github.com/securiot2026/securiot-web-app/commit/c9d253b) | feat(11): show zone occupancy counter on the Web live feed | 2026-09-17 | T-03.4 |
-| securiot2026/securiot-mobile-app | develop | [`b264749`](https://github.com/securiot2026/securiot-mobile-app/commit/b264749) | feat(11): add manual control, live feed and occupancy to Mobile App | 2026-09-17 | T-14.2, T-14.3 |
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body (resumen) | Committed on | Backlog |
+| --- | --- | --- | --- | --- | --- | --- |
+| securiot2026/securiot-edge-api | develop | [`731c2cf`](https://github.com/securiot2026/securiot-edge-api/commit/731c2cf) | feat(09): expose latest captured frame via `GET /frames/latest/<device_id>` | Conserva un frame por dispositivo y le asigna la hora de recepción en Edge. | 2026-09-17 | T-03.1 |
+| securiot2026/securiot-edge-api | develop | [`2bc85ad`](https://github.com/securiot2026/securiot-edge-api/commit/2bc85ad) | feat(10): add rule dry-run endpoint (RULE-11) | Reutiliza el despacho de efectos para probar una regla sin esperar una detección. | 2026-09-17 | T-07.4 |
+| securiot2026/securiot-edge-api | develop | [`ea08d9a`](https://github.com/securiot2026/securiot-edge-api/commit/ea08d9a) | feat(11): add command status and occupancy endpoints for Mobile | Expone el estado de los comandos y la ocupación a través de rutas de administrador. | 2026-09-17 | T-14.1 |
+| securiot2026/securiot-cloud-api | develop | [`5bc8cf0`](https://github.com/securiot2026/securiot-cloud-api/commit/5bc8cf0) | feat(09): proxy latest device frame from Edge API | Reenvía la consulta a Edge sin almacenar imágenes en Cloud. | 2026-09-17 | T-03.2 |
+| securiot2026/securiot-cloud-api | develop | [`45a02f5`](https://github.com/securiot2026/securiot-cloud-api/commit/45a02f5) | feat(10): proxy rule CRUD + dry-run to the device Edge API | Reutiliza el proxy de Edge para gestionar y probar reglas. | 2026-09-17 | T-07.5 |
+| securiot2026/securiot-cloud-api | develop | [`fed223e`](https://github.com/securiot2026/securiot-cloud-api/commit/fed223e) | feat(11): proxy command status and occupancy to Edge | Reutiliza el proxy de Edge para consultar los comandos y la ocupación. | 2026-09-17 | T-14.1 |
+| securiot2026/securiot-web-app | develop | [`419d851`](https://github.com/securiot2026/securiot-web-app/commit/419d851) | feat(10): rules CRUD + dry-run and live camera feed screens | Añade pantallas de reglas y feed con controles accesibles y textos en español e inglés. | 2026-09-17 | T-03.3, T-07.6 |
+| securiot2026/securiot-web-app | develop | [`c9d253b`](https://github.com/securiot2026/securiot-web-app/commit/c9d253b) | feat(11): show zone occupancy counter on the Web live feed | Consulta la ocupación junto con el frame y anuncia actualizaciones con `aria-live`. | 2026-09-17 | T-03.4 |
+| securiot2026/securiot-mobile-app | develop | [`b264749`](https://github.com/securiot2026/securiot-mobile-app/commit/b264749) | feat(11): add manual control, live feed and occupancy to Mobile App | Añade controles, consulta de entrega y feed con indicador de antigüedad y ocupación. | 2026-09-17 | T-14.2, T-14.3 |
 
 En GitHub, las fechas de autor y de registro de los nueve commits son del 17/09/2026. La planificación consignada en 6.2.3.1 es del 25/09/2026. La tabla agrupa los commits por las tareas del backlog que implementan.
 
@@ -4790,6 +4804,19 @@ En el corte del alcance principal se registraron 88 pruebas de Edge API y 63 pru
 
 **Resultados acumulados después del alcance complementario.** Cloud API registró 54 pruebas unitarias y 127 de extremo a extremo, Web App 90, Edge API 165, firmware 206 y App Móvil 65. Las seis ejecuciones de GitHub Actions enlazadas en [6.2.2.5](#6225-testing-suite-evidence-for-sprint-review) finalizaron con éxito el 14/11/2026. Esas ejecuciones corresponden a la integración continua del corte acumulado. La evidencia de despliegue se presenta en [6.2.3.8](#6238-software-deployment-evidence-for-sprint-review).
 
+**Commits que incorporaron o actualizaron las pruebas del alcance principal.** Los enlaces apuntan a los cambios de implementación que incluyen los archivos de prueba revisados.
+
+| Repositorio de pruebas | Rama | Commit | Archivos de prueba modificados | Fecha |
+| --- | --- | --- | --- | --- |
+| [Edge API](https://github.com/securiot2026/securiot-edge-api) | `develop` | [`731c2cf`](https://github.com/securiot2026/securiot-edge-api/commit/731c2cf) | `tests/test_frame_feed.py` | 2026-09-17 |
+| Edge API | `develop` | [`2bc85ad`](https://github.com/securiot2026/securiot-edge-api/commit/2bc85ad) | `tests/test_rules_admin.py` | 2026-09-17 |
+| Edge API | `develop` | [`ea08d9a`](https://github.com/securiot2026/securiot-edge-api/commit/ea08d9a) | `tests/test_commands.py`, `tests/test_occupancy_feed.py` | 2026-09-17 |
+| [Cloud API](https://github.com/securiot2026/securiot-cloud-api) | `develop` | [`5bc8cf0`](https://github.com/securiot2026/securiot-cloud-api/commit/5bc8cf0) | `test/devices-frame.e2e-spec.ts` | 2026-09-17 |
+| Cloud API | `develop` | [`45a02f5`](https://github.com/securiot2026/securiot-cloud-api/commit/45a02f5) | `test/devices-rules.e2e-spec.ts` | 2026-09-17 |
+| Cloud API | `develop` | [`fed223e`](https://github.com/securiot2026/securiot-cloud-api/commit/fed223e) | `test/devices-status-occupancy.e2e-spec.ts` | 2026-09-17 |
+
+Las cinco pruebas unitarias de la Cloud API en ese corte corresponden a [`DeviceOfflineCheckService`](https://github.com/securiot2026/securiot-cloud-api/blob/fed223e991bb4551ddc2e3802c5438acc1c814fb/src/alerts/device-offline-check.service.spec.ts). Cubren la creación de alertas por ausencia de lecturas recientes, la prevención de alertas duplicadas, su cierre cuando el dispositivo vuelve a reportar y el caso de un dispositivo en línea sin una alerta previa. Son casos de la suite existente en el corte. El alcance complementario cambió el tratamiento de los dispositivos que nunca habían reportado.
+
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
 La tabla describe los recorridos implementados y el resultado que debe observarse al demostrarlos. Para los flujos que consultan la Edge API se necesita una sesión válida, un dispositivo con URL de Edge y un servicio Edge accesible.
@@ -4810,7 +4837,7 @@ La tabla describe los recorridos implementados y el resultado que debe observars
 | Control desde la App Móvil (US-14) | [02:05–02:25](https://youtu.be/pE8DRYCYCKA?t=125) |
 | Planes y facturación simulada | [02:25–02:45](https://youtu.be/pE8DRYCYCKA?t=145) |
 
-[6.2.2.6](#6226-execution-evidence-for-sprint-review) reúne el inicio de sesión, el montaje físico, la consola Edge y vistas de reglas y facturación. [6.2.2.7](#6227-services-documentation-evidence-for-sprint-review) documenta Swagger UI. Las figuras siguientes muestran la Landing Page publicada.
+[6.2.2.6](#6226-execution-evidence-for-sprint-review) reúne el inicio de sesión, el montaje físico, la consola Edge y el formulario de nueva regla. La captura de **Plan y facturación** en esa misma sección muestra los planes y el aviso de pago simulado. Las figuras siguientes documentan la Landing Page publicada y la interfaz de reglas.
 
 **Figura 6.2.3.a.** Landing Page, sección principal (https://securiot-landing.juan-tech.com).
 
@@ -4827,6 +4854,10 @@ La tabla describe los recorridos implementados y el resultado que debe observars
 **Figura 6.2.3.d.** Landing Page en un teléfono de 390 px de ancho.
 
 ![Landing Page en móvil](docs/assets/chapter6/sprint3-landing-mobile-hero.jpg)
+
+**Figura 6.2.3.e.** Listado de reglas en la Web App. La captura ya registrada en 6.2.2.6 muestra una regla activa, su condición y acción, el botón «Probar ahora» y la opción «Ejecutar en el dispositivo».
+
+![Web App, listado y prueba de reglas](docs/assets/chapter6/sprint2-exec-web-rules-list.png)
 
 La verificación sobre el ESP32-CAM físico está resumida en la sección 6.2.2.6. No se registró una verificación sobre un teléfono real.
 
@@ -4855,7 +4886,21 @@ La Edge API incorporó estos endpoints, también protegidos con `X-Admin-Key`.
 La Edge API responde el frame como JSON con la imagen en base64. Esa decisión permitió que la Cloud API reutilizara su función de proxy sin sumar una ruta de paso para archivos binarios.
 
 **Documentación desplegada (Swagger UI):** https://securiot-api.juan-tech.com/api/docs
-**Repositorio:** securiot2026/securiot-cloud-api (rama `develop`)
+
+**Repositorios:** [Cloud API](https://github.com/securiot2026/securiot-cloud-api) y [Edge API](https://github.com/securiot2026/securiot-edge-api). Las operaciones publicadas de la Cloud API se documentaron en el controlador de dispositivos en los commits [`5bc8cf0`](https://github.com/securiot2026/securiot-cloud-api/commit/5bc8cf0) (frame), [`45a02f5`](https://github.com/securiot2026/securiot-cloud-api/commit/45a02f5) (reglas) y [`fed223e`](https://github.com/securiot2026/securiot-cloud-api/commit/fed223e) (estado y ocupación).
+
+La figura 6.2.2.e en [6.2.2.7](#6227-services-documentation-evidence-for-sprint-review) muestra estas operaciones en Swagger UI. Los siguientes ejemplos se basan en el [contrato OpenAPI publicado](https://securiot-api.juan-tech.com/api/docs-json) y en los datos de prueba de la Cloud API. Las rutas usan el prefijo `/api/v1`. `:id` identifica el dispositivo y `:ruleId` identifica la regla.
+
+| Operación | Parámetros y cuerpo | Ejemplo de respuesta |
+| --- | --- | --- |
+| `GET /devices/:id/frame` | `id` en la ruta | `200` con `frame` en Base64 y `captured_at` en formato ISO 8601. |
+| `GET /devices/:id/commands/status` | `id` y consulta obligatoria `actuator`, por ejemplo `?actuator=buzzer` | `200`, por ejemplo `{"status":"pending"}` (fragmento). |
+| `GET /devices/:id/occupancy` | `id` en la ruta | `200`, por ejemplo `{"count":3}` (fragmento del contador diario). |
+| `GET /devices/:id/rules` | `id` en la ruta | `200` con una lista, por ejemplo `[{"id":1,"name":"Regla de prueba"}]` con campos seleccionados. |
+| `POST /devices/:id/rules` | `id` y cuerpo con `name`, `condition_type` y `actions`. Para `sensor_threshold`, se especifican `operator`, `sensor_type` y `match_value`. | `201` con la regla creada, por ejemplo `{"id":7}` (fragmento). |
+| `PATCH /devices/:id/rules/:ruleId` | `id`, `ruleId` y campos a cambiar, por ejemplo `{"enabled":false}` | `200` con la regla actualizada, que incluye `"enabled":false`. |
+| `DELETE /devices/:id/rules/:ruleId` | `id` y `ruleId` | `204` sin cuerpo. |
+| `POST /devices/:id/rules/:ruleId/dry-run` | `id`, `ruleId` y cuerpo JSON. `execute` es opcional y su valor por defecto es `false`. | `200` con la regla y el resultado de la prueba. Con `{"execute":false}` la respuesta identifica la simulación. |
 
 **Endpoints agregados al alcance complementario.** Todos están en la documentación OpenAPI de la Cloud API (`/api/docs`) y bajo `/api/v1`. Las rutas de `/auth` son públicas, `/telemetry` usa la clave del dispositivo y el resto exige JWT.
 
@@ -4947,6 +4992,16 @@ Con el botón de GPIO12 y el QR de configuración, un dispositivo se reconfigura
 
 **Evidencia del despliegue.** El registro de despliegues en [6.2.2.8](#6228-software-deployment-evidence-for-sprint-review) reúne los destinos, la versión móvil y el estado reportado. Los enlaces de GitHub Actions en [6.2.2.5](#6225-testing-suite-evidence-for-sprint-review) corresponden al CI. El informe registra además la verificación de la actualización OTA sobre un ESP32-CAM físico.
 
+| Producto | Ejecución de entrega continua en `develop` del 14/11/2026 |
+| --- | --- |
+| Landing Page | [GitHub Actions · CD](https://github.com/securiot2026/securiot-landing/actions/runs/43652844598) |
+| Web App | [GitHub Actions · CD](https://github.com/securiot2026/securiot-web-app/actions/runs/43566490162) |
+| Cloud API | [GitHub Actions · CD](https://github.com/securiot2026/securiot-cloud-api/actions/runs/43558567313) |
+| Edge API | [GitHub Actions · CD](https://github.com/securiot2026/securiot-edge-api/actions/runs/43561964004) |
+| App Móvil | [GitHub Actions · CD](https://github.com/securiot2026/securiot-mobile-app/actions/runs/43652919874) |
+
+GitHub registró estas ejecuciones con resultado exitoso. El registro de la versión **1.1.0 (build 2)** distribuida a testers se conserva en 6.2.2.8.
+
 **Incidentes de despliegue resueltos (según los repositorios).** Estos problemas quedaron en el historial de commits: la falta de la cabecera `X-GitHub-Event` en el webhook (`d0a89a2`, `46b4af5`), un `package-lock.json` desincronizado que rompía `npm ci` con Node 22, un error 502 de la Web App causado por una expresión regular de nginx sin comillas (`aff38e4`, y desde entonces el CI ejecuta `nginx -t`) y un desafío de Bot Fight Mode de Cloudflare que bloqueaba las llamadas hacia el VPS.
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
@@ -4960,7 +5015,9 @@ El equipo mantuvo GitFlow y el tablero de Trello. Los commits del Sprint 3 en lo
 | securiot-web-app | `Sve-nnN` | 2 |
 | securiot-mobile-app | `Sve-nnN` | 1 |
 
-**Interpretación:** el código del Sprint 3 volvió a concentrarse en `Sve-nnN`, con la única excepción de `rommelDN`, que aportó la vista de la simulación física del firmware en Wokwi. La concentración limita la revisión cruzada y deja a la mayor parte del equipo sin contribuciones de código en los repositorios. Para la siguiente etapa conviene que los demás integrantes tomen las pruebas de interfaz pendientes de la Web App y la App Móvil, y que revisen mediante Pull Requests la integración de `develop` a `main` en cada repositorio.
+**Interpretación.** Los nueve commits del alcance principal corresponden a `Sve-nnN`. El alcance complementario registra la consola Edge de `Maximoff19`, la limpieza de repositorios con participación de `DanielAquinoSolorzano` y la simulación del firmware en Wokwi de `rommelDN`. Los aportes al documento se detallan en [Project Report Collaboration Insights](#project-report-collaboration-insights).
+
+**Analíticos de colaboración.** GitHub permite consultar la actividad de [Landing Page](https://github.com/securiot2026/securiot-landing/graphs/contributors), [Web App](https://github.com/securiot2026/securiot-web-app/graphs/contributors), [Cloud API](https://github.com/securiot2026/securiot-cloud-api/graphs/contributors), [Edge API](https://github.com/securiot2026/securiot-edge-api/graphs/contributors), [firmware](https://github.com/securiot2026/securiot-embedded/graphs/contributors) y [App Móvil](https://github.com/securiot2026/securiot-mobile-app/graphs/contributors). Para el corte del sprint se toman las fechas y los repositorios de los commits de 6.2.3.4.
 
 **Pull Requests y commits por cuenta.** Pull Requests integrados por cuenta en los repositorios de código: `Sve-nnN` 66 (Cloud API 8, Web App 14, Edge API 7, firmware 11, App Móvil 9 y Landing 17). No hay Pull Requests integrados de otras cuentas en esos repositorios. No hay Pull Requests abiertos. En `develop`, los commits sin merge por autor son: Juan Angulo 201 (Cloud API 44, Web App 40, Edge API 34, firmware 37, App Móvil 27, Landing 19), Pietro Osores 7 (Edge API 6, firmware 1), Rommel Hurtado 2 (firmware, simulación en Wokwi) y Daniel Aquino 1 (Edge API). La concentración que describe esta sección se mantiene: 201 de 211 commits (95 %).
 
