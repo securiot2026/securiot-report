@@ -77,6 +77,7 @@
 | v1.41 | 13/11/2026 | Javier Nikaido | Elaboración preliminar de la matriz LACX del Sprint 2, estructuración de las evidencias y del análisis de colaboración en las secciones 6.2.2.2 y 6.2.2.9, y aportes individuales de AV2 en el Student Outcome 5. |
 | v1.42 | 14/11/2026 | Matias Salcedo Champi | Capturas de ejecución de la Landing Page (español, inglés y vista móvil) y de la Web App (dispositivos, reconocimiento facial y facturación) del Sprint 2, y capturas de GitHub Insights del informe. |
 | v1.43 | 14/11/2026 | Juan Angulo | Publicación del enlace del video About-the-Team. |
+| v1.44 | 30/11/2026 | Daniel Aquino | Incorporación de cinco entrevistas de validación de TB2 con sus capturas y grabaciones (sección 6.3.2). |
 
 <div style="page-break-after: always;"></div>
 
@@ -84,7 +85,6 @@
 
 URL del repositorio: https://github.com/securiot2026/securiot-report
 
-<div style="page-break-after: always;"></div>
 
 ## AV1 – Sprint Review (Semana 4)
 
@@ -420,8 +420,20 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Trabaja en equipo para proporcionar liderazgo en forma conjunta | **Angulo Abud, Juan Carlos**<br>**AV1**<br>Lideré el diseño de la arquitectura de software del proyecto en el Capítulo IV, construyendo el Strategic-Level DDD desde el Event Storming de diseño hasta el descubrimiento de los bounded contexts candidatos y su mapeo, y extendiendo después ese trabajo al Tactical DDD de los bounded contexts restantes del sistema. También impulsé el arranque del proyecto al completar el Lean UX Process del Capítulo I (problem statements, assumptions, hypothesis statements y canvas), coordinando con mis compañeros para que esas decisiones de producto quedaran alineadas con la definición del segmento objetivo que el equipo cerró después.<br><br>**TB1**<br>En el Sprint 1 asumí el liderazgo de la Cloud API, según la matriz de la sección 6.2.1.2, y me encargué de las tareas del backend que sostienen el circuito principal: el registro de dispositivos asociado a una zona (T-01.1), el estado en línea y la última lectura de cada dispositivo (T-02.1), el CRUD de zonas restringidas (T-04.1), la regla de alerta de apertura de puerta desde la ingesta de telemetría (T-05.3), el listado de alertas filtrable (T-08.1), la autenticación con JWT (T-15.1) y el control de acceso por propietario (T-23.1). Colaboré con Pietro Osores en el endpoint `/frames` (T-05.2), donde conecté su módulo de visión con el flujo de lecturas y alertas. También contribuí al código de la Web App, la Landing Page y la App Móvil, y a la configuración de los Dockerfiles de producción de los servicios.<br><br>**AV2**<br>Asumí la conducción técnica del cierre del producto como Team Leader y responsable de la Cloud API, y la compartí con Rommel Hurtado en la planificación, la documentación de servicios y el despliegue del Sprint 3. Integré los cuatro componentes en un solo circuito funcional: incorporé a la Cloud API el módulo de Facturación y Suscripciones con planes, precios y una pasarela de pago simulada, y la reflejé en los diagramas C4 y en la Web App. Definí el flujo de entrega común, con GitFlow, Pull Requests, integración continua y despliegue automático desde `develop` en todos los repositorios, y publiqué la Landing Page, la Web App y la API en producción, además de distribuir la App Móvil por Firebase App Distribution. Para que Pietro Osores pudiera continuar con el dispositivo, corregí el firmware del ESP32-CAM de modo que el portal de configuración abra aunque la cámara falle, y documenté cómo poner en marcha un nuevo Edge. Verifiqué el Edge en vivo con video, seguimiento facial y actualización OTA. En el informe documenté los 33 endpoints de la Cloud API con capturas de Swagger, elaboré la evaluación heurística de la Web App y el guion del video About-the-Product, grabé la narración del video y redacté mi Individual Member Performance Report.<br><br><br>**Aquino Solorzano, Daniel Jonatan**<br>**AV1**<br>Asumí un rol de coliderazgo en la fase de investigación de usuarios al estructurar la estrategia de empatización para tres segmentos objetivo del proyecto, coordinando activamente con el equipo la formulación y validación de las guías de entrevista para asegurar un enfoque coherente. Asimismo, lideré operativamente la recolección de hallazgos al gestionar y ejecutar directamente las sesiones sincrónicas por Google Meet con los dos primeros segmentos (completando tres entrevistas del primero y dos del segundo), compartiendo periódicamente los avances y facilitando la toma de decisiones compartida dentro del equipo para ajustar el rumbo del análisis según los datos obtenidos.<br><br>**TB1**<br>Coordiné de forma colaborativa para poder hacer la repartición equitativa del diseño UI de nuestra solución. Tomando el liderazgo en el desarrollo y documentación de los wireframes y wireflows de la aplicación web y móvil.<br><br>**AV2**<br>Asumí el coliderazgo metodológico y operativo en la etapa de validación del producto al diseñar la guía de preguntas para las Validation Interviews (sección 6.3.1), orientadas a evaluar de forma directa la solución implementada (Web App, App Móvil y nodo IoT) con los segmentos objetivo de SecurIoT. Conduje de manera activa la ejecución del levantamiento de retroalimentación cualitativa aportando con 4 entrevistas de validación a representantes clave de los segmentos de Administrador de Seguridad Patrimonial y Personal de Vigilancia In Situ. A partir de estas sesiones, lideré la estructuración del registro descriptivo de hallazgos (sección 6.3.2), identificando oportunidades de mejora en la ergonomía de la interfaz móvil, la claridad de los metadatos de las alertas en tiempo real y la visualización de los eventos críticos, facilitando estos insumos al equipo técnico para guiar los ajustes funcionales del sistema.<br><br>**Hurtado Balcazar, Rommel Daniel**<br>**AV1**<br>Fomenté el trabajo colaborativo y organicé la delegación de tareas para el AV1. Desarrollé la idea de la startup, planteando su definición, así como el análisis de los antecedentes y la problemática. Por último, gracias a la recopilación de información de Lean UX, pude determinar el segmento objetivo en el cual se enfocará este servicio.<br><br>**TB1**<br>Lideré el diseño del dispositivo IoT en la sección 5.6. Definí el SecurIoT Vision Node a partir de seis criterios que reúnen decisiones de otros integrantes: el contrato /frames e /ingest del Edge API (sección 4.2.4); la guía de estilos IoT de la sección 5.1.2, para que el LED y el buzzer usen los mismos estados que la Web App; los hallazgos de las entrevistas sobre falsas alarmas, ruido industrial y normas de evacuación de INDECI. Documenté el circuito en Wokwi y la máquina de estados del nodo, junto con sus flujos de interacción. También me hice cargo de la sección 6.1 (Software Configuration Management).<br><br>**AV2**<br>Coliderazgo en el Sprint 3 al compartir con Juan Angulo la conducción técnica del cierre del producto, en tres frentes que dependían unos de otros: la planificación, la documentación de servicios y el despliegue. En la planificación (sección 6.2.3.1) fijé con el equipo el Sprint Goal de poner el motor de reglas y el dispositivo en manos del operador, y repartí la carga en tres historias de usuario sumando 19 Story Points (US-07: 8, US-14: 8, US-03: 3). Participé en la reunión de planificación con los siete integrantes para que todos conocieran el alcance antes de empezar. En la documentación de servicios (sección 6.2.3.7) coordiné con quienes construyeron la Cloud API y la Edge API para que cada endpoint nuevo quedara descrito con su método, ruta, autenticación y códigos de respuesta, de modo que los integrantes de la Web App y la App Móvil pudieran consumirlos sin preguntar al autor del backend. En el despliegue (sección 6.2.3.8) documenté junto al equipo la cadena de CI/CD de los repositorios, el uso de Dokploy y la actualización OTA del firmware, y registré el estado de cada repositorio para que el equipo supiera qué estaba desplegado y qué dependía de otra persona.<br><br><br>**Nikaido Vargas, Javier Masaru**<br>**AV1**<br>Participé activamente en la fase de investigación de usuarios mediante el diseño, realización y documentación de entrevistas para SECURIOT. Contribuí en la preparación de las preguntas, la ejecución de las entrevistas, la organización de las evidencias y el análisis de los resultados obtenidos. A partir de esta información identifiqué patrones, necesidades y problemas relevantes, compartiendo los hallazgos con el equipo para apoyar la elaboración de los artefactos de Needfinding y la definición de requisitos del producto.<br><br>**TB1**<br>Contribuí al desarrollo y documentación de las interfaces de SecurIoT mediante la elaboración de mockups de alta fidelidad y Applications User Flow Diagrams para las aplicaciones web y móvil. Asimismo, participé en el diseño visual de la Landing Page, coordinando mis aportes con las propuestas del equipo para mantener una identidad visual consistente y representar los principales recorridos de los usuarios.<br><br>**AV2**<br>Durante la preparación de la AV2, contribuí a la organización documental del Sprint 2 mediante la elaboración de una propuesta de matriz LACX, definiendo las responsabilidades principales relacionadas con la Landing Page, Web App, Cloud API, Edge/IoT, Mobile, Testing/QA, DevOps y documentación. Asimismo, estructuré el análisis de colaboración del equipo, identificando contribuciones verificables en GitHub y diferenciando la planificación de las actividades efectivamente realizadas. Estos aportes buscaron proporcionar una referencia común para facilitar la coordinación de los integrantes y la integración progresiva de sus entregables.<br><br><br>**Osores Marchese, Pietro**<br>**AV1**<br>Participé activamente en la definición y representación de la arquitectura de SECURIOT, encargándome de la elaboración de los diagramas C4 necesarios para comunicar la estructura de la solución en sus distintos niveles. Asimismo, desarrollé los EventStorming y los diagramas de flujo de mensajes del dominio, representando la interacción entre actores, comandos, eventos, políticas y bounded contexts. Estos artefactos permitieron que el equipo tuviera una visión compartida de la arquitectura y de las responsabilidades de cada componente, facilitando la coordinación entre los integrantes y sirviendo como referencia para el desarrollo de las demás secciones del proyecto. También contribuí a la preparación de la presentación del AV1, organizando visualmente los principales resultados alcanzados por el equipo.<br><br>**TB1**<br>Contribuí al liderazgo técnico de la entrega desde el aspecto Edge/IoT, actualizando los diagramas C4 para separar el hardware, la Embedded Application y la Edge API, y representar la base SQLite local del Edge de forma independiente de PostgreSQL en la nube. Complementé el Big Picture EventStorming con una explicación de sus etapas y recorridos, facilitando una interpretación compartida del dominio. También documenté los prototipos web y móvil con sus videos y preparé la presentación del producto, conectando el problema, la solución, la arquitectura, la implementación y el modelado del circuito. Estos materiales proporcionaron al equipo referencias comunes para comunicar y revisar los avances de SECURIOT.<br><br>**AV2**<br>Contribuí al liderazgo técnico conjunto desde los componentes Embedded y Edge de SecurIoT. Pulí y optimicé el software embebido del dispositivo basado en ESP32-CAM y participé en el ensamblaje de sus componentes físicos. Asimismo, desarrollé y finalicé el sistema de Edge Computing, integrando modelos de inteligencia artificial para el reconocimiento facial y la gestión del registro de rostros autorizados y no autorizados, con ejecución local en una computadora. Estos aportes ayudaron al equipo a integrar las capacidades del dispositivo y el procesamiento local en la solución.<br><br><br>**Salcedo Champi, Matias Rodolfo**<br>**AV1**<br>Participé en la definición de requisitos iniciales del producto a partir de los hallazgos del proceso de needfinding. Elaboré y organicé User Stories con criterios de aceptación en formato Gherkin, incluyendo historias asociadas a la Landing Page y Technical Stories necesarias para sostener la solución. También trabajé el Impact Mapping para relacionar el objetivo de negocio con actores, impactos esperados y funcionalidades, evitando que el backlog quedara como una lista aislada de tareas sin conexión con el valor del producto.<br><br>**TB1 – Sprint 1**<br>Asumí la responsabilidad del aspecto Landing Page dentro de la matriz de líderes y colaboradores del Sprint 1. Además, contribuí a consolidar la documentación del Capítulo VI, relacionando el objetivo del sprint, las historias seleccionadas y las tareas del backlog con las evidencias de implementación. Reuní capturas de Trello, Swagger, la Web App y las contribuciones del repositorio para que el equipo contara con referencias concretas al revisar los avances de la entrega.<br><br>**AV2 – Sprint 2**<br>Coordiné la consolidación documental y de trazabilidad del Sprint 2 junto con el seguimiento de la Landing Page. Lideré el levantamiento verificado del tablero de Trello del equipo (10 historias por 53 SP y 13 tareas técnicas diferenciadas), relacionando cada avance con sus commits reales en GitHub y con las evidencias de ejecución de la Landing Page y la Web App. Además, coordiné la integración de mis aportes con los pull requests recientes del equipo (PR #36, #38 y #39) en develop, manteniendo intactas las contribuciones de mis compañeros y señalando con transparencia qué evidencias técnicas de Edge y hardware seguían pendientes de cierre por sus respectivos responsables.<br><br>**Santillan Alvarado, Melina Liz**<br>**AV1**<br>- Propuso sustentar las tres User Personas exclusivamente con las entrevistas y sus análisis.<br>- Revisó la correspondencia entre los hallazgos de las entrevistas y los atributos incluidos en cada arquetipo.<br>- Validó que la User Task Matrix contuviera tareas del dominio independientes de las funcionalidades de SECURIOT.<br>- Definió el alcance del Ubiquitous Language limitado a términos del negocio y sin conceptos técnicos de ingeniería de software.<br><br>**TB1**<br>Definí las guías de estilo generales y específicas para web, móvil e IoT de SecurIoT, manteniendo una correspondencia consistente entre la identidad visual y los estados operativos del producto. Asimismo, estructuré la arquitectura de información de la Landing Page, el panel web y la aplicación móvil, estableciendo criterios comunes de organización, etiquetado, búsqueda, navegación y metadatos para que las siguientes propuestas de interfaz partieran de una base compartida.<br><br>**AV2**<br>- Propuse y desarrollé la evaluación heurística de la Landing Page, la Web App y la Mobile App.<br>- Revisé los flujos evaluados y consolidé los hallazgos con evidencia visual, severidad, heurística vulnerada y recomendaciones en la sección 6.3.3.<br> | **AV1**<br>Durante AV1, el equipo logró convertir información inicial del problema en artefactos accionables para el proyecto. La participación de cada integrante permitió sostener una visión compartida del producto y tomar decisiones con mayor criterio al momento de priorizar requisitos, organizar evidencias y conectar cada entrega con los objetivos de SECURIOT.<br><br>**TB1**<br>Durante TB1, el equipo coordinó el diseño y la implementación inicial de SECURIOT distribuyendo responsabilidades entre UI/UX, arquitectura, IoT, desarrollo, pruebas, despliegue y documentación. El liderazgo compartido permitió integrar los aportes individuales en una primera versión funcional y desplegada de la Landing Page, la Web App y los servicios, manteniendo una visión común del producto y tomando decisiones técnicas de manera colaborativa.<br><br>**AV2**<br>Durante AV2, el equipo repartió el cierre del producto entre la validación con usuarios, el cierre técnico de los Sprints 2 y 3 y el ensamblaje del dispositivo con el Edge, y lo integró en un producto desplegado: la Landing Page, la Web App y la Cloud API en producción, la App Móvil en Firebase App Distribution y el dispositivo con procesamiento local. El liderazgo conjunto se apoyó en acuerdos entre quienes cerraron cada frente, como la planificación del Sprint 3 entre Rommel Hurtado y Juan Angulo y el trabajo de Pietro Osores en el dispositivo y el Edge. |
-| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos | **Angulo Abud, Juan Carlos**<br>**AV1**<br>Planifiqué el Capítulo IV en dos entregas dentro del sprint, primero el diseño estratégico y después el táctico, para poder avanzar en paralelo sin bloquear las secciones de requerimientos y UX que dependían de decisiones de arquitectura ya cerradas. Mantuve cada bounded context documentado y versionado en el repositorio a medida que quedaba definido, y prioricé cerrar primero el Lean UX Process para destrabar la definición del segmento objetivo del equipo, cumpliendo con los plazos que nos fijamos para el AV1.<br><br>**TB1**<br>En el Sprint 1 planifiqué el backend de la Cloud API y la Edge API a partir de los criterios de aceptación de las User Stories P0. Para cada tarea escribí primero las pruebas e2e en estado fallido y luego implementé la funcionalidad hasta hacerlas pasar, de modo que cada criterio quedó respaldado por una prueba. Trabajé con GitFlow, con ramas `feature/*` hacia `develop` y commits convencionales, lo que permitió rastrear cada tarea del Sprint Backlog hasta su commit. Dejé documentadas en el README de cada repositorio las variables de entorno y la topología de despliegue (VPS para la Cloud API y la Web App, Edge API en una máquina local de la red de la cámara), para que el resto del equipo pudiera ejecutar el producto sin depender de mí.<br><br>**AV2**<br>Planifiqué el cierre del producto en tareas que otros integrantes pudieran tomar sin depender de mí: dejé escritos los criterios de ramas, Pull Requests y despliegue en el README de cada repositorio, y agregué la prueba `nginx -t` al CI de la Web App después de un incidente en producción, para que el mismo error no se repita. Mantuve la regla de integrar `feature/*` en `develop` y `develop` en `main` con CI en verde, y activé la protección de ramas donde el plan de GitHub lo permite. Cuando Rommel Hurtado fijó el Sprint Goal y las 19 Story Points del Sprint 3, repartí con él el trabajo de documentación y despliegue, y registré los incidentes resueltos y la medida que previene cada uno. Cumplí la meta de dejar la Landing Page, la Web App y la API en producción con las Actions en verde, la versión nueva de la App Móvil en Firebase y una guía de instalación del Edge para quien continúe con el hardware. También acepté la reasignación de tareas del informe: completé secciones del Sprint 2 que le correspondían a otro integrante, con la misma plantilla que el Sprint 1, y validé que el informe no tuviera secciones vacías.<br><br><br>**Aquino Solorzano, Daniel Jonatan**<br>**AV1**<br>Fomenté un espacio de trabajo integrador y abierto a la retroalimentación al definir, junto a mis compañeros, el cronograma y las metas para el levantamiento de información cualitativa de tres segmentos objetivo. Organicé las tareas correspondientes mediante una planificación clara de los tiempos de contacto, la logística de las sesiones remotas por Google Meet y el registro detallado de las respuestas, cumpliendo puntualmente con el objetivo trazado al ejecutar con éxito las cinco entrevistas asignadas (tres del segmento inicial y dos del segundo) y entregando al equipo un repositorio estructurado de evidencias clave para el diseño de la solución.<br><br>**TB1**<br>Implementación de los diagramas de wireflows para poder sustentar los flujos y userflows goals que se tienen previstos para cada user persona<br><br>**AV2**<br>Establecí el cronograma y los objetivos de cobertura para la fase de validación con usuarios en estrecha coordinación con el equipo, planificando la logística de las sesiones de entrevista sincrónicas para evitar retrasos en el cierre de la entrega AV2. Documenté y consolidé rigurosamente las evidencias audiovisuales y los resúmenes analíticos de las 4 entrevistas asignadas, integrando los resultados en el repositorio mediante ramas de trabajo y pull requests trazables. Asimismo, coordiné de forma proactiva con los responsables de la evaluación heurística (sección 6.3.3) para contrastar las fricciones reportadas por los usuarios durante las entrevistas con las severidades identificadas bajo los principios de Nielsen, garantizando que el equipo contara con una base empírica sólida y coherente para sustentar las recomendaciones de usabilidad e iteraciones del producto.<br><br>**Hurtado Balcazar, Rommel Daniel**<br>**AV1**<br>Ordené la asignación de tareas para desarrollar correctamente el primer avance del trabajo final, logrando un trabajo organizado, dentro del plazo y acorde con los requisitos solicitados. Asimismo, integré los hallazgos recopilados por el equipo durante el proceso de Lean UX para determinar el segmento objetivo. <br><br>**TB1**<br>Para el 5.6 y el 6.1 me propuse dos metas, una por sección, y las desarrollé en ramas propias de GitFlow. Entregué cada sección en su propio pull request (#27 y #28) el 6 de octubre. Así mis compañeros podían revisarlas y usarlas mientras avanzaban en el Sprint 1. Antes de redactar, revisé lo que ya habían documentado otros integrantes: el bounded context de Detección y Relay de Borde; la guía de estilos IoT y la arquitectura de información; los hallazgos de las entrevistas; los repositorios y commits reales de cada producto. Con esa revisión, el dispositivo y las reglas de configuración respetaron decisiones ya tomadas por el equipo en lugar de reemplazarlas. Ajusté el contenido de ambas secciones y lo integré en develop sin sobrescribir los avances del Capítulo VI de mis compañeros.<br><br>**AV2**<br>Planifiqué el Sprint 3 partiendo de las conclusiones del Sprint 2: como la concentración de commits en un solo integrante se repitió y ninguna función nueva tenía verificación en el dispositivo físico, dejé escrito en la retrospectiva que el sprint distingue lo comprobado por las pruebas automáticas de lo pendiente de hardware, para fijar metas que el equipo pudiera cumplir y comprobar. Establecí la meta del sprint y la velocidad de 19 SP, y registré aparte, en una tabla de siete frentes (control físico, aprovisionamiento, presencia del dispositivo, cuentas y notificaciones, reconocimiento facial, entrega continua y seguridad de los repositorios), el trabajo complementario que surgió de operar el sistema, aclarando que no se le asignaron Story Points para no alterar la velocidad. Para que los demás integrantes pudieran trabajar sin depender de una sola persona, documenté las variables de entorno nuevas y su equivalencia entre la Cloud API y la Edge API, la política de contraseñas y los límites de intentos, y el procedimiento de actualización OTA con sus rutas de recuperación. En el despliegue dejé registrados los incidentes resueltos (la cabecera `X-GitHub-Event` del webhook, el `package-lock.json` desincronizado, el 502 por la expresión regular de nginx y el bloqueo de Cloudflare) y la medida que los previene, que es ejecutar `nginx -t` en el CI. Con ello el equipo cumplió el objetivo de dejar el Sprint 3 desplegado en el VPS, con las Actions en verde y la versión nueva de la App Móvil en Firebase App Distribution.<br><br>**Nikaido Vargas, Javier Masaru**<br>**AV1**<br>Organicé mis actividades de investigación siguiendo las etapas definidas para el proceso de entrevistas: diseño, ejecución, registro y análisis. Coordiné la recopilación y organización de la información y de las evidencias de las entrevistas, manteniendo los resultados estructurados para facilitar su integración con el trabajo de los demás integrantes. Asimismo, consolidé los hallazgos obtenidos para que pudieran ser utilizados en User Personas, User Task Matrix, User Journey Maps y Empathy Maps, cumpliendo con las tareas asignadas dentro del AV1 y contribuyendo a mantener la coherencia entre la investigación de usuarios y los entregables del equipo.<br><br>**TB1**<br>Organicé mis entregables del TB1 en torno a las secciones 5.4.3 y 5.4.4, preparando los mockups, los diagramas de flujo de usuario y sus respectivas descripciones para el informe. También ordené las capturas y evidencias gráficas en el repositorio, procurando que los recursos visuales y su documentación fueran fáciles de consultar e integrar con el trabajo del equipo.<br><br>**AV2**<br>Organicé mis responsabilidades del Sprint 2 en torno a las secciones 6.2.2.2 y 6.2.2.9, priorizando la definición de responsables y la preparación de las evidencias de colaboración. Antes de integrar mis aportes, revisé la versión del informe y trasladé mis modificaciones a una rama de trabajo actualizada, conservando la documentación desarrollada previamente por mis compañeros. También preparé la estructura para registrar los commits, Pull Requests y demás evidencias verificables del Sprint, dejando pendiente su consolidación definitiva hasta que concluyan las actividades correspondientes. De esta manera, mantuve mis entregables organizados y preparados para su posterior integración con el trabajo del equipo.<br><br><br>**Osores Marchese, Pietro**<br>**AV1**<br>Organicé el desarrollo de los artefactos de arquitectura asignados, elaborando de manera progresiva los diagramas C4, los EventStorming y los Domain Message Flows necesarios para documentar la solución. Coordiné estos elementos con las decisiones de dominio y los bounded contexts definidos por el equipo, procurando que los diagramas mantuvieran consistencia entre sí y pudieran ser utilizados por los demás integrantes como base para sus entregables. Además, participé en la elaboración del PPT de la presentación del AV1, integrando los avances del proyecto de manera ordenada y comprensible. De esta forma, cumplí con las tareas asignadas y contribuí a que el equipo contara con documentación arquitectónica y material de presentación coherentes para la entrega.<br><br>**TB1**<br>Organicé mis entregables de documentación y arquitectura en cambios verificables, manteniendo alineados los diagramas, la explicación del dominio y las evidencias de los prototipos. Integré en develop el aporte del Sprint 1 de mis compañeros sin sobrescribir las actualizaciones previas del informe, conservando la trazabilidad de las ramas y sus contribuciones. Revisé los enlaces, las imágenes y la coherencia entre Embedded, Edge y Cloud, y preparé una presentación breve con el logo y las imágenes originales del reporte. Diferencié las funcionalidades implementadas de los controles simulados y de la arquitectura objetivo, facilitando una revisión compartida de los avances y de los pendientes de la entrega.<br><br>**AV2**<br>Trabajé con el equipo en las tareas de software y hardware necesarias para avanzar la integración del dispositivo IoT con el sistema Edge. Me encargué de pulir y optimizar el software de la ESP32-CAM, participé en el ensamblaje de sus componentes físicos y desarrollé el sistema de Edge Computing con reconocimiento facial y gestión del registro de rostros autorizados y no autorizados. Al completar estas tareas, contribuí al objetivo compartido de ejecutar el procesamiento de inteligencia artificial de forma local en una computadora.<br><br><br>**Salcedo Champi, Matias Rodolfo**<br>**AV1**<br>Ordené el Product Backlog con estimación por Story Points y priorización por nivel de importancia, considerando épicas de monitoreo, zonas y accesos, alertas, trazabilidad, experiencia web/mobile, gestión multi-sede, Landing Page y Technical Stories. Además, desarrollé los User Journey Maps As-Is y Empathy Maps para representar la experiencia actual de los arquetipos definidos, tomando como base las entrevistas y los patrones detectados en los segmentos objetivo. Estas actividades ayudaron a que el equipo tuviera una referencia común para planificar la entrega y sustentar las decisiones de producto.<br><br>**TB1 – Sprint 1**<br>Organicé las evidencias del Sprint 1 en el informe y preparé la ejecución local de la Web App y la Cloud API con datos de prueba. Comprobé la consulta de zonas, el estado de los dispositivos y la visualización de alertas a partir de telemetría simulada. Grabé y publiqué el video de navegación, incorporando su enlace y una captura al informe. Estas actividades dejaron una demostración reproducible y facilitaron la revisión de los flujos implementados por el equipo.<br><br>**AV2 – Sprint 2**<br>Planifiqué el cierre de mis entregables (secciones 6.2.2.3, 6.2.2.4, 6.2.2.6 y Project Report Collaboration Insights) en una rama dedicada dentro del flujo GitFlow del equipo, estableciendo criterios claros de trazabilidad para no alterar fechas históricas ni atribuir como completadas tareas sin respaldo en Trello o en ejecución real. Verifiqué de forma sistemática la Landing Page (idiomas español/inglés, vista móvil 390 × 844, navegación por teclado y redirección Get started a la Web App) y documenté 8 capturas propias junto con 14 commits originales y el contraste de metadatos en GitHub. Al integrar las capturas y avances aportados por otros integrantes, aseguré que todo el equipo contara con un registro ordenado, verificable y coherente para la revisión del Sprint.<br><br>**Santillan Alvarado, Melina Liz**<br>**AV1**<br>- Integró los hallazgos de las entrevistas aportadas por el equipo en las User Personas y la User Task Matrix.<br>- Organizó las tareas de los tres arquetipos por frecuencia e importancia para completar la sección 2.3.2.<br>- Consolidó en la sección 2.5 los términos del dominio identificados en entrevistas, reglas de negocio y bounded contexts.<br><br>**TB1**<br>Planifiqué y completé las secciones 5.1 y 5.2 en entregas separadas y verificables. Organicé los recursos visuales del capítulo V, documenté las decisiones mediante tablas y ejemplos, contrasté el contenido con las instrucciones del proyecto y registré cada bloque en commits independientes, facilitando que el equipo pudiera utilizar estas definiciones en los wireframes, mock-ups, prototipos y demás componentes del TB1.<br><br>**AV2**<br>- Organicé las evidencias de la Landing Page, la Web App y la Mobile App según la ficha de evaluación establecida en el anexo.<br>- Estructuré la sección 6.3.3 y verifiqué la coherencia entre cada hallazgo, su evidencia visual, su severidad y su recomendación antes de integrarlos al informe.<br> | **AV1**<br>La planificación de tareas y la construcción de artefactos compartidos favorecieron una coordinación más clara durante AV1. Al trabajar con historias, backlog, mapas de experiencia y lenguaje común, el equipo redujo ambigüedades sobre las necesidades reales de los usuarios y avanzó con responsabilidades más visibles.<br><br>**TB1**<br>Durante TB1, el equipo estableció objetivos y responsables mediante la matriz LACX y el Sprint Backlog, organizó el trabajo con GitFlow, ramas y pull requests, y reunió evidencias verificables del avance del Sprint 1. Esta planificación permitió cumplir los principales objetivos de diseño, implementación y despliegue, aunque se identificó la necesidad de distribuir con mayor equilibrio las contribuciones de código en los siguientes sprints.<br><br>**AV2**<br>Durante AV2, el equipo fijó metas verificables, como las 19 Story Points del Sprint 3, las entrevistas de validación por segmento y la evaluación heurística, y las cumplió con ramas y Pull Requests trazables y con entregas en producción. Quedó pendiente equilibrar la autoría del código, que siguió concentrada en pocas cuentas, y reunir evidencia de validación en una instalación real. |
+| Trabaja en equipo para proporcionar liderazgo en forma conjunta | **Angulo Abud, Juan Carlos**<br>**AV1**<br>Lideré el diseño de la arquitectura de software del proyecto en el Capítulo IV, construyendo el Strategic-Level DDD desde el Event Storming de diseño hasta el descubrimiento de los bounded contexts candidatos y su mapeo, y extendiendo después ese trabajo al Tactical DDD de los bounded contexts restantes del sistema. También impulsé el arranque del proyecto al completar el Lean UX Process del Capítulo I (problem statements, assumptions, hypothesis statements y canvas), coordinando con mis compañeros para que esas decisiones de producto quedaran alineadas con la definición del segmento objetivo que el equipo cerró después.<br><br>**TB1**<br>En el Sprint 1 asumí el liderazgo de la Cloud API, según la matriz de la sección 6.2.1.2, y me encargué de las tareas del backend que sostienen el circuito principal: el registro de dispositivos asociado a una zona (T-01.1), el estado en línea y la última lectura de cada dispositivo (T-02.1), el CRUD de zonas restringidas (T-04.1), la regla de alerta de apertura de puerta desde la ingesta de telemetría (T-05.3), el listado de alertas filtrable (T-08.1), la autenticación con JWT (T-15.1) y el control de acceso por propietario (T-23.1). Colaboré con Pietro Osores en el endpoint `/frames` (T-05.2), donde conecté su módulo de visión con el flujo de lecturas y alertas. También contribuí al código de la Web App, la Landing Page y la App Móvil, y a la configuración de los Dockerfiles de producción de los servicios.<br><br>**AV2**<br>Asumí la conducción técnica del cierre del producto como Team Leader y responsable de la Cloud API, y la compartí con Rommel Hurtado en la planificación, la documentación de servicios y el despliegue del Sprint 3. Integré los cuatro componentes en un solo circuito funcional: incorporé a la Cloud API el módulo de Facturación y Suscripciones con planes, precios y una pasarela de pago simulada, y la reflejé en los diagramas C4 y en la Web App. Definí el flujo de entrega común, con GitFlow, Pull Requests, integración continua y despliegue automático desde `develop` en todos los repositorios, y publiqué la Landing Page, la Web App y la API en producción, además de distribuir la App Móvil por Firebase App Distribution. Para que Pietro Osores pudiera continuar con el dispositivo, corregí el firmware del ESP32-CAM de modo que el portal de configuración abra aunque la cámara falle, y documenté cómo poner en marcha un nuevo Edge. Verifiqué el Edge en vivo con video, seguimiento facial y actualización OTA. En el informe documenté los 33 endpoints de la Cloud API con capturas de Swagger, elaboré la evaluación heurística de la Web App y el guion del video About-the-Product, grabé la narración del video y redacté mi Individual Member Performance Report. | **AV1**<br>Durante AV1, el equipo logró convertir información inicial del problema en artefactos accionables para el proyecto. La participación de cada integrante permitió sostener una visión compartida del producto y tomar decisiones con mayor criterio al momento de priorizar requisitos, organizar evidencias y conectar cada entrega con los objetivos de SECURIOT.<br><br>**TB1**<br>Durante TB1, el equipo coordinó el diseño y la implementación inicial de SECURIOT distribuyendo responsabilidades entre UI/UX, arquitectura, IoT, desarrollo, pruebas, despliegue y documentación. El liderazgo compartido permitió integrar los aportes individuales en una primera versión funcional y desplegada de la Landing Page, la Web App y los servicios, manteniendo una visión común del producto y tomando decisiones técnicas de manera colaborativa.<br><br>**AV2**<br>Durante AV2, el equipo repartió el cierre del producto entre la validación con usuarios, el cierre técnico de los Sprints 2 y 3 y el ensamblaje del dispositivo con el Edge, y lo integró en un producto desplegado: la Landing Page, la Web App y la Cloud API en producción, la App Móvil en Firebase App Distribution y el dispositivo con procesamiento local. El liderazgo conjunto se apoyó en acuerdos entre quienes cerraron cada frente, como la planificación del Sprint 3 entre Rommel Hurtado y Juan Angulo y el trabajo de Pietro Osores en el dispositivo y el Edge. |
+|  | **Aquino Solorzano, Daniel Jonatan**<br>**AV1**<br>Asumí un rol de coliderazgo en la fase de investigación de usuarios al estructurar la estrategia de empatización para tres segmentos objetivo del proyecto, coordinando activamente con el equipo la formulación y validación de las guías de entrevista para asegurar un enfoque coherente. Asimismo, lideré operativamente la recolección de hallazgos al gestionar y ejecutar directamente las sesiones sincrónicas por Google Meet con los dos primeros segmentos (completando tres entrevistas del primero y dos del segundo), compartiendo periódicamente los avances y facilitando la toma de decisiones compartida dentro del equipo para ajustar el rumbo del análisis según los datos obtenidos.<br><br>**TB1**<br>Coordiné de forma colaborativa para poder hacer la repartición equitativa del diseño UI de nuestra solución. Tomando el liderazgo en el desarrollo y documentación de los wireframes y wireflows de la aplicación web y móvil.<br><br>**AV2**<br>Asumí el coliderazgo metodológico y operativo en la etapa de validación del producto al diseñar la guía de preguntas para las Validation Interviews (sección 6.3.1), orientadas a evaluar de forma directa la solución implementada (Web App, App Móvil y nodo IoT) con los segmentos objetivo de SecurIoT. Conduje de manera activa la ejecución del levantamiento de retroalimentación cualitativa aportando con 4 entrevistas de validación a representantes clave de los segmentos de Administrador de Seguridad Patrimonial y Personal de Vigilancia In Situ. A partir de estas sesiones, lideré la estructuración del registro descriptivo de hallazgos (sección 6.3.2), identificando oportunidades de mejora en la ergonomía de la interfaz móvil, la claridad de los metadatos de las alertas en tiempo real y la visualización de los eventos críticos, facilitando estos insumos al equipo técnico para guiar los ajustes funcionales del sistema. |  |
+|  | **Hurtado Balcazar, Rommel Daniel**<br>**AV1**<br>Fomenté el trabajo colaborativo y organicé la delegación de tareas para el AV1. Desarrollé la idea de la startup, planteando su definición, así como el análisis de los antecedentes y la problemática. Por último, gracias a la recopilación de información de Lean UX, pude determinar el segmento objetivo en el cual se enfocará este servicio.<br><br>**TB1**<br>Lideré el diseño del dispositivo IoT en la sección 5.6. Definí el SecurIoT Vision Node a partir de seis criterios que reúnen decisiones de otros integrantes: el contrato /frames e /ingest del Edge API (sección 4.2.4); la guía de estilos IoT de la sección 5.1.2, para que el LED y el buzzer usen los mismos estados que la Web App; los hallazgos de las entrevistas sobre falsas alarmas, ruido industrial y normas de evacuación de INDECI. Documenté el circuito en Wokwi y la máquina de estados del nodo, junto con sus flujos de interacción. También me hice cargo de la sección 6.1 (Software Configuration Management).<br><br>**AV2**<br>Coliderazgo en el Sprint 3 al compartir con Juan Angulo la conducción técnica del cierre del producto, en tres frentes que dependían unos de otros: la planificación, la documentación de servicios y el despliegue. En la planificación (sección 6.2.3.1) fijé con el equipo el Sprint Goal de poner el motor de reglas y el dispositivo en manos del operador, y repartí la carga en tres historias de usuario sumando 19 Story Points (US-07: 8, US-14: 8, US-03: 3). Participé en la reunión de planificación con los siete integrantes para que todos conocieran el alcance antes de empezar. En la documentación de servicios (sección 6.2.3.7) coordiné con quienes construyeron la Cloud API y la Edge API para que cada endpoint nuevo quedara descrito con su método, ruta, autenticación y códigos de respuesta, de modo que los integrantes de la Web App y la App Móvil pudieran consumirlos sin preguntar al autor del backend. En el despliegue (sección 6.2.3.8) documenté junto al equipo la cadena de CI/CD de los repositorios, el uso de Dokploy y la actualización OTA del firmware, y registré el estado de cada repositorio para que el equipo supiera qué estaba desplegado y qué dependía de otra persona. |  |
+|  | **Nikaido Vargas, Javier Masaru**<br>**AV1**<br>Participé activamente en la fase de investigación de usuarios mediante el diseño, realización y documentación de entrevistas para SECURIOT. Contribuí en la preparación de las preguntas, la ejecución de las entrevistas, la organización de las evidencias y el análisis de los resultados obtenidos. A partir de esta información identifiqué patrones, necesidades y problemas relevantes, compartiendo los hallazgos con el equipo para apoyar la elaboración de los artefactos de Needfinding y la definición de requisitos del producto.<br><br>**TB1**<br>Contribuí al desarrollo y documentación de las interfaces de SecurIoT mediante la elaboración de mockups de alta fidelidad y Applications User Flow Diagrams para las aplicaciones web y móvil. Asimismo, participé en el diseño visual de la Landing Page, coordinando mis aportes con las propuestas del equipo para mantener una identidad visual consistente y representar los principales recorridos de los usuarios.<br><br>**AV2**<br>Durante la preparación de la AV2, contribuí a la organización documental del Sprint 2 mediante la elaboración de una propuesta de matriz LACX, definiendo las responsabilidades principales relacionadas con la Landing Page, Web App, Cloud API, Edge/IoT, Mobile, Testing/QA, DevOps y documentación. Asimismo, estructuré el análisis de colaboración del equipo, identificando contribuciones verificables en GitHub y diferenciando la planificación de las actividades efectivamente realizadas. Estos aportes buscaron proporcionar una referencia común para facilitar la coordinación de los integrantes y la integración progresiva de sus entregables. |  |
+|  | **Osores Marchese, Pietro**<br>**AV1**<br>Participé activamente en la definición y representación de la arquitectura de SECURIOT, encargándome de la elaboración de los diagramas C4 necesarios para comunicar la estructura de la solución en sus distintos niveles. Asimismo, desarrollé los EventStorming y los diagramas de flujo de mensajes del dominio, representando la interacción entre actores, comandos, eventos, políticas y bounded contexts. Estos artefactos permitieron que el equipo tuviera una visión compartida de la arquitectura y de las responsabilidades de cada componente, facilitando la coordinación entre los integrantes y sirviendo como referencia para el desarrollo de las demás secciones del proyecto. También contribuí a la preparación de la presentación del AV1, organizando visualmente los principales resultados alcanzados por el equipo.<br><br>**TB1**<br>Contribuí al liderazgo técnico de la entrega desde el aspecto Edge/IoT, actualizando los diagramas C4 para separar el hardware, la Embedded Application y la Edge API, y representar la base SQLite local del Edge de forma independiente de PostgreSQL en la nube. Complementé el Big Picture EventStorming con una explicación de sus etapas y recorridos, facilitando una interpretación compartida del dominio. También documenté los prototipos web y móvil con sus videos y preparé la presentación del producto, conectando el problema, la solución, la arquitectura, la implementación y el modelado del circuito. Estos materiales proporcionaron al equipo referencias comunes para comunicar y revisar los avances de SECURIOT.<br><br>**AV2**<br>Contribuí al liderazgo técnico conjunto desde los componentes Embedded y Edge de SecurIoT. Pulí y optimicé el software embebido del dispositivo basado en ESP32-CAM y participé en el ensamblaje de sus componentes físicos. Asimismo, desarrollé y finalicé el sistema de Edge Computing, integrando modelos de inteligencia artificial para el reconocimiento facial y la gestión del registro de rostros autorizados y no autorizados, con ejecución local en una computadora. Estos aportes ayudaron al equipo a integrar las capacidades del dispositivo y el procesamiento local en la solución. |  |
+|  | **Salcedo Champi, Matias Rodolfo**<br>**AV1**<br>Participé en la definición de requisitos iniciales del producto a partir de los hallazgos del proceso de needfinding. Elaboré y organicé User Stories con criterios de aceptación en formato Gherkin, incluyendo historias asociadas a la Landing Page y Technical Stories necesarias para sostener la solución. También trabajé el Impact Mapping para relacionar el objetivo de negocio con actores, impactos esperados y funcionalidades, evitando que el backlog quedara como una lista aislada de tareas sin conexión con el valor del producto.<br><br>**TB1 – Sprint 1**<br>Asumí la responsabilidad del aspecto Landing Page dentro de la matriz de líderes y colaboradores del Sprint 1. Además, contribuí a consolidar la documentación del Capítulo VI, relacionando el objetivo del sprint, las historias seleccionadas y las tareas del backlog con las evidencias de implementación. Reuní capturas de Trello, Swagger, la Web App y las contribuciones del repositorio para que el equipo contara con referencias concretas al revisar los avances de la entrega.<br><br>**AV2 – Sprint 2**<br>Coordiné la consolidación documental y de trazabilidad del Sprint 2 junto con el seguimiento de la Landing Page. Lideré el levantamiento verificado del tablero de Trello del equipo (10 historias por 53 SP y 13 tareas técnicas diferenciadas), relacionando cada avance con sus commits reales en GitHub y con las evidencias de ejecución de la Landing Page y la Web App. Además, coordiné la integración de mis aportes con los pull requests recientes del equipo (PR #36, #38 y #39) en develop, manteniendo intactas las contribuciones de mis compañeros y señalando con transparencia qué evidencias técnicas de Edge y hardware seguían pendientes de cierre por sus respectivos responsables. |  |
+|  | **Santillan Alvarado, Melina Liz**<br>**AV1**<br>- Propuso sustentar las tres User Personas exclusivamente con las entrevistas y sus análisis.<br>- Revisó la correspondencia entre los hallazgos de las entrevistas y los atributos incluidos en cada arquetipo.<br>- Validó que la User Task Matrix contuviera tareas del dominio independientes de las funcionalidades de SECURIOT.<br>- Definió el alcance del Ubiquitous Language limitado a términos del negocio y sin conceptos técnicos de ingeniería de software.<br><br>**TB1**<br>Definí las guías de estilo generales y específicas para web, móvil e IoT de SecurIoT, manteniendo una correspondencia consistente entre la identidad visual y los estados operativos del producto. Asimismo, estructuré la arquitectura de información de la Landing Page, el panel web y la aplicación móvil, estableciendo criterios comunes de organización, etiquetado, búsqueda, navegación y metadatos para que las siguientes propuestas de interfaz partieran de una base compartida.<br><br>**AV2**<br>- Propuse y desarrollé la evaluación heurística de la Landing Page, la Web App y la Mobile App.<br>- Revisé los flujos evaluados y consolidé los hallazgos con evidencia visual, severidad, heurística vulnerada y recomendaciones en la sección 6.3.3.<br> |  |
+| Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos | **Angulo Abud, Juan Carlos**<br>**AV1**<br>Planifiqué el Capítulo IV en dos entregas dentro del sprint, primero el diseño estratégico y después el táctico, para poder avanzar en paralelo sin bloquear las secciones de requerimientos y UX que dependían de decisiones de arquitectura ya cerradas. Mantuve cada bounded context documentado y versionado en el repositorio a medida que quedaba definido, y prioricé cerrar primero el Lean UX Process para destrabar la definición del segmento objetivo del equipo, cumpliendo con los plazos que nos fijamos para el AV1.<br><br>**TB1**<br>En el Sprint 1 planifiqué el backend de la Cloud API y la Edge API a partir de los criterios de aceptación de las User Stories P0. Para cada tarea escribí primero las pruebas e2e en estado fallido y luego implementé la funcionalidad hasta hacerlas pasar, de modo que cada criterio quedó respaldado por una prueba. Trabajé con GitFlow, con ramas `feature/*` hacia `develop` y commits convencionales, lo que permitió rastrear cada tarea del Sprint Backlog hasta su commit. Dejé documentadas en el README de cada repositorio las variables de entorno y la topología de despliegue (VPS para la Cloud API y la Web App, Edge API en una máquina local de la red de la cámara), para que el resto del equipo pudiera ejecutar el producto sin depender de mí.<br><br>**AV2**<br>Planifiqué el cierre del producto en tareas que otros integrantes pudieran tomar sin depender de mí: dejé escritos los criterios de ramas, Pull Requests y despliegue en el README de cada repositorio, y agregué la prueba `nginx -t` al CI de la Web App después de un incidente en producción, para que el mismo error no se repita. Mantuve la regla de integrar `feature/*` en `develop` y `develop` en `main` con CI en verde, y activé la protección de ramas donde el plan de GitHub lo permite. Cuando Rommel Hurtado fijó el Sprint Goal y las 19 Story Points del Sprint 3, repartí con él el trabajo de documentación y despliegue, y registré los incidentes resueltos y la medida que previene cada uno. Cumplí la meta de dejar la Landing Page, la Web App y la API en producción con las Actions en verde, la versión nueva de la App Móvil en Firebase y una guía de instalación del Edge para quien continúe con el hardware. También acepté la reasignación de tareas del informe: completé secciones del Sprint 2 que le correspondían a otro integrante, con la misma plantilla que el Sprint 1, y validé que el informe no tuviera secciones vacías. | **AV1**<br>La planificación de tareas y la construcción de artefactos compartidos favorecieron una coordinación más clara durante AV1. Al trabajar con historias, backlog, mapas de experiencia y lenguaje común, el equipo redujo ambigüedades sobre las necesidades reales de los usuarios y avanzó con responsabilidades más visibles.<br><br>**TB1**<br>Durante TB1, el equipo estableció objetivos y responsables mediante la matriz LACX y el Sprint Backlog, organizó el trabajo con GitFlow, ramas y pull requests, y reunió evidencias verificables del avance del Sprint 1. Esta planificación permitió cumplir los principales objetivos de diseño, implementación y despliegue, aunque se identificó la necesidad de distribuir con mayor equilibrio las contribuciones de código en los siguientes sprints.<br><br>**AV2**<br>Durante AV2, el equipo fijó metas verificables, como las 19 Story Points del Sprint 3, las entrevistas de validación por segmento y la evaluación heurística, y las cumplió con ramas y Pull Requests trazables y con entregas en producción. Quedó pendiente equilibrar la autoría del código, que siguió concentrada en pocas cuentas, y reunir evidencia de validación en una instalación real. |
+|  | **Aquino Solorzano, Daniel Jonatan**<br>**AV1**<br>Fomenté un espacio de trabajo integrador y abierto a la retroalimentación al definir, junto a mis compañeros, el cronograma y las metas para el levantamiento de información cualitativa de tres segmentos objetivo. Organicé las tareas correspondientes mediante una planificación clara de los tiempos de contacto, la logística de las sesiones remotas por Google Meet y el registro detallado de las respuestas, cumpliendo puntualmente con el objetivo trazado al ejecutar con éxito las cinco entrevistas asignadas (tres del segmento inicial y dos del segundo) y entregando al equipo un repositorio estructurado de evidencias clave para el diseño de la solución.<br><br>**TB1**<br>Implementación de los diagramas de wireflows para poder sustentar los flujos y userflows goals que se tienen previstos para cada user persona<br><br>**AV2**<br>Establecí el cronograma y los objetivos de cobertura para la fase de validación con usuarios en estrecha coordinación con el equipo, planificando la logística de las sesiones de entrevista sincrónicas para evitar retrasos en el cierre de la entrega AV2. Documenté y consolidé rigurosamente las evidencias audiovisuales y los resúmenes analíticos de las 4 entrevistas asignadas, integrando los resultados en el repositorio mediante ramas de trabajo y pull requests trazables. Asimismo, coordiné de forma proactiva con los responsables de la evaluación heurística (sección 6.3.3) para contrastar las fricciones reportadas por los usuarios durante las entrevistas con las severidades identificadas bajo los principios de Nielsen, garantizando que el equipo contara con una base empírica sólida y coherente para sustentar las recomendaciones de usabilidad e iteraciones del producto. |  |
+|  | **Hurtado Balcazar, Rommel Daniel**<br>**AV1**<br>Ordené la asignación de tareas para desarrollar correctamente el primer avance del trabajo final, logrando un trabajo organizado, dentro del plazo y acorde con los requisitos solicitados. Asimismo, integré los hallazgos recopilados por el equipo durante el proceso de Lean UX para determinar el segmento objetivo. <br><br>**TB1**<br>Para el 5.6 y el 6.1 me propuse dos metas, una por sección, y las desarrollé en ramas propias de GitFlow. Entregué cada sección en su propio pull request (#27 y #28) el 6 de octubre. Así mis compañeros podían revisarlas y usarlas mientras avanzaban en el Sprint 1. Antes de redactar, revisé lo que ya habían documentado otros integrantes: el bounded context de Detección y Relay de Borde; la guía de estilos IoT y la arquitectura de información; los hallazgos de las entrevistas; los repositorios y commits reales de cada producto. Con esa revisión, el dispositivo y las reglas de configuración respetaron decisiones ya tomadas por el equipo en lugar de reemplazarlas. Ajusté el contenido de ambas secciones y lo integré en develop sin sobrescribir los avances del Capítulo VI de mis compañeros.<br><br>**AV2**<br>Planifiqué el Sprint 3 partiendo de las conclusiones del Sprint 2: como la concentración de commits en un solo integrante se repitió y ninguna función nueva tenía verificación en el dispositivo físico, dejé escrito en la retrospectiva que el sprint distingue lo comprobado por las pruebas automáticas de lo pendiente de hardware, para fijar metas que el equipo pudiera cumplir y comprobar. Establecí la meta del sprint y la velocidad de 19 SP, y registré aparte, en una tabla de siete frentes (control físico, aprovisionamiento, presencia del dispositivo, cuentas y notificaciones, reconocimiento facial, entrega continua y seguridad de los repositorios), el trabajo complementario que surgió de operar el sistema, aclarando que no se le asignaron Story Points para no alterar la velocidad. Para que los demás integrantes pudieran trabajar sin depender de una sola persona, documenté las variables de entorno nuevas y su equivalencia entre la Cloud API y la Edge API, la política de contraseñas y los límites de intentos, y el procedimiento de actualización OTA con sus rutas de recuperación. En el despliegue dejé registrados los incidentes resueltos (la cabecera `X-GitHub-Event` del webhook, el `package-lock.json` desincronizado, el 502 por la expresión regular de nginx y el bloqueo de Cloudflare) y la medida que los previene, que es ejecutar `nginx -t` en el CI. Con ello el equipo cumplió el objetivo de dejar el Sprint 3 desplegado en el VPS, con las Actions en verde y la versión nueva de la App Móvil en Firebase App Distribution. |  |
+|  | **Nikaido Vargas, Javier Masaru**<br>**AV1**<br>Organicé mis actividades de investigación siguiendo las etapas definidas para el proceso de entrevistas: diseño, ejecución, registro y análisis. Coordiné la recopilación y organización de la información y de las evidencias de las entrevistas, manteniendo los resultados estructurados para facilitar su integración con el trabajo de los demás integrantes. Asimismo, consolidé los hallazgos obtenidos para que pudieran ser utilizados en User Personas, User Task Matrix, User Journey Maps y Empathy Maps, cumpliendo con las tareas asignadas dentro del AV1 y contribuyendo a mantener la coherencia entre la investigación de usuarios y los entregables del equipo.<br><br>**TB1**<br>Organicé mis entregables del TB1 en torno a las secciones 5.4.3 y 5.4.4, preparando los mockups, los diagramas de flujo de usuario y sus respectivas descripciones para el informe. También ordené las capturas y evidencias gráficas en el repositorio, procurando que los recursos visuales y su documentación fueran fáciles de consultar e integrar con el trabajo del equipo.<br><br>**AV2**<br>Organicé mis responsabilidades del Sprint 2 en torno a las secciones 6.2.2.2 y 6.2.2.9, priorizando la definición de responsables y la preparación de las evidencias de colaboración. Antes de integrar mis aportes, revisé la versión del informe y trasladé mis modificaciones a una rama de trabajo actualizada, conservando la documentación desarrollada previamente por mis compañeros. También preparé la estructura para registrar los commits, Pull Requests y demás evidencias verificables del Sprint, dejando pendiente su consolidación definitiva hasta que concluyan las actividades correspondientes. De esta manera, mantuve mis entregables organizados y preparados para su posterior integración con el trabajo del equipo. |  |
+|  | **Osores Marchese, Pietro**<br>**AV1**<br>Organicé el desarrollo de los artefactos de arquitectura asignados, elaborando de manera progresiva los diagramas C4, los EventStorming y los Domain Message Flows necesarios para documentar la solución. Coordiné estos elementos con las decisiones de dominio y los bounded contexts definidos por el equipo, procurando que los diagramas mantuvieran consistencia entre sí y pudieran ser utilizados por los demás integrantes como base para sus entregables. Además, participé en la elaboración del PPT de la presentación del AV1, integrando los avances del proyecto de manera ordenada y comprensible. De esta forma, cumplí con las tareas asignadas y contribuí a que el equipo contara con documentación arquitectónica y material de presentación coherentes para la entrega.<br><br>**TB1**<br>Organicé mis entregables de documentación y arquitectura en cambios verificables, manteniendo alineados los diagramas, la explicación del dominio y las evidencias de los prototipos. Integré en develop el aporte del Sprint 1 de mis compañeros sin sobrescribir las actualizaciones previas del informe, conservando la trazabilidad de las ramas y sus contribuciones. Revisé los enlaces, las imágenes y la coherencia entre Embedded, Edge y Cloud, y preparé una presentación breve con el logo y las imágenes originales del reporte. Diferencié las funcionalidades implementadas de los controles simulados y de la arquitectura objetivo, facilitando una revisión compartida de los avances y de los pendientes de la entrega.<br><br>**AV2**<br>Trabajé con el equipo en las tareas de software y hardware necesarias para avanzar la integración del dispositivo IoT con el sistema Edge. Me encargué de pulir y optimizar el software de la ESP32-CAM, participé en el ensamblaje de sus componentes físicos y desarrollé el sistema de Edge Computing con reconocimiento facial y gestión del registro de rostros autorizados y no autorizados. Al completar estas tareas, contribuí al objetivo compartido de ejecutar el procesamiento de inteligencia artificial de forma local en una computadora. |  |
+|  | **Salcedo Champi, Matias Rodolfo**<br>**AV1**<br>Ordené el Product Backlog con estimación por Story Points y priorización por nivel de importancia, considerando épicas de monitoreo, zonas y accesos, alertas, trazabilidad, experiencia web/mobile, gestión multi-sede, Landing Page y Technical Stories. Además, desarrollé los User Journey Maps As-Is y Empathy Maps para representar la experiencia actual de los arquetipos definidos, tomando como base las entrevistas y los patrones detectados en los segmentos objetivo. Estas actividades ayudaron a que el equipo tuviera una referencia común para planificar la entrega y sustentar las decisiones de producto.<br><br>**TB1 – Sprint 1**<br>Organicé las evidencias del Sprint 1 en el informe y preparé la ejecución local de la Web App y la Cloud API con datos de prueba. Comprobé la consulta de zonas, el estado de los dispositivos y la visualización de alertas a partir de telemetría simulada. Grabé y publiqué el video de navegación, incorporando su enlace y una captura al informe. Estas actividades dejaron una demostración reproducible y facilitaron la revisión de los flujos implementados por el equipo.<br><br>**AV2 – Sprint 2**<br>Planifiqué el cierre de mis entregables (secciones 6.2.2.3, 6.2.2.4, 6.2.2.6 y Project Report Collaboration Insights) en una rama dedicada dentro del flujo GitFlow del equipo, estableciendo criterios claros de trazabilidad para no alterar fechas históricas ni atribuir como completadas tareas sin respaldo en Trello o en ejecución real. Verifiqué de forma sistemática la Landing Page (idiomas español/inglés, vista móvil 390 × 844, navegación por teclado y redirección Get started a la Web App) y documenté 8 capturas propias junto con 14 commits originales y el contraste de metadatos en GitHub. Al integrar las capturas y avances aportados por otros integrantes, aseguré que todo el equipo contara con un registro ordenado, verificable y coherente para la revisión del Sprint. |  |
+|  | **Santillan Alvarado, Melina Liz**<br>**AV1**<br>- Integró los hallazgos de las entrevistas aportadas por el equipo en las User Personas y la User Task Matrix.<br>- Organizó las tareas de los tres arquetipos por frecuencia e importancia para completar la sección 2.3.2.<br>- Consolidó en la sección 2.5 los términos del dominio identificados en entrevistas, reglas de negocio y bounded contexts.<br><br>**TB1**<br>Planifiqué y completé las secciones 5.1 y 5.2 en entregas separadas y verificables. Organicé los recursos visuales del capítulo V, documenté las decisiones mediante tablas y ejemplos, contrasté el contenido con las instrucciones del proyecto y registré cada bloque en commits independientes, facilitando que el equipo pudiera utilizar estas definiciones en los wireframes, mock-ups, prototipos y demás componentes del TB1.<br><br>**AV2**<br>- Organicé las evidencias de la Landing Page, la Web App y la Mobile App según la ficha de evaluación establecida en el anexo.<br>- Estructuré la sección 6.3.3 y verifiqué la coherencia entre cada hallazgo, su evidencia visual, su severidad y su recomendación antes de integrarlos al informe.<br> |  |
 
 **Datos de GitHub para el Student Outcome 5.** En los repositorios de código se integraron 66 Pull Requests, todos de la cuenta `Sve-nnN` (Juan Angulo). En el repositorio del informe se integraron 50 Pull Requests y siete cuentas tienen commits (de 9 a 49 cada una). Estas cifras describen participación en GitHub y no valoran la calidad de los aportes. Detalle en la sección "Project Report Collaboration Insights" y en el Anexo D.
 
@@ -453,7 +465,6 @@ Como startup, Centinela Labs opera bajo un modelo de negocio escalable basado en
 | <img src="docs/assets/chaper1/IMGs/members/juan%20headshot.jpg" width="200"/> |**Angulo Juan Carlos - U202317692** <br><br> Tengo 24 años y curso Ingeniería de Software en el séptimo ciclo. Me considero una persona orientada a objetivos, me gusta tomar la iniciativa dentro del equipo y meterme de lleno a resolver el problema en vez de quedarme solo en la parte de planificación. <br><br> Soy desarrollador web con varios años de experiencia, y he trabajado con un buen número de clientes tanto nacionales como internacionales, desde proyectos pequeños hasta integraciones más complejas. Además del desarrollo, el posicionamiento web (SEO) es algo que me apasiona particularmente, y suelo combinar ambas disciplinas en los proyectos que tomo. Parte de mi trabajo se puede ver en mi portafolio personal, [juan-tech.com](https://juan-tech.com). |
 | <img src="docs/assets/chaper1/IMGs/members/melina.jpg" width="200"/> | **Santillan Alvarado Melina Liz - U202216058** <br><br> Soy Melina Liz Santillan Alvarado, tengo 22 años y soy estudiante de Ingeniería de Software. Me considero una persona responsable, organizada y atenta a los detalles, con capacidad de adaptación y disposición para el aprendizaje continuo. <br><br> En desarrollo web, tengo mayor experiencia en frontend y utilizo tecnologías como HTML, CSS, JavaScript, TypeScript, Vue.js y Angular. En desarrollo móvil, cuento con conocimientos en Kotlin y Flutter. También tengo conocimientos en desarrollo backend con .NET y Spring Boot, construcción de APIs REST, bases de datos relacionales y control de versiones con Git y GitHub. <br><br> Puedo aportar al equipo en el diseño e implementación de interfaces, el desarrollo frontend, la integración con servicios backend, la organización del trabajo y la aplicación de buenas prácticas de desarrollo. |
 
-<div style="page-break-after: always;"></div>
 
 ## 1.2. Solution Profile
 
@@ -645,7 +656,6 @@ Cada Feature Assumption tiene su hypothesis statement correspondiente, siguiendo
 | **7. What's the most important thing we need to learn first?** <br> (Lo más importante que aprender primero) | Si un administrador de seguridad de una pyme industrial confía lo suficiente en una alerta generada automáticamente por sensores IoT como para activar un protocolo de respuesta sin verificación humana previa, y si el precio de suscripción propuesto es percibido como accesible frente a la vigilancia tradicional. |
 | **8. What's the least amount of work we can do to learn the next most important thing?** <br> (El experimento mínimo viable) | Un prototipo de la cadena dispositivo → Edge API → Cloud API → dashboard Web, con un solo tipo de sensor y una sola zona simulada, presentado a administradores de seguridad de 2 o 3 pymes industriales para validar percepción de confianza y de precio, sin necesidad de desplegar el hardware final ni la aplicación móvil. |
 
-<div style="page-break-after: always;"></div>
 
 ## 1.3. Segmentos objetivo
 
@@ -720,7 +730,6 @@ Frente a **Verisure**, la fortaleza a enfrentar es su marca reconocida y su inst
 
 Frente a **Verkada**, la fortaleza a enfrentar es su plataforma madura y su respaldo de capital para expandirse en la región; la debilidad a aprovechar es que su estructura de costo por dispositivo es imposible de pagar para una pyme peruana y que, a la fecha de esta investigación, no se encontró oficina ni distribuidor propio en el país. La táctica es ofrecer el mismo tipo de propuesta (cámaras con IA, decisión en el borde, panel centralizado) a un precio pensado desde el inicio para el presupuesto de una pyme, con soporte en español y en el mismo huso horario. Esa ventana no es eterna: si Verkada entra directamente al Perú con el mismo impulso que ya muestra en el resto de la región, la brecha se cierra rápido, lo que hace que el momento de consolidar clientes en el segmento pyme sea ahora.
 
-<div style="page-break-after: always;"></div>
 
 ## 2.2. Entrevistas
 
@@ -1086,7 +1095,7 @@ Todas las entrevistas fueron realizadas de manera virtual mediante **Google Meet
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview1.png" alt="Entrevista a Bianca Beltrán" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview1.png" alt="Entrevista a Bianca Beltrán" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1115,7 +1124,7 @@ Finaliza expresando interés en incorporar una solución con visión computariza
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview2.png" alt="Entrevista a Nadia Cardenas" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview2.png" alt="Entrevista a Nadia Cardenas" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1144,7 +1153,7 @@ Finaliza mostrando una postura favorable hacia una solución automatizada con vi
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview3.png" alt="Entrevista a Dante Zavala" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview3.png" alt="Entrevista a Dante Zavala" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1175,7 +1184,7 @@ Finaliza expresando interés en una plataforma con visión computarizada e IA pa
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg2/interview1.png" alt="Entrevista a Julieta Cordero" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg2/interview1.png" alt="Entrevista a Julieta Cordero" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1204,7 +1213,7 @@ Finaliza mostrando una actitud receptiva hacia la implementación de una aplicac
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg2/interview2.png" alt="Entrevista a Christopher Cabán" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg2/interview2.png" alt="Entrevista a Christopher Cabán" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1229,7 +1238,7 @@ A partir de la entrevista realizada a Christopher Cabán, de 41 años y resident
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg2/samuel-alzamora.png" alt="Entrevista a Samuel Alzamora" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg2/samuel-alzamora.png" alt="Entrevista a Samuel Alzamora" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1264,7 +1273,7 @@ Respecto a SECURIOT, considera que las alertas deben ser rápidas, claras y cont
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg3/marco-salvador.png" alt="Entrevista a Marco Salvador" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg3/marco-salvador.png" alt="Entrevista a Marco Salvador" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1293,7 +1302,7 @@ Al evaluar nuevas tecnologías, considera importantes factores como la confiabil
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg3/aldair-salas.png" alt="Entrevista a Aldair Salas" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg3/aldair-salas.png" alt="Entrevista a Aldair Salas" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1322,7 +1331,7 @@ Aldair considera beneficioso disponer de una plataforma que permita visualizar r
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg3/dania-cardenas.png" alt="Entrevista a Dania Cárdenas" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg3/dania-cardenas.png" alt="Entrevista a Dania Cárdenas" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -1523,7 +1532,6 @@ A partir del análisis de las nueve entrevistas se establecen los siguientes hal
 
 En conjunto, los hallazgos respaldan la propuesta de SECURIOT como una solución orientada a transformar un modelo de seguridad principalmente reactivo y fragmentado en uno **proactivo, centralizado y basado en alertas contextualizadas**, manteniendo al personal responsable dentro del proceso de validación y respuesta.
 
-<div style="page-break-after: always;"></div>
 
 ## 2.3. Needfinding
 
@@ -1534,7 +1542,7 @@ Las siguientes User Personas sintetizan los patrones identificados en las entrev
 #### Administrador de Seguridad Patrimonial
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/user-personas/user-persona-administrador-seguridad.png" alt="User Persona del Administrador de Seguridad Patrimonial" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/user-personas/user-persona-administrador-seguridad.png" alt="User Persona del Administrador de Seguridad Patrimonial" width="720"/>
 </p>
 
 **Interpretación analítica.** Este arquetipo necesita confianza operativa antes que mayor cantidad de información: las alertas deben ser oportunas, precisas y verificables. La compatibilidad con la infraestructura existente, la reducción de falsos positivos, la trazabilidad y el cumplimiento de las normas de evacuación condicionan la aceptación de SECURIOT.
@@ -1542,7 +1550,7 @@ Las siguientes User Personas sintetizan los patrones identificados en las entrev
 #### Personal de Vigilancia In Situ
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/user-personas/user-persona-vigilante.png" alt="User Persona del Personal de Vigilancia In Situ" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/user-personas/user-persona-vigilante.png" alt="User Persona del Personal de Vigilancia In Situ" width="720"/>
 </p>
 
 **Interpretación analítica.** Este arquetipo opera bajo presión, en movimiento y con conectividad limitada. SECURIOT debe priorizar información inmediata y fácil de interpretar, reducir los pasos durante la atención y considerar las restricciones reales de batería, señal, ruido e iluminación del entorno industrial.
@@ -1550,7 +1558,7 @@ Las siguientes User Personas sintetizan los patrones identificados en las entrev
 #### Gerente o Dueño de Pyme Industrial
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/user-personas/user-persona-gerente-pyme.png" alt="User Persona del Gerente o Dueño de Pyme Industrial" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/user-personas/user-persona-gerente-pyme.png" alt="User Persona del Gerente o Dueño de Pyme Industrial" width="720"/>
 </p>
 
 **Interpretación analítica.** Este arquetipo necesita una visión clara y consolidada de la seguridad para supervisar el negocio incluso cuando no se encuentra en las instalaciones. Las alertas comprensibles, el acceso remoto y el historial de incidentes le permiten proteger los activos y evaluar el funcionamiento y el valor de las medidas de seguridad.
@@ -1590,7 +1598,7 @@ Los siguientes User Journey Maps representan el recorrido actual de los tres arq
 En el caso de Carlos Mendoza, el recorrido comienza con la supervisión de cámaras, controles de acceso y bitácoras que funcionan de manera separada. Cuando se presenta una anomalía, debe decidir si se trata de una amenaza real o de otra falsa alarma, coordinar con el personal de vigilancia y esperar la verificación física. El momento más crítico ocurre durante la validación y contención, porque la comunicación puede fallar y no existe un mecanismo centralizado que reúna el contexto del evento. Después de atenderlo, todavía debe consolidar grabaciones, registros y horarios para preparar la evidencia.
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/needfinding/user-journey-administrador.png" alt="User Journey Map As-Is de Carlos Mendoza, Administrador de Seguridad Patrimonial" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/needfinding/user-journey-administrador.png" alt="User Journey Map As-Is de Carlos Mendoza, Administrador de Seguridad Patrimonial" width="720"/>
 </p>
 
 Este recorrido muestra que el problema no se limita a detectar una intrusión. La mayor carga aparece al confirmar la alerta, coordinar una respuesta segura y reconstruir posteriormente lo sucedido. Por ello, una solución para este segmento debe reducir la fragmentación de la información sin quitar al administrador el control de la validación.
@@ -1600,7 +1608,7 @@ Este recorrido muestra que el problema no se limita a detectar una intrusión. L
 Para Luis Ramírez, el recorrido parte de una ronda habitual y cambia cuando recibe un aviso por radio, llamada o WhatsApp. En ese momento suele conocer muy poco sobre la situación y necesita pedir datos adicionales antes de desplazarse. La experiencia alcanza su punto de mayor tensión mientras interpreta el aviso y llega al lugar, pues debe enfrentar zonas oscuras, obstáculos, interferencia y una posible amenaza sin suficiente contexto. Una vez verificado el incidente, el proceso termina con un registro manual que puede tomar entre 30 y 40 minutos.
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/needfinding/user-journey-vigilante.png" alt="User Journey Map As-Is de Luis Ramírez, Personal de Vigilancia In Situ" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/needfinding/user-journey-vigilante.png" alt="User Journey Map As-Is de Luis Ramírez, Personal de Vigilancia In Situ" width="720"/>
 </p>
 
 El mapa evidencia que la rapidez de una alerta no basta por sí sola. El vigilante necesita recibir ubicación, tipo de evento y una referencia visual antes de exponerse en campo. También requiere una interacción breve, perceptible en ambientes industriales y capaz de funcionar bajo restricciones de batería o conectividad.
@@ -1610,7 +1618,7 @@ El mapa evidencia que la rapidez de una alerta no basta por sí sola. El vigilan
 Para Miguel Herrera, el recorrido no ocurre en el lugar del incidente sino a la distancia. Su día transcurre supervisando la operación del negocio y, cuando surge una posible anomalía, se entera a través de una llamada o un mensaje del personal en sitio. A partir de ese aviso queda a la espera de que alguien confirme lo que sucede, con poca visibilidad directa y sin una fuente única que reúna el estado real de la seguridad. El punto de mayor tensión aparece cuando debe tomar una decisión (autorizar una acción, avisar a un tercero o acudir personalmente) con información incompleta y fragmentada. Una vez resuelto el incidente, todavía necesita reconstruir lo ocurrido a partir de reportes y grabaciones dispersas para evaluar el desempeño de sus medidas de seguridad y justificar la inversión.
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/needfinding/user-journey-gerente.png" alt="User Journey Map As-Is de Miguel Herrera, Gerente o Dueño de Pyme Industrial" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/needfinding/user-journey-gerente.png" alt="User Journey Map As-Is de Miguel Herrera, Gerente o Dueño de Pyme Industrial" width="720"/>
 </p>
 
 Este recorrido evidencia que la carga del gerente no está en la operación diaria sino en la falta de visibilidad remota y de evidencia consolidada. Una solución para este segmento debe ofrecerle una vista clara del estado de seguridad desde cualquier lugar, alertas comprensibles y un historial confiable que respalde sus decisiones sin exigirle presencia física.
@@ -1624,7 +1632,7 @@ Los Empathy Maps reúnen lo que cada arquetipo expresa, piensa, hace y siente fr
 Carlos busca mantener el control de la operación y responder con evidencia verificable. Aunque está dispuesto a incorporar automatización, su confianza depende de la precisión de las alertas, la compatibilidad con la infraestructura instalada y el respeto por las rutas de evacuación. Su frustración se concentra en los puntos ciegos, las falsas alarmas y el tiempo que emplea en reunir información dispersa para auditorías o reportes gerenciales.
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/needfinding/empathy-map-administrador.png" alt="Empathy Map de Carlos Mendoza, Administrador de Seguridad Patrimonial" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/needfinding/empathy-map-administrador.png" alt="Empathy Map de Carlos Mendoza, Administrador de Seguridad Patrimonial" width="720"/>
 </p>
 
 El mapa permite observar que este usuario no necesita recibir más datos, sino información mejor organizada y confiable. SECURIOT debe ayudarlo a verificar eventos, coordinar al equipo y consultar evidencia desde un mismo entorno, manteniendo siempre la posibilidad de intervención humana.
@@ -1634,7 +1642,7 @@ El mapa permite observar que este usuario no necesita recibir más datos, sino i
 Luis desarrolla sus tareas bajo presión y en constante movimiento. Antes de intervenir necesita entender qué está ocurriendo, dónde se encuentra el evento y qué nivel de riesgo puede enfrentar. Las alertas poco claras, la pérdida de señal y las verificaciones manuales aumentan su incertidumbre; además, las falsas alarmas y el registro posterior elevan el cansancio durante turnos extensos.
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/needfinding/empathy-map-vigilante.png" alt="Empathy Map de Luis Ramírez, Personal de Vigilancia In Situ" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/needfinding/empathy-map-vigilante.png" alt="Empathy Map de Luis Ramírez, Personal de Vigilancia In Situ" width="720"/>
 </p>
 
 Para este arquetipo, la experiencia debe priorizar información inmediata y acciones simples. Una alerta útil debe ser visible y sonora, mostrar ubicación e imagen, y permitir registrar el resultado con pocos pasos. Estas condiciones responden directamente a las restricciones de señal, batería, ruido e iluminación descritas por los entrevistados.
@@ -1644,12 +1652,11 @@ Para este arquetipo, la experiencia debe priorizar información inmediata y acci
 Miguel evalúa la seguridad desde una mirada de negocio: le preocupa proteger los activos y la continuidad de la operación más que la ejecución diaria del monitoreo. Está dispuesto a invertir, pero necesita comprobar que esa inversión rinde y confiar en el sistema aun cuando no está presente. Su frustración se concentra en las herramientas separadas y costosas, en la dependencia de la revisión humana y en la escasa visibilidad que tiene cuando se encuentra fuera de la instalación.
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/needfinding/empathy-map-gerente.png" alt="Empathy Map de Miguel Herrera, Gerente o Dueño de Pyme Industrial" width="1100"/>
+  <img src="docs/assets/chapter2/IMGs/needfinding/empathy-map-gerente.png" alt="Empathy Map de Miguel Herrera, Gerente o Dueño de Pyme Industrial" width="720"/>
 </p>
 
 El mapa muestra que este usuario valora la tranquilidad y la evidencia por encima del detalle operativo. SECURIOT debe brindarle una visión consolidada y remota del estado de seguridad, alertas claras que no exijan interpretación técnica y un historial de incidentes que le permita decidir y demostrar el valor de la solución.
 
-<div style="page-break-after: always;"></div>
 
 ## 2.4. Big Picture EventStorming
 
@@ -1678,7 +1685,6 @@ El Big Picture EventStorming de SECURIOT representa el ciclo completo de segurid
 
 **Lectura y alcance.** El administrador configura zonas y dispositivos y supervisa resultados; el personal de vigilancia verifica alertas e interviene en campo; el gerente consulta el estado consolidado y los reportes. Los recorridos se conectan por decisiones del negocio, no por una única secuencia obligatoria: un acceso autorizado sigue un camino distinto de una amenaza confirmada. Esta visión alimenta los requisitos del Capítulo III y el descubrimiento de los cuatro bounded contexts del Capítulo IV: Identidad y Acceso, Gestión de Zonas y Dispositivos, Detección y Relay de Borde, y Monitoreo y Alertas. Las suscripciones, pagos, facturación y acciones de emergencia presentes en el tablero representan oportunidades o procesos del negocio, no funcionalidades ya implementadas ni integraciones incluidas automáticamente en el MVP.
 
-<div style="page-break-after: always;"></div>
 
 ## 2.5. Ubiquitous Language
 
@@ -1735,7 +1741,6 @@ El Ubiquitous Language de SECURIOT unifica los términos utilizados por el equip
 
 La especificación de requisitos de SECURIOT traduce los segmentos objetivo, las Feature Assumptions y las Hypothesis Statements del Capítulo I en artefactos accionables para el desarrollo: User Stories con criterios de aceptación en formato Gherkin, un Impact Mapping que conecta el objetivo de negocio con las funcionalidades, y un Product Backlog priorizado y estimado con Story Points. Los actores considerados corresponden a los tres segmentos objetivo (ver sección 1.3): **Administrador de Seguridad Patrimonial** (usuario principal), **Personal de Vigilancia in situ** (usuario operativo) y **Gerente/Dueño de la pyme industrial** (usuario secundario), además del **Visitante** de la Landing Page y de las Technical Stories que sostienen la plataforma.
 
-<div style="page-break-after: always;"></div>
 
 ## 3.1. User Stories
 
@@ -1782,7 +1787,6 @@ Las User Stories se agrupan en ocho épicas alineadas con las seis Feature Assum
 | US-22 | Despliegue con contenedores y CI/CD | Como Developer, deseo construir y validar contenedores mediante una pipeline para obtener despliegues reproducibles. | **Scenario: Container image is built successfully**<br>**Given** the service source and configuration pass the automated checks<br>**When** the pipeline builds the container image<br>**Then** a versioned image is produced and becomes eligible for deployment<br><br>**Scenario: Automated validation fails**<br>**Given** tests, security checks or the container build fail<br>**When** the pipeline evaluates the change<br>**Then** no deployable image is published and the pipeline reports the failed stage | EP-08 |
 | US-23 | Cumplimiento de protección de datos personales | Como Developer, deseo proteger las imágenes y datos personales conforme a la Ley N.° 29733 para asegurar un tratamiento responsable de la información. | **Scenario: Authorized processing protects personal data**<br>**Given** the platform has a valid purpose and authorization to process personal data<br>**When** images or identification data are stored or transmitted<br>**Then** access control, encryption, retention and audit rules are applied<br><br>**Scenario: Processing lacks authorization or required purpose**<br>**Given** the platform cannot verify authorization or a valid processing purpose<br>**When** an operation attempts to store or disclose personal data<br>**Then** the operation is rejected and the denial is recorded for audit | EP-08 |
 
-<div style="page-break-after: always;"></div>
 
 ## 3.2. Impact Mapping
 
@@ -1793,7 +1797,7 @@ El Impact Mapping, propuesto por Adzic (2012), conecta los objetivos de negocio 
 > **Goal 2 (Why):** Alcanzar una **tasa de renovación del 80%** entre los clientes que completen su primer periodo contratado durante los primeros 12 meses de operación comercial.
 
 <div align="center">
-  <img alt="Impact Mapping de SECURIOT" src="docs/assets/securiot-impact-map.png" width="900"/>
+  <img alt="Impact Mapping de SECURIOT" src="docs/assets/securiot-impact-map.png" width="720"/>
 </div>
 
 **Tablero (Miro):** https://miro.com/app/board/uXjVHpKEo50=/
@@ -1810,7 +1814,6 @@ El Impact Mapping se detalla en la siguiente tabla. Los actores corresponden a l
 | **Goal 2: 80% de renovación del primer periodo** | Luis Ramírez, Personal de Vigilancia In Situ | Atiende alertas desde el dispositivo móvil mientras realiza sus rondas. | EP-05 Dashboard Web y aplicación Mobile | **US-14:** Como personal de vigilancia, deseo atender alertas desde un dispositivo móvil para responder durante mis rondas. |
 | **Goal 2: 80% de renovación del primer periodo** | Miguel Herrera, Gerente o Dueño de Pyme Industrial | Obtiene evidencia trazable para sustentar incidentes ante aseguradoras o autoridades. | EP-04 Registro histórico y trazabilidad | **US-11:** Como gerente de la pyme, deseo exportar un reporte trazable de un incidente para presentarlo a la aseguradora o a las autoridades. |
 
-<div style="page-break-after: always;"></div>
 
 ## 3.3. Product Backlog
 
@@ -1819,7 +1822,7 @@ El Product Backlog consolida las User Stories de la sección 3.1 y las ordena po
 **Tablero del Product Backlog (Trello):** https://trello.com/b/EzAo1DBl/securiot-product-backlog
 
 <div align="center">
-  <img alt="Product Backlog de SECURIOT" src="docs/assets/securiot-product-backlog.svg" width="960"/>
+  <img alt="Product Backlog de SECURIOT" src="docs/assets/securiot-product-backlog.svg" width="720"/>
 </div>
 
 | # Orden | User Story ID | Título | Descripción | Story Points | Épica | Sprint sugerido |
@@ -1881,8 +1884,8 @@ Las siguientes subsecciones muestran cómo se descubrieron estos límites, cómo
 
 ### 4.1.1. Design-Level EventStorming
 
-<img width="2260" height="1482" alt="Pasted Graphic" src="https://github.com/user-attachments/assets/becf02f7-74d7-429c-b036-e739c72798b0" />
-<img width="1311" height="677" alt="Screenshot 2026-09-18 at 2 44 48 PM" src="https://github.com/user-attachments/assets/264703fb-aca0-459b-926f-6e069a2c8f04" />
+<img width="720" alt="Pasted Graphic" src="https://github.com/user-attachments/assets/becf02f7-74d7-429c-b036-e739c72798b0" />
+<img width="720" alt="Screenshot 2026-09-18 at 2 44 48 PM" src="https://github.com/user-attachments/assets/264703fb-aca0-459b-926f-6e069a2c8f04" />
 
 El Design-Level EventStorming de SecurIoT organiza los comandos, reglas de negocio, agregados y eventos que soportan sus procesos de seguridad. El modelado establece las responsabilidades y los límites de consistencia de Identidad y Acceso, Gestión de Zonas y Dispositivos, Detección y Relay de Borde y Monitoreo y Alertas, mostrando cómo colaboran desde el registro de un dispositivo y la detección local de una amenaza hasta la sincronización de lecturas y la generación de alertas.
 
@@ -2085,7 +2088,7 @@ El contexto de Facturación y Suscripciones recibe la identidad del usuario desd
 
 SecurIoT separa el hardware físico del Vision Node, la **Embedded Application** que se ejecuta en el ESP32-S3, la **Edge API** por instalación y la **Cloud API** hospedada, consumida por las aplicaciones Web y Mobile. La cadena de observación es **Hardware → Embedded Application → Edge API → Cloud API**; la respuesta inmediata regresa de la Edge API al firmware, que acciona el hardware. El Edge tiene su propia **Edge Database (SQLite, `edge.db`)**, independiente de la **Cloud Database (PostgreSQL)**, además de un repositorio local de identidades para ArcFace.
 
-Los siguientes diagramas siguen el modelo C4 (Brown, s. f.) y se generan exclusivamente desde el modelo [Structurizr DSL](docs/architecture/workspace.dsl). Representan la arquitectura objetivo: el firmware filtra personas/cuerpos con YOLO antes de enviar frames candidatos y el Edge realiza el reconocimiento facial con ArcFace. En el MVP descrito en la sección 5.6, el firmware envía frames periódicos y YOLO se ejecuta en el Edge; esa diferencia de distribución del procesamiento no elimina el contenedor Embedded ni cambia la separación de las bases de datos. Los embeddings biométricos permanecen en la sede y el Edge solo inicia conexiones salientes hacia el backend hospedado.
+Los siguientes diagramas siguen el modelo C4 (Brown, s. f.) y se generan exclusivamente desde el modelo [Structurizr DSL](https://github.com/securiot2026/securiot-report/blob/develop/docs/architecture/workspace.dsl). Representan la arquitectura objetivo: el firmware filtra personas/cuerpos con YOLO antes de enviar frames candidatos y el Edge realiza el reconocimiento facial con ArcFace. En el MVP descrito en la sección 5.6, el firmware envía frames periódicos y YOLO se ejecuta en el Edge; esa diferencia de distribución del procesamiento no elimina el contenedor Embedded ni cambia la separación de las bases de datos. Los embeddings biométricos permanecen en la sede y el Edge solo inicia conexiones salientes hacia el backend hospedado.
 
 #### 4.1.3.1. Software Architecture System Landscape Diagram
 
@@ -2115,11 +2118,10 @@ La **Web App** incorpora la página «Plan y facturación», desde la cual el op
 
 El diagrama de despliegue ubica la **Embedded Application** dentro del nodo físico ESP32-S3. En otro equipo de la misma LAN, el **Edge Host** ejecuta la Edge API y mantiene su **Edge Database SQLite** y el repositorio local de identidades en almacenamiento persistente. La infraestructura hospedada ejecuta la Cloud API y su base PostgreSQL; ninguna de las bases se aloja en el microcontrolador. El backend no abre conexiones hacia la red local: el Edge inicia el envío de resultados y telemetría por HTTPS con retry/backoff. El simulador de la pasarela de pago se ejecuta dentro del runtime de la Cloud API, por lo que no agrega ningún nodo de despliegue.
 
-<div style="page-break-after: always;"></div>
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-Esta sección detalla, para cada uno de los cinco bounded contexts identificados en 4.1.1.1, sus capas de Domain, Interface, Application e Infrastructure, más los diagramas de componentes, clases y base de datos a nivel de código. Todos los diagramas tácticos se definen en el mismo modelo [Structurizr DSL](docs/architecture/workspace.dsl), se renderizan con fondo blanco y mantienen sus etiquetas en inglés.
+Esta sección detalla, para cada uno de los cinco bounded contexts identificados en 4.1.1.1, sus capas de Domain, Interface, Application e Infrastructure, más los diagramas de componentes, clases y base de datos a nivel de código. Todos los diagramas tácticos se definen en el mismo modelo [Structurizr DSL](https://github.com/securiot2026/securiot-report/blob/develop/docs/architecture/workspace.dsl), se renderizan con fondo blanco y mantienen sus etiquetas en inglés.
 
 ### 4.2.1. Bounded Context: Monitoreo y Alertas
 
@@ -2373,7 +2375,6 @@ Este contexto de soporte permite que el cliente consulte los planes, contrate un
 
 Este capítulo establece las decisiones de diseño que permiten presentar SecurIoT como una experiencia coherente en la Landing Page, el panel web, la aplicación móvil y las interfaces asociadas al dispositivo IoT. Las decisiones parten de la dirección visual de Centinela Labs y se adaptan al contexto de seguridad patrimonial, donde la información debe ser legible, inequívoca y oportuna.
 
-<div style="page-break-after: always;"></div>
 
 ## 5.1. Style Guidelines
 
@@ -2510,7 +2511,6 @@ Estas señales deben poder distinguirse por más de un atributo, como texto, íc
 
 **Figura 5.7.** Correspondencia visual propuesta entre los estados digitales y la interfaz física IoT.
 
-<div style="page-break-after: always;"></div>
 
 ## 5.2. Information Architecture
 
@@ -2663,7 +2663,6 @@ La atención de una alerta utiliza navegación apilada: **Alertas > Detalle de a
 - Después de crear, editar, atender o cerrar un elemento, la interfaz confirma el resultado y ofrece un camino explícito al detalle o a la lista de origen.
 - Los enlaces externos se identifican como tales y no sustituyen inesperadamente una tarea operativa en curso.
 
-<div style="page-break-after: always;"></div>
 
 ## 5.3. Landing Page UI Design
 
@@ -2757,7 +2756,6 @@ La quinta captura presenta un conjunto de mockups móviles en español, en los q
 **Figura 5.22.** Mockup móvil en español de la aplicación SecurIoT.
 
 ![Mockup móvil en español de la aplicación SecurIoT](docs/assets/chapter5/mockups/5-mobile-spanish-ui-atlas.png)
-<div style="page-break-after: always;"></div>
 
 ## 5.4. Applications UX/UI Design
 
@@ -2771,25 +2769,25 @@ Los wireframes siguientes representan la estructura y jerarquía de las vistas c
 
 La primera captura muestra el inicio de sesión. El formulario solicita correo electrónico y contraseña, incorpora un control para mostrar u ocultar la contraseña y ofrece un selector de idioma. La composición centra el acceso y explica brevemente el propósito del panel.
 
-**Figura 5.18.** Wireframe web de inicio de sesión.
+**Figura 5.23.** Wireframe web de inicio de sesión.
 
 ![Wireframe web de inicio de sesión en SecurIoT con campos de correo y contraseña, control para mostrar la contraseña y selector de idioma](docs/assets/chapter5/wireframes/web/1.png)
 
 La segunda captura presenta el módulo de zonas. El menú lateral permite acceder a Zonas, Dispositivos y Alertas; la tabla central organiza las zonas por nombre, ubicación y fecha de registro, con un acceso a los dispositivos asociados a cada una. El selector de idioma y el cierre de sesión permanecen en el encabezado.
 
-**Figura 5.19.** Wireframe web del listado de zonas y acceso a sus dispositivos.
+**Figura 5.24.** Wireframe web del listado de zonas y acceso a sus dispositivos.
 
 ![Wireframe web del módulo Zonas con navegación lateral, tabla de ubicaciones y fechas, y acceso a los dispositivos de cada zona](docs/assets/chapter5/wireframes/web/2.png)
 
 La tercera captura corresponde al módulo de dispositivos. La tabla reúne nombre, zona asociada, estado de conexión y última lectura; un filtro permite limitar los resultados por zona. Las etiquetas diferencian dispositivos en línea, sin conexión y en alerta, de modo que el estado se pueda comparar rápidamente.
 
-**Figura 5.20.** Wireframe web del monitoreo de dispositivos por zona y estado.
+**Figura 5.25.** Wireframe web del monitoreo de dispositivos por zona y estado.
 
 ![Wireframe web del módulo Dispositivos con filtro por zona y tabla de equipos, estado de conexión y última lectura](docs/assets/chapter5/wireframes/web/3.png)
 
 La cuarta captura muestra la vista de alertas con filtros por zona, dispositivo y estado, además de la acción para limpiar los filtros. El wireframe presenta el estado vacío con el mensaje “No hay alertas para mostrar”, que explica dónde aparecerán las alertas cuando existan registros.
 
-**Figura 5.21.** Wireframe web de alertas con filtros y estado vacío.
+**Figura 5.26.** Wireframe web de alertas con filtros y estado vacío.
 
 ![Wireframe web del módulo Alertas con filtros por zona, dispositivo y estado, botón para limpiar filtros y mensaje de lista vacía](docs/assets/chapter5/wireframes/web/4.png)
 
@@ -2797,25 +2795,25 @@ La cuarta captura muestra la vista de alertas con filtros por zona, dispositivo 
 
 La primera captura adapta el inicio de sesión a una pantalla móvil. El formulario conserva los campos y el control de contraseña de la versión web, pero ocupa una columna y presenta el botón principal a todo lo ancho para facilitar la interacción táctil.
 
-**Figura 5.22.** Wireframe móvil de inicio de sesión.
+**Figura 5.27.** Wireframe móvil de inicio de sesión.
 
 ![Wireframe móvil de inicio de sesión con selector de idioma, campos de correo y contraseña y botón de acceso de ancho completo](docs/assets/chapter5/wireframes/mobile/1.png)
 
 La segunda captura muestra el listado de zonas en formato de tarjetas. Cada tarjeta presenta el nombre de la zona, su ubicación y fecha de registro, junto con un botón para consultar sus dispositivos. La navegación principal pasa a una barra inferior con accesos a Zonas, Dispositivos y Alertas.
 
-**Figura 5.23.** Wireframe móvil del listado de zonas y sus accesos a dispositivos.
+**Figura 5.28.** Wireframe móvil del listado de zonas y sus accesos a dispositivos.
 
 ![Wireframe móvil de Zonas en tarjetas con ubicación, fecha de registro, botón Dispositivos y navegación inferior](docs/assets/chapter5/wireframes/mobile/2.png)
 
 La tercera captura reorganiza el listado de dispositivos como tarjetas verticales. El filtro por zona se mantiene visible y cada tarjeta agrupa el nombre del equipo, la zona, su estado y la última lectura. Esta presentación permite revisar los datos esenciales sin requerir el desplazamiento horizontal de una tabla.
 
-**Figura 5.24.** Wireframe móvil de dispositivos con filtro y datos de estado.
+**Figura 5.29.** Wireframe móvil de dispositivos con filtro y datos de estado.
 
 ![Wireframe móvil de Dispositivos con filtro por zona y tarjetas que muestran nombre, zona, estado y última lectura](docs/assets/chapter5/wireframes/mobile/3.png)
 
 La cuarta captura presenta las alertas en móvil. Los filtros se apilan en una columna para facilitar su selección y el botón “Limpiar filtros” ocupa el ancho disponible. Debajo se conserva el mensaje de estado vacío, que informa que todavía no hay alertas y anticipa dónde se mostrarán.
 
-**Figura 5.25.** Wireframe móvil de alertas con filtros apilados y estado vacío.
+**Figura 5.30.** Wireframe móvil de alertas con filtros apilados y estado vacío.
 
 ![Wireframe móvil de Alertas con filtros apilados por zona, dispositivo y estado, botón para limpiarlos y mensaje de lista vacía](docs/assets/chapter5/wireframes/mobile/4.png)
 
@@ -2974,7 +2972,6 @@ Representa el recorrido del usuario para consultar las alertas registradas, acce
 ![Flujo de gestión de alertas](docs/assets/chapter5/mockups/03_Flujo_de_alertas.png)
 
 
-<div style="page-break-after: always;"></div>
 
 ## 5.5. Applications Prototyping
 
@@ -3000,7 +2997,6 @@ Los prototipos de SecurIoT presentan dos experiencias complementarias: la aplica
 
 **Descripción y sustentación.** El prototipo móvil funciona principalmente como una herramienta de vigilancia y control para el personal que se desplaza por las instalaciones. La interfaz presenta las cámaras por ubicación, su conectividad y su posición pan/tilt, junto con accesos al control de servos y a la activación de actuadores. Este enfoque permite priorizar la consulta del entorno y las acciones operativas sin trasladar al teléfono toda la complejidad de la configuración de sensores y alertas. Los controles mostrados simulan la respuesta del sistema y no envían órdenes a equipos reales.
 
-<div style="page-break-after: always;"></div>
 
 ## 5.6. IoT Device Design
 
@@ -3070,7 +3066,7 @@ Una protoboard distribuye la energía: el riel superior lleva 5 V desde `VIN` y 
 
 La asignación respeta las restricciones de la placa real. El GPIO 12 queda libre a propósito, porque es un pin de strapping que fija el voltaje de la memoria flash y una carga en él puede impedir el arranque. El GPIO 2 también es de strapping, pero solo exige estar en nivel bajo o flotante al arrancar, lo que se cumple con el buzzer apagado. En la ESP32-CAM real, el GPIO 4 comparte línea con el LED de flash integrado, que se encenderá junto con los datos del WS2812; si eso molesta en la instalación, se retira la resistencia del flash. Los GPIO 2, 4, 13, 14 y 15 están conectados a la ranura microSD, por lo que el nodo no usa tarjeta SD, lo que es coherente con el criterio de no almacenar imágenes.
 
-<p align="center"><img src="docs/assets/chapter5/iot-device/vision-node-wokwi.png" alt="Circuito del SecurIoT Vision Node en Wokwi: ESP32 DevKit V1 cableada con el pinout de la ESP32-CAM, chip personalizado OV2640 conectado al bus de cámara, tres servos SG90 para pan, tilt y puerta, LED NeoPixel de estado y buzzer, con protoboard que distribuye 5 V y 3.3 V" width="800"/></p>
+<p align="center"><img src="docs/assets/chapter5/iot-device/vision-node-wokwi.png" alt="Circuito del SecurIoT Vision Node en Wokwi: ESP32 DevKit V1 cableada con el pinout de la ESP32-CAM, chip personalizado OV2640 conectado al bus de cámara, tres servos SG90 para pan, tilt y puerta, LED NeoPixel de estado y buzzer, con protoboard que distribuye 5 V y 3.3 V" width="720"/></p>
 
 **Figura 5.8.** Circuito del SecurIoT Vision Node en Wokwi. Fuente: elaboración propia.
 
@@ -3337,7 +3333,7 @@ Feature: US-08 Immediate intrusion notification
 
 El despliegue sigue la topología definida en el diagrama de despliegue C4 (sección 4.1.3.4): los productos públicos se alojan en infraestructura hospedada, el Edge API se ejecuta en la red local de cada sede y el Vision Node se conecta solo al Edge. Todos los servicios se empaquetan con Docker para que el despliegue sea reproducible desde cualquier repositorio.
 
-<p align="center"><img src="docs/architecture/diagrams/deployment.png" alt="Diagrama de despliegue C4 de SecurIoT" width="900"/></p>
+<p align="center"><img src="docs/architecture/diagrams/deployment.png" alt="Diagrama de despliegue C4 de SecurIoT" width="720"/></p>
 **Figura 6.1.** Software Architecture Deployment Diagram de SecurIoT. Fuente: elaboración propia con Structurizr.
 
 | Producto | Destino | Imagen / artefacto | URL pública |
@@ -3390,7 +3386,6 @@ El despliegue sigue la topología definida en el diagrama de despliegue C4 (secc
 3. Verificar en sitio la secuencia de estados del LED (Sin conexión → Operativo) y ejecutar una prueba de intrusión para confirmar la alerta en la Web App y en la Mobile App.
    **Automatización (US-22).** Durante el Sprint 2 se incorpora en cada repositorio de servicio un workflow de GitHub Actions que, ante un pull request a `develop` o `main`, instala dependencias, ejecuta las pruebas (`npm run test:e2e`, `ng test --watch=false --browsers=ChromeHeadless` o `pytest`) y construye la imagen Docker. Solo cuando todas las etapas pasan, el tag `vX.Y.Z` en `main` publica la imagen versionada que se despliega con los pasos anteriores.
 
-<div style="page-break-after: always;"></div>
 
 ## 6.2. Landing Page, Services & Applications Implementation
 
@@ -4057,7 +4052,7 @@ autorizado al repositorio privado. El endpoint
 de Sve-nnN**. La siguiente gráfica se elaboró a partir de esa respuesta; representa
 la rama predeterminada `main` y excluye merges y commits vacíos, según la
 [documentación de GitHub](https://docs.github.com/en/rest/metrics/statistics#statistics-exclude-some-types-of-commits).
-Los [datos utilizados](docs/assets/chapter6/sprint1-contributors-mobile-api.json)
+Los [datos utilizados](https://github.com/securiot2026/securiot-report/blob/develop/docs/assets/chapter6/sprint1-contributors-mobile-api.json)
 se conservan junto a la imagen para permitir su revisión.
 
 ![Mobile App — Analítica obtenida mediante la API de GitHub](docs/assets/chapter6/sprint1-contributors-mobile-api.png)
@@ -4122,7 +4117,7 @@ El Sprint Backlog 2 reúne trece tareas de firmware, Edge API, Cloud API y Web A
 
 **Tablero del Sprint (Trello):** https://trello.com/b/EzAo1DBl/securiot-product-backlog
 
-**Planificación verificada en Trello (14/11/2026).** La lista Sprint 2 contiene **10 historias y 53 Story Points**. Ninguna tiene miembros asignados, fecha de inicio, vencimiento, checklist, comentarios ni marca de completada. El tablero tampoco define campos personalizados de horas. Las listas Doing y Done están vacías. La [consulta exportada](docs/sprint2/trello-sprint2-verificado.json) conserva el detalle y los enlaces de las tarjetas.
+**Planificación verificada en Trello (14/11/2026).** La lista Sprint 2 contiene **10 historias y 53 Story Points**. Ninguna tiene miembros asignados, fecha de inicio, vencimiento, checklist, comentarios ni marca de completada. El tablero tampoco define campos personalizados de horas. Las listas Doing y Done están vacías. La [consulta exportada](https://github.com/securiot2026/securiot-report/blob/develop/docs/sprint2/trello-sprint2-verificado.json) conserva el detalle y los enlaces de las tarjetas.
 
 | Story Id | Story Title | SP en Trello | Asignación en Trello | Estado en Trello |
 | --- | --- | --- | --- | --- |
@@ -4166,7 +4161,7 @@ Los identificadores T-21, T-06, T-CMD y T-07 de la tabla siguiente pertenecen a 
 
 La implementación documentada para el Sprint 2 incorpora aprovisionamiento del ESP32-CAM, registro de rostros, comandos manuales y reglas configurables. Se verificaron en GitHub los catorce commits ya consignados: cinco de firmware, cuatro de Edge, cuatro de Cloud y uno de Web App. Todos figuran bajo el autor `Sve-nnN` (Juan Angulo). La rama indicada es la de integración; un commit no permite reconstruir por sí solo su rama de origen.
 
-La consulta se realizó el **14/11/2026**. Los cambios finales de cada componente están contenidos en `develop`, según las comparaciones de [Embedded](https://github.com/securiot2026/securiot-embedded/compare/86de4d3...develop), [Edge](https://github.com/securiot2026/securiot-edge-api/compare/8baa1aa...develop), [Cloud](https://github.com/securiot2026/securiot-cloud-api/compare/9edffbb...develop) y [Web App](https://github.com/securiot2026/securiot-web-app/compare/5520458...develop). El [registro de verificación](docs/sprint2/commits-verificados.json) conserva SHA completos, autor, fecha, mensaje y archivos modificados para los catorce commits originales, además de los metadatos de los diecinueve commits posteriores incorporados por el equipo.
+La consulta se realizó el **14/11/2026**. Los cambios finales de cada componente están contenidos en `develop`, según las comparaciones de [Embedded](https://github.com/securiot2026/securiot-embedded/compare/86de4d3...develop), [Edge](https://github.com/securiot2026/securiot-edge-api/compare/8baa1aa...develop), [Cloud](https://github.com/securiot2026/securiot-cloud-api/compare/9edffbb...develop) y [Web App](https://github.com/securiot2026/securiot-web-app/compare/5520458...develop). El [registro de verificación](https://github.com/securiot2026/securiot-report/blob/develop/docs/sprint2/commits-verificados.json) conserva SHA completos, autor, fecha, mensaje y archivos modificados para los catorce commits originales, además de los metadatos de los diecinueve commits posteriores incorporados por el equipo.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body (resumen) | Committed on (Date) |
 | --- | --- | --- | --- | --- | --- |
@@ -4595,7 +4590,6 @@ El equipo siguió el flujo GitFlow, con ramas `feature/*` hacia `develop`, y reg
 
 *Figura 6.2.2.9-2. Contribuciones acumuladas por integrante.*
 
-<div style="page-break-after: always;"></div>
 
 ### 6.2.3. Sprint 3
 
@@ -4954,7 +4948,6 @@ El equipo mantuvo GitFlow y el tablero de Trello. Los commits del Sprint 3 en lo
 
 **Pull Requests y commits por cuenta.** Pull Requests integrados por cuenta en los repositorios de código: `Sve-nnN` 66 (Cloud API 8, Web App 14, Edge API 7, firmware 11, App Móvil 9 y Landing 17). No hay Pull Requests integrados de otras cuentas en esos repositorios. No hay Pull Requests abiertos. En `develop`, los commits sin merge por autor son: Juan Angulo 201 (Cloud API 44, Web App 40, Edge API 34, firmware 37, App Móvil 27, Landing 19), Pietro Osores 7 (Edge API 6, firmware 1), Rommel Hurtado 2 (firmware, simulación en Wokwi) y Daniel Aquino 1 (Edge API). La concentración que describe esta sección se mantiene: 201 de 211 commits (95 %).
 
-<div style="page-break-after: always;"></div>
 
 ## 6.3. Validation Interviews
 
@@ -5033,7 +5026,7 @@ Al culminar las actividades de interacción, se formulan las siguientes pregunta
 
 ### 6.3.2. Registro de Entrevistas
 
-En esta sección se registran las entrevistas de validación documentadas para los segmentos de administración de seguridad patrimonial y vigilancia in situ. Cada ficha incluye los datos del participante, una captura de la sesión, el enlace a su grabación y un resumen de los hallazgos.
+Esta sección registra nueve entrevistas de validación, tres por cada segmento: administración de seguridad patrimonial, vigilancia in situ y gerencia o propiedad de pymes industriales. Cuatro se documentaron en AV2 y cinco se incorporaron para TB2. Cada ficha incluye los datos del participante, una captura de la sesión, el enlace a su grabación y un resumen de los hallazgos.
 
 Las entrevistas se realizaron mediante **Google Meet**. Las fichas enlazan las grabaciones compartidas mediante **OneDrive**.
 
@@ -5055,7 +5048,7 @@ Las entrevistas se realizaron mediante **Google Meet**. Las fichas enlazan las g
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview1.png" alt="Entrevista a Bianca Beltrán" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg1/interview1.png" alt="Entrevista a Bianca Beltrán" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5082,7 +5075,7 @@ Frente al escenario simulado de apertura imprevista de puerta, la participante e
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter6/valid-interviews/validation_nadia_cardenas.png" alt="Entrevista a Nadia Cardenas" width="700"/>
+  <img src="docs/assets/chapter6/valid-interviews/validation_nadia_cardenas.png" alt="Entrevista a Nadia Cardenas" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5109,7 +5102,7 @@ Frente al flujo de detección y notificación de incidentes, la participante enf
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter6/valid-interviews/validation_dante_zavala.png" alt="Entrevista a Dante Zavala" width="700"/>
+  <img src="docs/assets/chapter6/valid-interviews/validation_dante_zavala.png" alt="Entrevista a Dante Zavala" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5138,7 +5131,7 @@ Frente al flujo de detección de intrusiones, el entrevistado resaltó que conta
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter2/IMGs/interviews/seg2/interview1.png" alt="Entrevista a Julieta Cordero" width="700"/>
+  <img src="docs/assets/chapter2/IMGs/interviews/seg2/interview1.png" alt="Entrevista a Julieta Cordero" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5159,12 +5152,12 @@ Frente al escenario de intrusión simulado, la entrevistada manifestó que conta
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 2:41 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAEAJEeHu53S5hLa3V_4VhMASdrX0z6ZONSXE2kOoupATI?e=mluf2T&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAEAJEeHu53S5hLa3V_4VhMASdrX0z6ZONSXE2kOoupATI?e=mluf2T&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAEAJEeHu53S5hLa3V_4VhMASdrX0z6ZONSXE2kOoupATI?e=mluf2T&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAEAJEeHu53S5hLa3V_4VhMASdrX0z6ZONSXE2kOoupATI?e=mluf2T&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter6/valid-interviews/validation_alzamora.png" alt="Entrevista_S_Alzamora" width="700"/>
+  <img src="docs/assets/chapter6/valid-interviews/validation_alzamora.png" alt="Entrevista a Samuel Alzamora" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5186,12 +5179,12 @@ Como oportunidades de mejora, sugirió resaltar aún más las alertas o elemento
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 2:43 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDw6UWXbFZVSaQ7YU8bn7RSAQ-_xCgerYA47xOMDnKmo5s?e=5Oyai6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDw6UWXbFZVSaQ7YU8bn7RSAQ-_xCgerYA47xOMDnKmo5s?e=5Oyai6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDw6UWXbFZVSaQ7YU8bn7RSAQ-_xCgerYA47xOMDnKmo5s?e=5Oyai6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQDw6UWXbFZVSaQ7YU8bn7RSAQ-_xCgerYA47xOMDnKmo5s?e=5Oyai6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter6/valid-interviews/validation_oliva.png" alt="Entrevista_F_Oliva" width="700"/>
+  <img src="docs/assets/chapter6/valid-interviews/validation_oliva.png" alt="Entrevista a Fabian Oliva" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5214,12 +5207,12 @@ En cuanto a las funcionalidades y oportunidades de mejora, Fabián señaló que 
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 2:28 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCVlvrfdZ7BT4lKxxpR97mDAQ2CNTOpMTfTDxRu0dRiTA4?e=sx3pd9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCVlvrfdZ7BT4lKxxpR97mDAQ2CNTOpMTfTDxRu0dRiTA4?e=sx3pd9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCVlvrfdZ7BT4lKxxpR97mDAQ2CNTOpMTfTDxRu0dRiTA4?e=sx3pd9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQCVlvrfdZ7BT4lKxxpR97mDAQ2CNTOpMTfTDxRu0dRiTA4?e=sx3pd9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter6/valid-interviews/validation_salas.png" alt="Entrevista_A_Salas" width="700"/>
+  <img src="docs/assets/chapter6/valid-interviews/validation_salas.png" alt="Entrevista a Aldair Salas" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5238,12 +5231,12 @@ En relación con las funcionalidades, Aldair destacó la importancia de contar c
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 2:17 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAs2bjM05RCQ4ddhl0wiOSdAbRo6T0Twq3tmv57Uz8BHHM?e=mz9BN3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAs2bjM05RCQ4ddhl0wiOSdAbRo6T0Twq3tmv57Uz8BHHM?e=mz9BN3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAs2bjM05RCQ4ddhl0wiOSdAbRo6T0Twq3tmv57Uz8BHHM?e=mz9BN3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQAs2bjM05RCQ4ddhl0wiOSdAbRo6T0Twq3tmv57Uz8BHHM?e=mz9BN3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter6/valid-interviews/validation_muniz.png" alt="Entrevista_A_Muñiz" width="700"/>
+  <img src="docs/assets/chapter6/valid-interviews/validation_muniz.png" alt="Entrevista a Alonso Muñiz" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5262,12 +5255,12 @@ En cuanto a la usabilidad y funcionalidades, Alonso consideró que la navegació
 | **Medio de entrevista** | Google Meet |
 | **Inicio** | 00:00 |
 | **Duración** | 2:43 |
-| **Video de la entrevista** | [Ver entrevista en One Drive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| **Video de la entrevista** | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g099_upc_edu_pe/IQC9bO8oV6MpR7NKpRt6THEwAbVUrdCcMzHTDZVYLTNpnKE?e=kKORQi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 **Evidencia de entrevista**
 
 <p align="center">
-  <img src="docs/assets/chapter6/valid-interviews/validation_uribe.png" alt="Entrevista_R_Uribe" width="700"/>
+  <img src="docs/assets/chapter6/valid-interviews/validation_uribe.png" alt="Entrevista a Renzo Uribe" width="520"/>
 </p>
 
 **Resumen de la entrevista**
@@ -5367,7 +5360,6 @@ La vista móvil de alertas presenta tres controles desplegables consecutivos, to
 
 La evaluación se basa en los recorridos y las evidencias visuales documentadas para la Landing Page, la Web App y la Mobile App. Los hallazgos se concentran en problemas de interfaz observables y sus recomendaciones priorizan la mejora de dichos recorridos.
 
-<div style="page-break-after:always"></div>
 
 ## 6.4. Video About-the-Product
 
@@ -5418,7 +5410,7 @@ Esta sección contiene el video publicado, su guion y la lista de tomas.
 
 3. El Sprint 1 demostró la viabilidad técnica del circuito principal de SECURIOT. La solución permite autenticar al administrador, consultar zonas y dispositivos, recibir telemetría simulada y visualizar alertas generadas por eventos de apertura. Asimismo, la Landing Page, la Web App y la Cloud API cuentan con versiones públicas desplegadas, mientras que la App Móvil dispone de configuración para su distribución mediante Firebase App Distribution.
 
-4. La evidencia de ejecución y la documentación OpenAPI de las 33 operaciones de la Cloud API permiten comprobar la integración entre las aplicaciones y los servicios. Las cuatro Validation Interviews de AV2 aportan una primera señal cualitativa favorable, pero la hipótesis de que SECURIOT reducirá el tiempo de respuesta y la carga operativa de los usuarios todavía no puede considerarse validada: la muestra es de cuatro personas, las sesiones usaron versiones desplegadas con datos de demostración y no hubo mediciones comparables en un entorno real.
+4. La evidencia de ejecución y la documentación OpenAPI de las 33 operaciones de la Cloud API permiten comprobar la integración entre las aplicaciones y los servicios. Las cuatro entrevistas de validación de AV2 aportaron una primera señal cualitativa favorable. En TB2, el registro se amplió a nueve entrevistas, con tres participantes por segmento. La evidencia sigue siendo cualitativa y la hipótesis de que SECURIOT reducirá el tiempo de respuesta y la carga operativa aún requiere mediciones comparables en una instalación real.
 
 5. Las cuatro entrevistas de validación de AV2, tres con administradores de seguridad patrimonial y una con personal de vigilancia, recibieron el flujo principal de forma favorable. Los participantes completaron los recorridos de zonas, dispositivos y alertas, valoraron el estado "En línea" con la última lectura de cada dispositivo, el tema oscuro de alto contraste para turnos largos y la reducción esperada del tiempo que hoy dedican a reportes manuales. Estos resultados respaldan la dirección del diseño, pero provienen de sesiones virtuales con una muestra pequeña, por lo que no sustituyen la medición en una instalación real.
 
@@ -5444,7 +5436,7 @@ Esta sección contiene el video publicado, su guion y la lista de tomas.
 
 ### Recomendaciones
 
-1. Repetir las Validation Interviews con clientes potenciales reales y con más participantes por segmento, incluida una prueba en una instalación, para medir comprensión de la propuesta de valor, facilidad para completar los flujos principales, confianza en las alertas y percepción de utilidad en contextos multi-sede. Las cuatro entrevistas de AV2 dieron una señal favorable, pero con una muestra pequeña.
+1. Ampliar la validación con clientes potenciales y realizar una prueba en una instalación. Las nueve entrevistas documentadas aportan evidencia cualitativa en los tres segmentos. Una prueba en campo permitiría medir la facilidad para completar los flujos, el tiempo de respuesta y la utilidad de las alertas en un contexto multisede.
 
 2. Se recomienda completar las pruebas unitarias y de aceptación BDD, vinculándolas con los escenarios Gherkin de cada User Story. También se debe automatizar su ejecución dentro del flujo de integración continua para impedir que una versión con pruebas fallidas llegue a despliegue.
 
@@ -5466,7 +5458,6 @@ Esta sección contiene el video publicado, su guion y la lista de tomas.
 
 11. Completar la evidencia que todavía falta: capturas autenticadas de la Web App y de la App Móvil, registro de horas por tarea y pruebas de usabilidad con usuarios reales en campo.
 
-<div style="page-break-after: always;"></div>
 
 ## Video About-the-Team
 
@@ -5549,7 +5540,7 @@ La numeración de épicas sigue el patrón del Product Backlog (EP-0n correspond
 
 ## Anexo D. Individual Member Performance Report
 
-Informe individual del Team Leader, Juan Angulo, con su alcance por repositorio, entregables, evidencias, decisiones, dificultades y mejoras: [docs/individual-reports/juan-angulo.md](docs/individual-reports/juan-angulo.md).
+Informe individual del Team Leader, Juan Angulo, con su alcance por repositorio, entregables, evidencias, decisiones, dificultades y mejoras: [docs/individual-reports/juan-angulo.md](https://github.com/securiot2026/securiot-report/blob/develop/docs/individual-reports/juan-angulo.md).
 
 <div style="page-break-after: always;"></div>
 
