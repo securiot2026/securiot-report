@@ -2167,7 +2167,7 @@ La **Web App** incorpora la página «Plan y facturación», desde la cual el op
 
 #### 4.1.3.4. Software Architecture Deployment Diagrams
 
-![C4 Deployment diagram](docs/architecture/diagrams/deployment.png)
+![C4 Deployment diagram](docs/architecture/diagrams/deployment-configuration.png)
 
 El diagrama de despliegue ubica la **Embedded Application** dentro del nodo físico ESP32-S3. En otro equipo de la misma LAN, el **Edge Host** ejecuta la Edge API y mantiene su **Edge Database SQLite** y el repositorio local de identidades en almacenamiento persistente. La infraestructura hospedada ejecuta la Cloud API y su base PostgreSQL; ninguna de las bases se aloja en el microcontrolador. El backend no abre conexiones hacia la red local: el Edge inicia el envío de resultados y telemetría por HTTPS con retry/backoff. El simulador de la pasarela de pago se ejecuta dentro del runtime de la Cloud API, por lo que no agrega ningún nodo de despliegue.
 
