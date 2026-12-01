@@ -2128,19 +2128,19 @@ Los siguientes diagramas siguen el modelo C4 (Brown, s. f.) y se generan exclusi
 
 #### 4.1.3.1. Software Architecture System Landscape Diagram
 
-![C4 System Landscape diagram](docs/architecture/diagrams/system-landscape.png)
+![C4 System Landscape diagram](docs/architecture/diagrams/SystemContextDiagram.png)
 
 La plataforma incorpora un único sistema externo: la **pasarela de pago (simulada)**, que representa a un procesador de pagos real y que en el proyecto del curso se simula dentro de la Cloud API; no hay otros terceros (SMS o email) en el alcance actual. El Vision Node aparece como hardware externo que intercambia señales con la plataforma a través de su firmware; las aplicaciones y los almacenes se detallan en el nivel de contenedores. La Landing Page es un sitio informativo aislado, sin llamadas a la API.
 
 #### 4.1.3.2. Software Architecture Context Level Diagrams
 
-![C4 System Context diagram](docs/architecture/diagrams/system-context.png)
+![C4 System Context diagram](docs/architecture/diagrams/SystemContextDiagram.png)
 
 Esta vista mantiene la plataforma como una única unidad de software e identifica a sus usuarios y al hardware con el que interactúa. Embedded, Edge y sus bases de datos no se muestran como sistemas externos: son partes internas que se descomponen en el siguiente nivel C4.
 
 #### 4.1.3.3. Software Architecture Container Level Diagrams
 
-![C4 Container diagram](docs/architecture/diagrams/container.png)
+![C4 Container diagram](docs/architecture/diagrams/SystemContainerDiagram.png)
 
 El hardware del Vision Node queda fuera del límite del sistema de software. Dentro del límite, la **Embedded Application** es un contenedor separado: captura imágenes y señales del hardware, envía frames y lecturas a la Edge API por la LAN y traduce la respuesta HTTP en movimientos pan/tilt, acciones de puerta y alarmas. El hardware no invoca directamente la API y el firmware no se comunica directamente con la nube.
 
