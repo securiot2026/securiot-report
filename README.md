@@ -5632,7 +5632,7 @@ Fuente: sección 2.2.3. Se entrevistaron 9 personas (3 por segmento). Los porcen
 
 ## Anexo B. Matriz de trazabilidad: hipótesis, hallazgos y requisitos
 
-La numeración de épicas sigue el patrón del Product Backlog (EP-0n corresponde a HS-0n). Verificar EP-01 y EP-02 contra la sección 3.1 antes de exportar.
+La numeración de épicas sigue el patrón del Product Backlog (EP-0n corresponde a HS-0n).
  
 | Hipótesis | Épica | Evidencia de las entrevistas | Nivel de respaldo actual |
 |---|---|---|---|
