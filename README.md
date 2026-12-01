@@ -5586,6 +5586,41 @@ Esta sección contiene el video publicado de 3 minutos, su guion y la lista de t
 
 **Video About-the-Team:** [https://youtu.be/5TD9vOI6m1M](https://youtu.be/5TD9vOI6m1M). El video presenta a los integrantes de Centinela Labs y el aporte de cada uno al proyecto SecurIoT.
 
+![About_the_Team](docs/assets/about-the-team-ss.png)
+
+### Resumen por cada integrante:
+
+**Melina Santillan Alvarado (Inicio: 0:05):**
+
+Expone su trabajo en la sección 6.3.3 sobre la evaluación heurística de SECURIOT en los flujos principales de la homepage, la web y la aplicación móvil, cubriendo criterios de severidad, arquitectura de información y diseño inclusivo, junto con evidencias visuales y recomendaciones.
+
+**Rommel Hurtado Balcazar (Inicio: 0.49):**
+
+Detalla su participación en el Sprint 3 en planificación (meta del sprint de 19 story points en 3 historias de usuario y trabajo adicional surgido en el camino), documentación de endpoints de la Cloud API y Edge API, y documentación de CI/CD con GitHub Actions.
+
+**Pietro Osores Marchese (Inicio: 1:45):**
+
+Explica su labor en el Edge y el sistema embebido en ESP32-CAM para Centinela Labs / SECURIOT, conectando firmware y hardware con el backend en la nube, probando modelos de IA para reconocimiento facial y participando en el registro de usuarios.
+
+**Juan Carlos Angulo Abud (Inicio: 2:45):**
+
+Se presenta como líder del equipo y responsable de la Cloud API (autenticación, zonas, dispositivos, alertas, facturación y pasarela simulada). Indica que integró los componentes (landing, web app, API en producción, embedded, mobile app con Firebase), probó el dispositivo en vivo con seguimiento facial y actualizaciones OTA, y produjo el video About the Product.
+
+**Daniel Aquino Solorzano(Inicio: 3:36):**
+
+Describe su rol en la validación con usuarios reales: diseño de entrevistas de validación (6.3.1) con objetivos, preguntas y escenarios de prueba para el Vision Node, web y móvil, además del levantamiento y registro de cuatro entrevistas de validación (tres del segmento 1 sobre falsas alarmas, trazabilidad y evacuación, y una del segmento 2 sobre alertas, ergonomía móvil y campo).
+
+**Javier Nikaido Vargas (Inicio: 4:50):**
+
+Resume su aporte en investigación de usuarios, desarrollo de mockups de alta fidelidad, diagramas de flujo, entrevistas y validaciones de usuario para detectar oportunidades de mejora.
+
+**MMatias Salcedo Champi (Inicio: 5:20):**
+
+Comenta su trayectoria desde la definición del producto, coordinación de la landing page y consolidación de evidencias en los Sprints 1 y 2, trabajando con ABET Student Outcome 5, GitFlow y pull requests para mantener la trazabilidad entre planificación, código y pruebas.
+
+
+
+
 <div style="page-break-after: always;"></div>
 
 # Bibliografía
