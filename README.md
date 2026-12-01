@@ -5744,4 +5744,4 @@ Informe individual del Team Leader, Juan Angulo, con su alcance por repositorio,
 | AV1 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202217678_upc_edu_pe/IQDk_nQqUh8lSpB3TlhPUgGSAdU8JTlbKq-YHICCSa4gByA?e=un4hVx&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
 | TB1 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202217678_upc_edu_pe/IQDhJQ08Ld-JRoMa4Epo3T8gAe9iJm-MPJpnm_v9sYdeu1M?e=9tsl7l&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
 | AV2 | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202217678_upc_edu_pe/IQAFqRmatt13Sopr3AmmR91HAWqowkrFt1YDMC2dauKgnxs?e=Vz3blD&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
-| TB2 | Pendiente de incorporar al informe. |
+| TB2 | https://www.youtube.com/watch?v=auV_mKegfbA |
