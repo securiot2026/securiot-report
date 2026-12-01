@@ -2145,7 +2145,7 @@ Los siguientes diagramas siguen el modelo C4 (Brown, s. f.) y se generan exclusi
 
 #### 4.1.3.1. Software Architecture System Landscape Diagram
 
-![C4 System Landscape diagram](docs/architecture/diagrams/system-landscape.png)
+![C4 System Landscape diagram](docs/architecture/diagrams/SystemContextDiagram.png)
 
 La plataforma incorpora un único sistema externo: la **pasarela de pago (simulada)**, que representa a un procesador de pagos real y que en el proyecto del curso se simula dentro de la Cloud API; no hay otros terceros (SMS o email) en el alcance actual. El Vision Node aparece como hardware externo que intercambia señales con la plataforma a través de su firmware; las aplicaciones y los almacenes se detallan en el nivel de contenedores. La Landing Page es un sitio informativo aislado, sin llamadas a la API.
 
