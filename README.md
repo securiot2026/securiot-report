@@ -259,7 +259,9 @@ El trabajo de TB2 se concentró en corregir los artefactos de las entregas anter
 
 El [historial de `develop` del informe](https://github.com/securiot2026/securiot-report/compare/155b3ca...093a423) registra nueve commits sin contar merges entre el cierre de AV2 y el commit `093a423`. En ese corte, Daniel Aquino registró cuatro cambios, Melina Santillan cuatro y Javier Nikaido uno. La tabla de aportes también recoge el trabajo de preparación, integración y documentación que sustenta la entrega, con referencias a los repositorios de producto cuando corresponde.
 
-**Figura TB2-C1.** Espacio reservado para la captura de [GitHub Insights del informe](https://github.com/securiot2026/securiot-report/graphs/contributors).
+![GitHub Insights:TB2](docs/assets/tb2-github-insights.png)
+
+**Figura TB2-C1.** Captura de las últimas contribuciones al report y los colaboradores.
 
 ### Evaluación y cierre
 
