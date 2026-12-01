@@ -80,6 +80,8 @@
 | v1.44 | 30/11/2026 | Daniel Aquino | Incorporación de cinco entrevistas de validación de TB2 con sus capturas y grabaciones (sección 6.3.2). También ajustó los enlaces de ambos videos About. |
 | v1.45 | 29/11/2026 | Javier Nikaido | Mejora de los diagramas de flujo de autenticación, monitoreo y alertas para TB2 (PR #58). |
 | v1.46 | 30/11/2026 | Melina Santillan | Revisión de formato y enlaces, evidencias del Sprint 3 y cierre incremental de conclusiones, recomendaciones y Collaboration Insights para TB2. |
+| v1.47 | 30/11/2026 | Daniel Aquino | Incorporación de los enlaces a las exposiciones de AV1, TB1 y AV2, de los fotogramas de ambos videos About y de la captura de GitHub Insights de TB2. |
+| v1.48 | 30/11/2026 | Melina Santillan | Documentación del video continuo en Web y Android, sus pruebas y los PR de la versión final en el Sprint 3. |
 
 <div style="page-break-after: always;"></div>
 
@@ -4644,7 +4646,7 @@ El Sprint 3 toma como entrada los contratos REST que dejó el Sprint 2 y el Prod
 | Prepared By | Angulo Abud, Juan Carlos |
 | Attendees | Hurtado Balcazar, Rommel Daniel / Angulo Abud, Juan Carlos / Aquino Solórzano, Daniel / Salcedo Champi, Matías / Santillán, Melina / Osores, Pietro / Nikaido, Javier |
 | **Sprint 2 Review Summary** | El Sprint 2 dejó en la Edge API el motor de reglas, la cola de comandos manuales y el registro de rostros, y en el firmware el portal de aprovisionamiento. La Web App ya permitía registrar la URL del Edge y los rostros autorizados. Faltaba una interfaz para administrar las reglas, ver la cámara y controlar el dispositivo desde el teléfono. |
-| **Sprint 2 Retrospective Summary** | La concentración de commits en un solo integrante se repitió, y ninguna de las funciones nuevas tenía verificación sobre el dispositivo físico. Por eso el Sprint 3 distingue de forma explícita lo que comprobaron las pruebas automáticas de lo que sigue pendiente de hardware. |
+| **Sprint 2 Retrospective Summary** | La concentración de commits en un solo integrante se repitió. Para la revisión del Sprint 3 se acordó documentar por separado los resultados de las pruebas automáticas y la ejecución sobre el dispositivo físico. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | *Our focus is on putting the rules engine and the device in the operator's hands: managing rules, watching the latest camera frame with its real capture time and controlling the device manually from the web and mobile apps, with clear feedback on every action.* |
 | Sprint 3 Velocity | 19 Story Points (US-07: 8, US-14: 8, US-03: 3) |
@@ -4728,7 +4730,7 @@ El Sprint Backlog 3 separa las tareas de las historias que sumaron **19 SP** de 
 | Técnica | Entrega continua | T-OPS.1 | CI y despliegue | Workflows de GitHub Actions: CI en cuatro repositorios y CD hacia Dokploy en la Cloud API y la Web App | NR | Angulo (`Sve-nnN`) | Done |
 | Técnica | Seguridad | T-SEC.1 | Limpieza de repositorios | Retirar la tarea `.vscode` y la falsa fuente ofuscada | NR | Aquino (`DanielAquinoSolorzano`), Angulo (`Sve-nnN`) | Done |
 
-**Done** indica que el código está integrado en `develop`. La verificación física y la evidencia visual se describen por separado en [6.2.3.6](#6236-execution-evidence-for-sprint-review).
+Las tablas de esta sección dejan constancia de las tareas, sus responsables y su estado. **Done** indica que el código está integrado en `develop`. La relación entre las tareas principales y sus commits figura en [6.2.3.4](#6234-development-evidence-for-sprint-review).
 
 #### 6.2.3.4. Development Evidence for Sprint Review
 
@@ -4750,11 +4752,11 @@ En GitHub, las fechas de autor y de registro de los nueve commits son del 17/09/
 
 Los PR asociados a estos commits e integrados en `main` el 14/11/2026 son [Edge API #6](https://github.com/securiot2026/securiot-edge-api/pull/6), [Cloud API #9](https://github.com/securiot2026/securiot-cloud-api/pull/9) y [App Móvil #8](https://github.com/securiot2026/securiot-mobile-app/pull/8). La evidencia de la Web App se enlaza directamente en la tabla de commits.
 
-**Decisiones de diseño relevantes del Sprint:**
+**Decisiones de diseño del corte inicial del Sprint 3:**
 
-- **El feed no es un video.** La Edge API guarda en memoria solo el último frame de cada dispositivo y lo sobrescribe con cada `POST /frames`. Ni la Edge ni la Cloud acumulan historial, y la Cloud API reenvía la consulta a la Edge sin guardar nada.
+- **Consulta del último cuadro.** La Edge API guarda en memoria el cuadro más reciente de cada dispositivo y lo sobrescribe con cada `POST /frames`. La Cloud API reenvía la consulta a Edge y el sistema conserva únicamente el cuadro vigente.
 - **La hora del frame es la de la Edge API.** El firmware no tiene un reloj sincronizado ni envía una marca de captura, por lo que la Edge usa su hora de recepción como hora de captura. La diferencia con la captura real es de unos pocos segundos.
-- **Consulta periódica en lugar de WebSocket.** La Web App consulta el frame cada 5 segundos. La App Móvil consulta el estado de un comando cada segundo durante 10 segundos, solo después de enviarlo.
+- **Consulta periódica.** En este corte, la Web App consultaba el último cuadro cada cinco segundos. El control móvil consultaba el estado de cada comando por separado después de enviarlo.
 - **La prueba de una regla ejecuta la acción real.** `dry-run` ignora el enfriamiento, pero sí actualiza la última ejecución. Una regla desactivada se rechaza con un 400, para evitar probar algo que no se ejecutaría en producción.
 - **Control de pan/tilt con cuatro direcciones.** La App Móvil envía un desplazamiento fijo de 15 unidades por toque, con botones de 44 × 44 píxeles. Esta opción cumple el requisito sin sumar un control de gestos.
 - **El contador de ocupación cuenta episodios.** La cámara reporta presencia, no dirección, por lo que el contador suma una entrada por cada episodio de detección confirmado y se reinicia a medianoche UTC. El equipo no puede contar salidas con el hardware actual.
@@ -4824,6 +4826,14 @@ Los PR asociados a estos commits e integrados en `main` el 14/11/2026 son [Edge 
 - **Rediseño de la Landing Page.** Nuevas secciones, microanimaciones, copia en español e inglés, fotos gratuitas con licencia y créditos en `assets/CREDITS.md`, y una corrección de caché (PR #7 a #12). El razonamiento de diseño está en `docs/LANDING_DESIGN.md` del repositorio de la Landing.
 - **Firmware.** La captura pasó a una cada 100 ms y se resolvió el conflicto de temporizadores entre servos y cámara (PR #3 y #4).
 
+**Cierre de TB2 (29/11/2026, hora de Lima).** La versión final incorporó video continuo MJPEG en la Web App y en la pantalla de control de Android. El servicio Cloud reenvía la transmisión de la cámara desde Edge a través de una ruta autenticada. La consulta del último cuadro se mantiene disponible para la vista de reconocimiento y como respaldo cuando el video continuo no está disponible.
+
+| Repositorio | Cambio de la versión final | Evidencia |
+| --- | --- | --- |
+| Cloud API | Pietro Osores incorporó la ruta autenticada de transmisión MJPEG por dispositivo. | [`52fb05c`](https://github.com/securiot2026/securiot-cloud-api/commit/52fb05c) · [PR #10](https://github.com/securiot2026/securiot-cloud-api/pull/10) |
+| Web App | Pietro Osores integró el video continuo y la vista de reconocimiento con anotaciones y presencia. Juan Angulo ajustó el modo inicial y el tamaño de imagen. | [`09f9e71`](https://github.com/securiot2026/securiot-web-app/commit/09f9e71), [`beb4742`](https://github.com/securiot2026/securiot-web-app/commit/beb4742) y [`9dbfa3e`](https://github.com/securiot2026/securiot-web-app/commit/9dbfa3e) |
+| App Móvil | Juan Angulo incorporó el video en la pantalla de control, con pausa, reanudación y respaldo mediante imágenes. | [`2bd6935`](https://github.com/securiot2026/securiot-mobile-app/commit/2bd6935), [`9c84233`](https://github.com/securiot2026/securiot-mobile-app/commit/9c84233) · [PR #12](https://github.com/securiot2026/securiot-mobile-app/pull/12) |
+
 #### 6.2.3.5. Testing Suite Evidence for Sprint Review
 
 En el corte del alcance principal se registraron 88 pruebas de Edge API y 63 pruebas de extremo a extremo y 5 unitarias de Cloud API. También quedaron documentadas la compilación de la Web App con `ng build` y la revisión estática de la App Móvil con `flutter analyze`. La tabla relaciona las pruebas de los servicios con los requisitos del backlog.
@@ -4853,18 +4863,20 @@ En el corte del alcance principal se registraron 88 pruebas de Edge API y 63 pru
 
 Las cinco pruebas unitarias de la Cloud API en ese corte corresponden a [`DeviceOfflineCheckService`](https://github.com/securiot2026/securiot-cloud-api/blob/fed223e991bb4551ddc2e3802c5438acc1c814fb/src/alerts/device-offline-check.service.spec.ts). Cubren la creación de alertas por ausencia de lecturas recientes, la prevención de alertas duplicadas, su cierre cuando el dispositivo vuelve a reportar y el caso de un dispositivo en línea sin una alerta previa. Son casos de la suite existente en el corte. El alcance complementario cambió el tratamiento de los dispositivos que nunca habían reportado.
 
+**Pruebas del cierre de TB2.** La Web App añadió pruebas del lector MJPEG, incluida la reconstrucción de cuadros cuando sus datos llegan divididos, en [`09f9e71`](https://github.com/securiot2026/securiot-web-app/commit/09f9e71). Android añadió pruebas de reproducción, pausa y uso de imágenes como respaldo en [`7f86e23`](https://github.com/securiot2026/securiot-mobile-app/commit/7f86e23). GitHub registró ejecuciones de CI exitosas para los cambios de [Cloud API](https://github.com/securiot2026/securiot-cloud-api/actions/runs/46303308249), [Web App](https://github.com/securiot2026/securiot-web-app/actions/runs/46334702657) y [App Móvil](https://github.com/securiot2026/securiot-mobile-app/actions/runs/46337179992).
+
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
 La tabla describe los recorridos implementados y el resultado que debe observarse al demostrarlos. Para los flujos que consultan la Edge API se necesita una sesión válida, un dispositivo con URL de Edge y un servicio Edge accesible.
 
-| Recorrido | Pasos principales | Resultado observable |
+| Recorrido | Pasos y resultado esperado | Evidencia disponible |
 | --- | --- | --- |
-| Web App · Reglas (US-07) | Abrir un dispositivo, crear una regla con condición, severidad y acción, y probarla desde su pantalla. | Se puede consultar y editar la regla. La prueba respeta el modo elegido: simulación o ejecución explícita de la acción. |
-| Web App · Cámara y ocupación (US-03) | Abrir el feed de un dispositivo y esperar la siguiente consulta, que se realiza cada cinco segundos. | Se actualizan la imagen más reciente, la hora registrada por Edge y el contador de episodios confirmados de presencia. |
-| App Móvil · Control y monitoreo (US-14) | Abrir el dispositivo, enviar un comando de pan/tilt, luz o buzzer y consultar el feed. | La interfaz muestra el estado del comando, la antigüedad de la imagen y el contador de ocupación. |
-| Web App · Facturación simulada | Abrir planes y facturación y revisar el flujo de pago con datos de prueba. | Se muestra el plan y se identifica el pago como una simulación. |
+| Web App · Reglas (US-07) | Abrir un dispositivo, crear una regla con condición, severidad y acción, y probarla en modo simulación o ejecución. | Listado y botón de prueba en la figura 6.2.3.e. Formulario de alta en [6.2.2.6](#6226-execution-evidence-for-sprint-review). |
+| Web App · Cámara y ocupación (US-03) | Abrir el feed para ver video continuo. Cambiar a reconocimiento para consultar el cuadro procesado y los datos de presencia disponibles. | La captura de la [consola local Edge](#6226-execution-evidence-for-sprint-review) muestra el cuadro procesado. El video continuo en Web está respaldado por los [commits y las pruebas](#6235-testing-suite-evidence-for-sprint-review). |
+| App Móvil · Control y monitoreo (US-14) | Abrir el control del dispositivo, reproducir o pausar el video y enviar un comando. Consultar su estado de entrega y las imágenes de respaldo si se interrumpe el video. | El demo incluye una referencia al recorrido móvil. Las [pruebas del cierre](#6235-testing-suite-evidence-for-sprint-review) cubren reproducción, pausa y respaldo. |
+| Web App · Facturación simulada | Abrir Plan y facturación, elegir un plan y revisar el pago con datos de prueba. | Pantalla de planes con aviso de simulación en [6.2.2.6](#6226-execution-evidence-for-sprint-review) y ejemplo del checkout simulado en Swagger, figura 6.2.2.f. |
 
-**Demo del Sprint 3.** El video [About-the-Product](https://youtu.be/pE8DRYCYCKA) documenta los recorridos de la tabla. Enlace completo: <https://youtu.be/pE8DRYCYCKA>. Las marcas siguientes corresponden al guion de la sección [6.4](#64-video-about-the-product).
+**Demostración publicada.** El video [About-the-Product](https://youtu.be/pE8DRYCYCKA) sirve de referencia para los recorridos de cámara, reglas, control y facturación. Enlace completo: <https://youtu.be/pE8DRYCYCKA>. Las marcas siguientes corresponden al guion de [6.4](#64-video-about-the-product). La incorporación posterior del video continuo se respalda con los commits y pruebas de [6.2.3.4](#6234-development-evidence-for-sprint-review) y [6.2.3.5](#6235-testing-suite-evidence-for-sprint-review).
 
 | Recorrido de la demo | Marca del guion |
 | --- | --- |
@@ -4873,7 +4885,7 @@ La tabla describe los recorridos implementados y el resultado que debe observars
 | Control desde la App Móvil (US-14) | [02:05–02:25](https://youtu.be/pE8DRYCYCKA?t=125) |
 | Planes y facturación simulada | [02:25–02:45](https://youtu.be/pE8DRYCYCKA?t=145) |
 
-[6.2.2.6](#6226-execution-evidence-for-sprint-review) reúne el inicio de sesión, el montaje físico, la consola Edge y el formulario de nueva regla. La captura de **Plan y facturación** en esa misma sección muestra los planes y el aviso de pago simulado. Las figuras siguientes documentan la Landing Page publicada y la interfaz de reglas.
+El informe incluye además la evidencia del [montaje físico](#6226-execution-evidence-for-sprint-review) y las capturas de [acceso, zonas, dispositivos y alertas en Android](#6216-execution-evidence-for-sprint-review). Las figuras siguientes documentan la Landing Page publicada y la interfaz de reglas.
 
 **Figura 6.2.3.a.** Landing Page, sección principal (https://securiot-landing.juan-tech.com).
 
@@ -4895,7 +4907,7 @@ La tabla describe los recorridos implementados y el resultado que debe observars
 
 ![Web App, listado y prueba de reglas](docs/assets/chapter6/sprint2-exec-web-rules-list.png)
 
-La verificación sobre el ESP32-CAM físico está resumida en la sección 6.2.2.6. No se registró una verificación sobre un teléfono real.
+La verificación del ESP32-CAM físico corresponde al registro de [6.2.2.6](#6226-execution-evidence-for-sprint-review). La evidencia de Android para el cierre de TB2 comprende los cambios de código, las pruebas automatizadas y el recorrido referenciado en la demostración.
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -4919,7 +4931,7 @@ La Edge API incorporó estos endpoints, también protegidos con `X-Admin-Key`.
 | GET | `/commands/<device_id>/status` | Estado del comando manual de un dispositivo |
 | GET | `/occupancy/<device_id>` | Contador de ocupación del día |
 
-La Edge API responde el frame como JSON con la imagen en base64. Esa decisión permitió que la Cloud API reutilizara su función de proxy sin sumar una ruta de paso para archivos binarios.
+La Edge API responde la consulta del último cuadro como JSON con la imagen en base64. Para el video continuo, el cierre de TB2 incorporó una ruta distinta, `GET /api/v1/devices/:id/stream`. Recibe el identificador del dispositivo en la ruta, requiere JWT y una Edge autorizada mediante HTTPS. La respuesta exitosa transmite una secuencia de imágenes JPEG con el tipo `multipart/x-mixed-replace`, según el [commit de Cloud API](https://github.com/securiot2026/securiot-cloud-api/commit/52fb05c). La figura 6.2.2.f de [6.2.2.7](#6227-services-documentation-evidence-for-sprint-review) conserva el cuerpo de ejemplo y los códigos de respuesta del checkout simulado en Swagger.
 
 **Documentación desplegada (Swagger UI):** https://securiot-api.juan-tech.com/api/docs
 
@@ -5038,6 +5050,8 @@ Con el botón de GPIO12 y el QR de configuración, un dispositivo se reconfigura
 
 GitHub registró estas ejecuciones con resultado exitoso. El registro de la versión **1.1.0 (build 2)** distribuida a testers se conserva en 6.2.2.8.
 
+**Integración de la versión final de TB2.** Los cambios de video continuo se integraron a `main` el 29/11/2026 mediante los PR de release de [Cloud API #11](https://github.com/securiot2026/securiot-cloud-api/pull/11), [Web App #17](https://github.com/securiot2026/securiot-web-app/pull/17) y [App Móvil #13](https://github.com/securiot2026/securiot-mobile-app/pull/13). Estos enlaces acreditan la integración del código. El registro del 14/11/2026 corresponde al corte de despliegue y distribución anterior.
+
 **Incidentes de despliegue resueltos (según los repositorios).** Estos problemas quedaron en el historial de commits: la falta de la cabecera `X-GitHub-Event` en el webhook (`d0a89a2`, `46b4af5`), un `package-lock.json` desincronizado que rompía `npm ci` con Node 22, un error 502 de la Web App causado por una expresión regular de nginx sin comillas (`aff38e4`, y desde entonces el CI ejecuta `nginx -t`) y un desafío de Bot Fight Mode de Cloudflare que bloqueaba las llamadas hacia el VPS.
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
@@ -5054,6 +5068,8 @@ El equipo mantuvo GitFlow y el tablero de Trello. Los commits del Sprint 3 en lo
 **Interpretación.** Los nueve commits del alcance principal corresponden a `Sve-nnN`. El alcance complementario registra la consola Edge de `Maximoff19`, la limpieza de repositorios con participación de `DanielAquinoSolorzano` y la simulación del firmware en Wokwi de `rommelDN`. Los aportes al documento se detallan en [Project Report Collaboration Insights](#project-report-collaboration-insights).
 
 **Analíticos de colaboración.** GitHub permite consultar la actividad de [Landing Page](https://github.com/securiot2026/securiot-landing/graphs/contributors), [Web App](https://github.com/securiot2026/securiot-web-app/graphs/contributors), [Cloud API](https://github.com/securiot2026/securiot-cloud-api/graphs/contributors), [Edge API](https://github.com/securiot2026/securiot-edge-api/graphs/contributors), [firmware](https://github.com/securiot2026/securiot-embedded/graphs/contributors) y [App Móvil](https://github.com/securiot2026/securiot-mobile-app/graphs/contributors). Para el corte del sprint se toman las fechas y los repositorios de los commits de 6.2.3.4.
+
+La figura **TB2-C1** de [Project Report Collaboration Insights](#project-report-collaboration-insights) documenta la colaboración en el repositorio del informe. Los enlaces anteriores permiten revisar la actividad de los productos por separado.
 
 **Pull Requests y commits por cuenta.** Pull Requests integrados por cuenta en los repositorios de código: `Sve-nnN` 66 (Cloud API 8, Web App 14, Edge API 7, firmware 11, App Móvil 9 y Landing 17). No hay Pull Requests integrados de otras cuentas en esos repositorios. No hay Pull Requests abiertos. En `develop`, los commits sin merge por autor son: Juan Angulo 201 (Cloud API 44, Web App 40, Edge API 34, firmware 37, App Móvil 27, Landing 19), Pietro Osores 7 (Edge API 6, firmware 1), Rommel Hurtado 2 (firmware, simulación en Wokwi) y Daniel Aquino 1 (Edge API). La concentración que describe esta sección se mantiene: 201 de 211 commits (95 %).
 
@@ -5582,7 +5598,7 @@ Esta sección contiene el video publicado de 3 minutos, su guion y la lista de t
 
 13. **Priorizar mejoras de usabilidad.** Atender primero los hallazgos de severidad 3, facilitando encontrar la solicitud de demostración y localizando los mensajes de alerta. En la siguiente prueba con usuarios, evaluar una distinción visual más clara de las alertas urgentes y ayudas breves para el primer uso. Véanse [6.3.2](#632-registro-de-entrevistas) y [6.3.3](#633-evaluaciones-según-heurísticas).
 
-14. **Completar el registro de pruebas y evidencias del Sprint 3.** Vincular los escenarios de aceptación con US-03, US-07 y US-14. Incorporar el video de navegación y las capturas pendientes del tablero, feed web, control móvil, respuesta en Swagger, despliegue y GitHub Insights. Registrar las horas por tarea cuando se cuente con las estimaciones del equipo.
+14. **Ampliar la verificación en la siguiente iteración.** Ejecutar los escenarios de aceptación de US-03, US-07 y US-14 con el dispositivo físico y un teléfono Android. Registrar la versión probada, las condiciones de uso y los resultados para complementar el demo y las evidencias del Sprint 3.
 
 ## Video About-the-Team
 
@@ -5596,7 +5612,7 @@ Esta sección contiene el video publicado de 3 minutos, su guion y la lista de t
 
 Expone su trabajo en la sección 6.3.3 sobre la evaluación heurística de SECURIOT en los flujos principales de la homepage, la web y la aplicación móvil, cubriendo criterios de severidad, arquitectura de información y diseño inclusivo, junto con evidencias visuales y recomendaciones.
 
-**Rommel Hurtado Balcazar (Inicio: 0.49):**
+**Rommel Hurtado Balcazar (Inicio: 0:49):**
 
 Detalla su participación en el Sprint 3 en planificación (meta del sprint de 19 story points en 3 historias de usuario y trabajo adicional surgido en el camino), documentación de endpoints de la Cloud API y Edge API, y documentación de CI/CD con GitHub Actions.
 
@@ -5616,7 +5632,7 @@ Describe su rol en la validación con usuarios reales: diseño de entrevistas de
 
 Resume su aporte en investigación de usuarios, desarrollo de mockups de alta fidelidad, diagramas de flujo, entrevistas y validaciones de usuario para detectar oportunidades de mejora.
 
-**MMatias Salcedo Champi (Inicio: 5:20):**
+**Matias Salcedo Champi (Inicio: 5:20):**
 
 Comenta su trayectoria desde la definición del producto, coordinación de la landing page y consolidación de evidencias en los Sprints 1 y 2, trabajando con ABET Student Outcome 5, GitFlow y pull requests para mantener la trazabilidad entre planificación, código y pruebas.
 
