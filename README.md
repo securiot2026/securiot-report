@@ -3084,6 +3084,8 @@ Los tres servos y el LED se alimentan desde la línea de 5 V (`VIN`) y no desde 
 
 El circuito se elaboró en **Wokwi**. Como Wokwi no incluye la placa ESP32-CAM, se usa la **ESP32 DevKit V1** (`wokwi-esp32-devkit-v1`), que tiene el mismo chip ESP32, y el cableado reproduce exactamente el pinout de la AI-Thinker ESP32-CAM. Wokwi tampoco tiene un módulo de cámara, por lo que se creó un **chip personalizado `chip-ov2640`** (`ov2640.chip.json` y `ov2640.chip.c`) con los 17 pines del sensor. Este chip es un marcador visual: declara sus pines como entradas y no genera imágenes. Su objetivo es documentar y verificar el cableado de la cámara dentro del mismo diagrama.
 
+**Link del embebido en Wokwi:** [https://wokwi.com/projects/482207752123636737](https://wokwi.com/projects/482207752123636737)
+
 Una protoboard distribuye la energía: el riel superior lleva 5 V desde `VIN` y el inferior 3.3 V desde `3V3`, con las dos tierras unidas.
 
 **Bus de la cámara (pinout AI-Thinker ESP32-CAM):**
