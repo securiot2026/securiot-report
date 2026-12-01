@@ -5619,41 +5619,39 @@ Esta sección contiene el video publicado de 3 minutos, su guion y la lista de t
 
 ## Video About-the-Team
 
-**Video About-the-Team:** [https://youtu.be/5TD9vOI6m1M](https://youtu.be/5TD9vOI6m1M). El video presenta a los integrantes de Centinela Labs y el aporte de cada uno al proyecto SecurIoT.
+**Video About-the-Team:** [https://www.youtube.com/watch?v=_ZwNZ68G3gk](https://www.youtube.com/watch?v=_ZwNZ68G3gk). El video presenta a los integrantes de Centinela Labs y el aporte de cada uno al proyecto SecurIoT.
 
 ![About_the_Team](docs/assets/about-the-team-ss.png)
 
 ### Resumen por cada integrante:
 
-**Melina Santillan Alvarado (Inicio: 0:05):**
+**Matias Salcedo Champi (Inicio: 0:06):**
 
-Expone su trabajo en la sección 6.3.3 sobre la evaluación heurística de SECURIOT en los flujos principales de la homepage, la web y la aplicación móvil, cubriendo criterios de severidad, arquitectura de información y diseño inclusivo, junto con evidencias visuales y recomendaciones.
+Participa en el Sprint 3 en la organización y seguimiento del tablero de tareas, verificando avances y estados de actividades. Revisa el feed de la web app (imágenes de cámara, hora de actualización y contador de ocupación), el control de la app móvil y el estado de entrega de comandos, además de probar servicios en Swagger (respuestas HTTP 200), validar el despliegue final de la versión 1.1.0 (build 2) con Firebase App Distribution y monitorear repositorios mediante GitHub Insights.
 
-**Rommel Hurtado Balcazar (Inicio: 0:49):**
+**Juan Carlos Angulo Abud (Inicio: 0:54):**
 
-Detalla su participación en el Sprint 3 en planificación (meta del sprint de 19 story points en 3 historias de usuario y trabajo adicional surgido en el camino), documentación de endpoints de la Cloud API y Edge API, y documentación de CI/CD con GitHub Actions.
+Se presenta como líder técnico de Centinela Labs y responsable de la Cloud API (usuarios, zonas, dispositivos, alertas y pasarela de pagos simulada) para SecurloT. Detalla la integración de la web app, app móvil, Edge y firmware del ESP32, la automatización de pruebas y despliegues, llevar el video en vivo a la app móvil en el último sprint, la conexión de cámara física a la nube con alertas en web y móvil, el trabajo compartido con Rommel en cierre, planificación de documentación, servicios y despliegue, la integración de video y reconocimiento facial de Pietro, la organización por sprints y GitFlow, y su aprendizaje sobre delegar responsabilidades y componentes complejos desde el primer sprint.
 
-**Pietro Osores Marchese (Inicio: 1:45):**
+**Pietro Osores Marchese (Inicio: 2:16):**
 
-Explica su labor en el Edge y el sistema embebido en ESP32-CAM para Centinela Labs / SECURIOT, conectando firmware y hardware con el backend en la nube, probando modelos de IA para reconocimiento facial y participando en el registro de usuarios.
+Explica su aporte en Centinela Labs para esta entrega final de SecurloT enfocado en el perfeccionamiento de la aplicación móvil, el prototipo físico y el firmware, además de sumar funcionalidades a la aplicación web. Destaca el valor diferencial de seguridad de la solución y concluye resaltando el trabajo en equipo y el estudio previo realizado para construir el sistema.
 
-**Juan Carlos Angulo Abud (Inicio: 2:45):**
+**Rommel Hurtado Balcazar (Inicio: 3:20):**
 
-Se presenta como líder del equipo y responsable de la Cloud API (autenticación, zonas, dispositivos, alertas, facturación y pasarela simulada). Indica que integró los componentes (landing, web app, API en producción, embedded, mobile app con Firebase), probó el dispositivo en vivo con seguimiento facial y actualizaciones OTA, y produjo el video About the Product.
+Se presenta para la entrega final de Centinela Labs en el proyecto SecuriOT (Secur IoT) e indica que se encargó del desarrollo y gestión del Sprint 3, el sprint backlog, el seguimiento de cada mejora de entregas pasadas (incluyendo user flows C4) y la documentación del despliegue del sistema embebido, la aplicación móvil y la aplicación web.
 
-**Daniel Aquino Solorzano (Inicio: 3:36):**
+**Daniel Aquino Solorzano (Inicio: 4:17):**
 
-Describe su rol en la validación con usuarios reales: diseño de entrevistas de validación (6.3.1) con objetivos, preguntas y escenarios de prueba para el Vision Node, web y móvil, además del levantamiento y registro de cuatro entrevistas de validación (tres del segmento 1 sobre falsas alarmas, trazabilidad y evacuación, y una del segmento 2 sobre alertas, ergonomía móvil y campo).
+Explica que para esta entrega se encargó principalmente de realizar cinco entrevistas de validación faltantes con su registro en video y resumen detallado, agregar los enlaces de los videos de exposición de cada entrega, incluir capturas de los videos About the Team y About the Product junto con el resumen por participante del About the Team, adjuntar la captura de GitHub Insights de la última entrega y realizar correcciones menores en distintas secciones del informe.
 
-**Javier Nikaido Vargas (Inicio: 4:50):**
+**Javier Nikaido Vargas (Inicio: 4:49):**
 
-Resume su aporte en investigación de usuarios, desarrollo de mockups de alta fidelidad, diagramas de flujo, entrevistas y validaciones de usuario para detectar oportunidades de mejora.
+Comenta su participación en la investigación de usuarios (entrevistas y análisis del segmento objetivo), el diseño de mockups de alta fidelidad para interfaces web y móviles, y los diagramas de flujo. Añade que en la etapa final mejoró los flujos de notificación, monitoreo y gestión de alertas según las observaciones del profesor, y destaca su crecimiento en diseño UI/UX, documentación, comunicación y trabajo en equipo por sprint.
 
-**Matias Salcedo Champi (Inicio: 5:20):**
+**Melina Santillan Alvarado (Inicio: 5:42):**
 
-Comenta su trayectoria desde la definición del producto, coordinación de la landing page y consolidación de evidencias en los Sprints 1 y 2, trabajando con ABET Student Outcome 5, GitFlow y pull requests para mantener la trazabilidad entre planificación, código y pruebas.
-
-
+Indica que en la entrega final de SecuriOT mejoró la presentación del informe, organizó las evidencias del Sprint 3 y actualizó las conclusiones y recomendaciones de TB2 conforme a lo logrado con el prototipo final. Resalta el fortalecimiento de su capacidad para coordinar aportes de distintas áreas del proyecto y explicar con claridad qué se implementó y cómo se comprobó.
 
 
 <div style="page-break-after: always;"></div>
