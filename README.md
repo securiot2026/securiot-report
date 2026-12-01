@@ -5470,7 +5470,9 @@ La evaluación se basa en los recorridos y las evidencias visuales documentadas 
 
 ## 6.4. Video About-the-Product
 
-Esta sección contiene el video publicado, su guion y la lista de tomas.
+Esta sección contiene el video publicado de 3 minutos, su guion y la lista de tomas.
+
+![About_the_Product](docs/assets/about-the-product-ss.png)
 
 **Video About-the-Product:** [https://youtu.be/pE8DRYCYCKA](https://youtu.be/pE8DRYCYCKA). El video también está incrustado en la sección "Video" de la Landing Page (https://securiot-landing.juan-tech.com).
 
