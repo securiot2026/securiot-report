@@ -82,6 +82,8 @@
 | v1.46 | 30/11/2026 | Melina Santillan | Revisión de formato y enlaces, evidencias del Sprint 3 y cierre incremental de conclusiones, recomendaciones y Collaboration Insights para TB2. |
 | v1.47 | 30/11/2026 | Daniel Aquino | Incorporación de los enlaces a las exposiciones de AV1, TB1 y AV2, de los fotogramas de ambos videos About y de la captura de GitHub Insights de TB2. |
 | v1.48 | 30/11/2026 | Melina Santillan | Documentación del video continuo en Web y Android, sus pruebas y los PR de la versión final en el Sprint 3. |
+| v1.49 | 30/11/2026 | Rommel Hurtado | Actualización de las imágenes de los diagramas C4 de Context y Container (sección 4.1.3). |
+| v1.50 | 30/11/2026 | Juan Angulo | Contraste del informe con la plantilla del enunciado: diagrama System Landscape, niveles de encabezado, cifras de colaboración de TB2, hoja de estilos y script de exportación a PDF. |
 
 <div style="page-break-after: always;"></div>
 
@@ -217,7 +219,7 @@ El historial permite identificar quién incorporó cada cambio y cómo llegó a 
 
 Matias facilitó el acceso demo y confirmó el tablero de Trello y la fecha de planificación consignados. Las evidencias de AV2 reúnen capturas de colaboración, de la Landing Page y de la Web App. La comprobación de la Landing incluye español, inglés, vista móvil, menú, teclado y acceso al panel. La consulta autenticada de Trello confirmó diez historias por 53 SP, sin responsables asignados ni registro de horas; por eso las estimaciones se conservan como NR. Las capturas de Swagger, Landing y login integradas desde el PR #38 se complementan con las evidencias del montaje físico y modelado 3D, el registro y reconocimiento facial en Edge Console con ESP32-CAM, y las reglas y alertas en la Web App.
 
-## Sprint 2 y Sprint 3
+### Repositorios de código al corte de AV2 (14/11/2026)
 
 Las cifras de contribuidores cuentan la rama por defecto de cada repositorio.
 
@@ -259,11 +261,24 @@ El trabajo de TB2 se concentró en corregir los artefactos de las entregas anter
 
 ### Evidencia de integración y colaboración
 
-El [historial de `develop` del informe](https://github.com/securiot2026/securiot-report/compare/155b3ca...093a423) registra nueve commits sin contar merges entre el cierre de AV2 y el commit `093a423`. En ese corte, Daniel Aquino registró cuatro cambios, Melina Santillan cuatro y Javier Nikaido uno. La tabla de aportes también recoge el trabajo de preparación, integración y documentación que sustenta la entrega, con referencias a los repositorios de producto cuando corresponde.
+El [historial de `develop` del informe](https://github.com/securiot2026/securiot-report/compare/155b3ca...093a423) registra nueve commits sin contar merges entre el cierre de AV2 y el commit `093a423`. En ese corte, Daniel Aquino registró cuatro cambios, Melina Santillan cuatro y Javier Nikaido uno. Hasta el commit [`2bab018`](https://github.com/securiot2026/securiot-report/compare/155b3ca...2bab018) el total llegó a 17: Daniel Aquino suma nueve, Melina Santillan seis, Javier Nikaido uno y Rommel Hurtado uno. Juan Angulo incorporó después la revisión de plantilla registrada como v1.50. La tabla de aportes también recoge el trabajo de preparación, integración y documentación que sustenta la entrega, con referencias a los repositorios de producto cuando corresponde.
 
 ![GitHub Insights:TB2](docs/assets/tb2-github-insights.png)
 
 **Figura TB2-C1.** Captura de las últimas contribuciones al report y los colaboradores.
+
+### Repositorios al cierre de TB2 (30/11/2026)
+
+| Repositorio | Contribuidores según GitHub (commits) | Pull Requests integrados | Pull Requests abiertos |
+| --- | --- | --- | --- |
+| securiot-cloud-api | `Sve-nnN` 55, `Maximoff19` 1 | 10 | 0 |
+| securiot-web-app | `Sve-nnN` 62, `Maximoff19` 2 | 17 | 0 |
+| securiot-edge-api | `Sve-nnN` 42, `Maximoff19` 7, `DanielAquinoSolorzano` 1 | 7 | 0 |
+| securiot-embedded | `Sve-nnN` 49, `rommelDN` 2, `Maximoff19` 1 | 11 | 0 |
+| securiot-mobile-app | `Sve-nnN` 50, `Maximoff19` 2 | 11 | 0 |
+| securiot-landing | `Sve-nnN` 45 | 17 | 0 |
+
+En los repositorios de código, GitHub registra 73 Pull Requests integrados: 70 con autor `Sve-nnN` y 3 con autor `Maximoff19`.
 
 ### Evaluación y cierre
 
@@ -440,7 +455,7 @@ El equipo integró en el informe las correcciones de diseño, la validación con
 - [Anexos](#anexos)
   - [Anexo A. Síntesis estadística de las entrevistas de Needfinding](#anexo-a-síntesis-estadística-de-las-entrevistas-de-needfinding)
   - [Anexo B. Matriz de trazabilidad: hipótesis, hallazgos y requisitos](#anexo-b-matriz-de-trazabilidad-hipótesis-hallazgos-y-requisitos)
-  - [Anexo C. Riesgos y supuestos pendientes de validación](#anexo-c-riesgos-y-supuestos-pendientes-de-validación)
+  - [Anexo C. Riesgos, supuestos y plan de validación](#anexo-c-riesgos-supuestos-y-plan-de-validación)
   - [Anexo D. Individual Member Performance Report](#anexo-d-individual-member-performance-report)
   - [Anexo E. Videos de Exposiciones](#anexo-e-videos-de-exposiciones)
 
@@ -473,7 +488,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 |  | **Salcedo Champi, Matias Rodolfo**<br>**AV1**<br>Ordené el Product Backlog con estimación por Story Points y priorización por nivel de importancia, considerando épicas de monitoreo, zonas y accesos, alertas, trazabilidad, experiencia web/mobile, gestión multi-sede, Landing Page y Technical Stories. Además, desarrollé los User Journey Maps As-Is y Empathy Maps para representar la experiencia actual de los arquetipos definidos, tomando como base las entrevistas y los patrones detectados en los segmentos objetivo. Estas actividades ayudaron a que el equipo tuviera una referencia común para planificar la entrega y sustentar las decisiones de producto.<br><br>**TB1 – Sprint 1**<br>Organicé las evidencias del Sprint 1 en el informe y preparé la ejecución local de la Web App y la Cloud API con datos de prueba. Comprobé la consulta de zonas, el estado de los dispositivos y la visualización de alertas a partir de telemetría simulada. Grabé y publiqué el video de navegación, incorporando su enlace y una captura al informe. Estas actividades dejaron una demostración reproducible y facilitaron la revisión de los flujos implementados por el equipo.<br><br>**AV2 – Sprint 2**<br>Planifiqué el cierre de mis entregables (secciones 6.2.2.3, 6.2.2.4, 6.2.2.6 y Project Report Collaboration Insights) en una rama dedicada dentro del flujo GitFlow del equipo, estableciendo criterios claros de trazabilidad para no alterar fechas históricas ni atribuir como completadas tareas sin respaldo en Trello o en ejecución real. Verifiqué de forma sistemática la Landing Page (idiomas español/inglés, vista móvil 390 × 844, navegación por teclado y redirección Get started a la Web App) y documenté 8 capturas propias junto con 14 commits originales y el contraste de metadatos en GitHub. Al integrar las capturas y avances aportados por otros integrantes, aseguré que todo el equipo contara con un registro ordenado, verificable y coherente para la revisión del Sprint.<br><br>**TB2**<br>Organicé el backlog y la relación entre tareas y commits en el informe. Dejé capturas y resultados de ejecución reutilizados en la entrega final, entre ellos las vistas públicas de la Landing Page y las vistas de la Web App. |  |
 |  | **Santillan Alvarado, Melina Liz**<br>**AV1**<br>- Integró los hallazgos de las entrevistas aportadas por el equipo en las User Personas y la User Task Matrix.<br>- Organizó las tareas de los tres arquetipos por frecuencia e importancia para completar la sección 2.3.2.<br>- Consolidó en la sección 2.5 los términos del dominio identificados en entrevistas, reglas de negocio y bounded contexts.<br><br>**TB1**<br>Planifiqué y completé las secciones 5.1 y 5.2 en entregas separadas y verificables. Organicé los recursos visuales del capítulo V, documenté las decisiones mediante tablas y ejemplos, contrasté el contenido con las instrucciones del proyecto y registré cada bloque en commits independientes, facilitando que el equipo pudiera utilizar estas definiciones en los wireframes, mock-ups, prototipos y demás componentes del TB1.<br><br>**AV2**<br>- Organicé las evidencias de la Landing Page, la Web App y la Mobile App según la ficha de evaluación establecida en el anexo.<br>- Estructuré la sección 6.3.3 y verifiqué la coherencia entre cada hallazgo, su evidencia visual, su severidad y su recomendación antes de integrarlos al informe.<br><br><br>**TB2**<br>Revisé el formato del informe y los enlaces de las entrevistas y del Sprint 3. Relacioné las tareas con sus commits y evidencias y añadí el cierre incremental de conclusiones y recomendaciones de TB2. |  |
 
-**Datos de GitHub para el Student Outcome 5.** En los repositorios de código se integraron 66 Pull Requests, todos de la cuenta `Sve-nnN` (Juan Angulo). En el repositorio del informe se integraron 50 Pull Requests y siete cuentas tienen commits (de 9 a 49 cada una). Estas cifras describen participación en GitHub y no valoran la calidad de los aportes. Detalle en la sección "Project Report Collaboration Insights" y en el Anexo D.
+**Datos de GitHub para el Student Outcome 5 (corte del 30/11/2026).** En los repositorios de código GitHub registra 73 Pull Requests integrados: 70 de la cuenta `Sve-nnN` (Juan Angulo) y 3 de la cuenta `Maximoff19` (Pietro Osores). En el repositorio del informe, siete cuentas tienen commits. Estas cifras describen participación en GitHub y no valoran la calidad de los aportes. Detalle en la sección "Project Report Collaboration Insights" y en el Anexo D.
 
 <div style="page-break-after: always;"></div>
 
@@ -1955,7 +1970,7 @@ El modelado de mensajes conecta los resultados del EventStorming con los límite
 El administrador primero obtiene una identidad autenticada. Esa identidad, publicada dentro del JWT, habilita la creación de una zona propia y el registro de un dispositivo. Gestión de Zonas y Dispositivos conserva el ownership y emite la clave que luego identifica al dispositivo físico.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A1[Administrador de seguridad]
 
     subgraph IAM[Identidad y Acceso]
@@ -1989,7 +2004,7 @@ flowchart LR
 El ESP32 envía una lectura o un frame candidato, pero no decide si existe una intrusión. Detección y Relay de Borde procesa la observación, aplica el debounce y calcula la respuesta local. Toda observación se bufferiza como una lectura; las acciones de puerta solo se solicitan cuando la detección alcanza el umbral configurado y el cooldown del dispositivo lo permite.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A2[ESP32 Vision Node]
 
     subgraph EDGE[Detección y Relay de Borde]
@@ -2027,7 +2042,7 @@ flowchart LR
 El scheduler del Edge intenta entregar cada lectura pendiente usando el contrato de telemetría de la nube y la `apiKey` emitida por Gestión de Zonas y Dispositivos. Si la entrega falla, la lectura permanece en SQLite y una política de backoff programa el siguiente intento. Cuando la Cloud API la acepta, Monitoreo y Alertas la registra de forma idempotente y evalúa sus reglas. Una lectura riesgosa genera como máximo una alerta gracias a la unicidad de `reading_id`.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A3[Scheduler del Edge]
 
     subgraph EDGE2[Detección y Relay de Borde]
@@ -2130,7 +2145,7 @@ Los siguientes diagramas siguen el modelo C4 (Brown, s. f.) y se generan exclusi
 
 #### 4.1.3.1. Software Architecture System Landscape Diagram
 
-![C4 System Landscape diagram](docs/architecture/diagrams/SystemContextDiagram.png)
+![C4 System Landscape diagram](docs/architecture/diagrams/system-landscape.png)
 
 La plataforma incorpora un único sistema externo: la **pasarela de pago (simulada)**, que representa a un procesador de pagos real y que en el proyecto del curso se simula dentro de la Cloud API; no hay otros terceros (SMS o email) en el alcance actual. El Vision Node aparece como hardware externo que intercambia señales con la plataforma a través de su firmware; las aplicaciones y los almacenes se detallan en el nivel de contenedores. La Landing Page es un sitio informativo aislado, sin llamadas a la API.
 
@@ -2200,11 +2215,11 @@ Los cuerpos de request se validan con DTOs de `class-validator` (`CreateReadingD
 
 #### 4.2.1.6. Bounded Context Software Architecture Code Level Diagrams
 
-#### 4.2.1.6.1. Bounded Context Domain Layer Class Diagrams
+##### 4.2.1.6.1. Bounded Context Domain Layer Class Diagrams
 
 ![Structurizr Monitoring and Alerts class diagram](docs/architecture/diagrams/monitoring-classes.png)
 
-#### 4.2.1.6.2. Bounded Context Database Design Diagram
+##### 4.2.1.6.2. Bounded Context Database Design Diagram
 
 ![Structurizr Monitoring and Alerts database diagram](docs/architecture/diagrams/monitoring-database.png)
 
@@ -2246,13 +2261,13 @@ El único controller (`AuthController`) fuerza `200 OK` en la respuesta del logi
 
 #### 4.2.2.6. Bounded Context Software Architecture Code Level Diagrams
 
-#### 4.2.2.6.1. Bounded Context Domain Layer Class Diagrams
+##### 4.2.2.6.1. Bounded Context Domain Layer Class Diagrams
 
 ![Structurizr Identity and Access class diagram](docs/architecture/diagrams/identity-classes.png)
 
 `User` no tiene relaciones de asociación de TypeORM hacia `Device` o `Zone`; no se incluyen en el diagrama porque compartir la misma base de datos no crea una relación de dominio ni una FK explícita en `User`.
 
-#### 4.2.2.6.2. Bounded Context Database Design Diagram
+##### 4.2.2.6.2. Bounded Context Database Design Diagram
 
 ![Structurizr Identity and Access database diagram](docs/architecture/diagrams/identity-database.png)
 
@@ -2303,11 +2318,11 @@ Todos protegidos por `JwtAuthGuard` (contexto Identidad y Acceso) y documentados
 
 #### 4.2.3.6. Bounded Context Software Architecture Code Level Diagrams
 
-#### 4.2.3.6.1. Bounded Context Domain Layer Class Diagrams
+##### 4.2.3.6.1. Bounded Context Domain Layer Class Diagrams
 
 ![Structurizr Zone and Device Management class diagram](docs/architecture/diagrams/zones-devices-classes.png)
 
-#### 4.2.3.6.2. Bounded Context Database Design Diagram
+##### 4.2.3.6.2. Bounded Context Database Design Diagram
 
 ![Structurizr Zone and Device Management database diagram](docs/architecture/diagrams/zones-devices-database.png)
 
@@ -2352,11 +2367,11 @@ El cliente de los endpoints `/ingest` y `/frames` es la **Embedded Application**
 
 #### 4.2.4.6. Bounded Context Software Architecture Code Level Diagrams
 
-#### 4.2.4.6.1. Bounded Context Domain Layer Class Diagrams
+##### 4.2.4.6.1. Bounded Context Domain Layer Class Diagrams
 
 ![Structurizr Edge Detection and Relay class diagram](docs/architecture/diagrams/edge-classes.png)
 
-#### 4.2.4.6.2. Bounded Context Database Design Diagram
+##### 4.2.4.6.2. Bounded Context Database Design Diagram
 
 ![Structurizr Edge Detection and Relay database diagram](docs/architecture/diagrams/edge-database.png)
 
@@ -2397,11 +2412,11 @@ Este contexto de soporte permite que el cliente consulte los planes, contrate un
 
 #### 4.2.5.6. Bounded Context Software Architecture Code Level Diagrams
 
-#### 4.2.5.6.1. Bounded Context Domain Layer Class Diagrams
+##### 4.2.5.6.1. Bounded Context Domain Layer Class Diagrams
 
 ![Structurizr Billing and Subscriptions class diagram](docs/architecture/diagrams/billing-classes.png)
 
-#### 4.2.5.6.2. Bounded Context Database Design Diagram
+##### 4.2.5.6.2. Bounded Context Database Design Diagram
 
 ![Structurizr Billing and Subscriptions database diagram](docs/architecture/diagrams/billing-database.png)
 
@@ -5624,7 +5639,7 @@ Explica su labor en el Edge y el sistema embebido en ESP32-CAM para Centinela La
 
 Se presenta como líder del equipo y responsable de la Cloud API (autenticación, zonas, dispositivos, alertas, facturación y pasarela simulada). Indica que integró los componentes (landing, web app, API en producción, embedded, mobile app con Firebase), probó el dispositivo en vivo con seguimiento facial y actualizaciones OTA, y produjo el video About the Product.
 
-**Daniel Aquino Solorzano(Inicio: 3:36):**
+**Daniel Aquino Solorzano (Inicio: 3:36):**
 
 Describe su rol en la validación con usuarios reales: diseño de entrevistas de validación (6.3.1) con objetivos, preguntas y escenarios de prueba para el Vision Node, web y móvil, además del levantamiento y registro de cuatro entrevistas de validación (tres del segmento 1 sobre falsas alarmas, trazabilidad y evacuación, y una del segmento 2 sobre alertas, ergonomía móvil y campo).
 
@@ -5700,7 +5715,7 @@ La numeración de épicas sigue el patrón del Product Backlog (EP-0n correspond
 
 <div style="page-break-after: always;"></div>
 
-## Anexo C. Riesgos y supuestos pendientes de validación
+## Anexo C. Riesgos, supuestos y plan de validación
 
 | Riesgo o supuesto | Origen | Mitigación propuesta | Cuándo validar |
 |---|---|---|---|
