@@ -3388,7 +3388,7 @@ Feature: US-08 Immediate intrusion notification
 
 El despliegue sigue la topología definida en el diagrama de despliegue C4 (sección 4.1.3.4): los productos públicos se alojan en infraestructura hospedada, el Edge API se ejecuta en la red local de cada sede y el Vision Node se conecta solo al Edge. Todos los servicios se empaquetan con Docker para que el despliegue sea reproducible desde cualquier repositorio.
 
-<p align="center"><img src="docs/architecture/diagrams/deployment.png" alt="Diagrama de despliegue C4 de SecurIoT" width="720"/></p>
+<p align="center"><img src="docs/architecture/diagrams/deployment-configuration.png" alt="Diagrama de despliegue C4 de SecurIoT" width="720"/></p>
 **Figura 6.1.** Software Architecture Deployment Diagram de SecurIoT. Fuente: elaboración propia con Structurizr.
 
 | Producto | Destino | Imagen / artefacto | URL pública |
