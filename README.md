@@ -197,7 +197,7 @@ El corte de este análisis es `e95359c`, integrado en `develop` el **14/11/2026*
 | rommelDN (Rommel Hurtado) | 4 | [Documentación de Sprint 3](https://github.com/securiot2026/securiot-report/commit/c92556d) e integración de PR #34. |
 | Juan Angulo | 5 | [Facturación y Suscripciones](https://github.com/securiot2026/securiot-report/commit/cfdf9430b2927152d4f0fcde95da71fb9b781a73). |
 
-El conteo usa la fecha de registro del commit y excluye merges. Incluye un squash de PR #34 y commits originales que siguen en el historial: representa registros de Git y no cambios únicos, horas ni calidad del aporte. Los integrantes sin registros en ese intervalo no se califican como inactivos; sus tareas de coordinación, prueba y validación requieren evidencias propias. Los cambios de esta rama de Matias se preparan después del corte y no se incluyen en esos números.
+El conteo usa la fecha de registro del commit y excluye merges. Incluye un squash de PR #34 y commits originales que siguen en el historial: representa registros de Git y no cambios únicos, horas ni calidad del aporte. Los integrantes sin registros en ese intervalo no se califican como inactivos; sus tareas de coordinación, prueba y validación requieren evidencias propias. Los cambios de Matias Salcedo posteriores al corte se excluyen del conteo.
 
 ### Capturas actuales de GitHub Insights
 
@@ -209,13 +209,13 @@ Las siguientes capturas se obtuvieron el **14/11/2026** en [Insights → Contrib
 
 ![GitHub Insights: contribuciones de integrantes, incluida matiAAsc](docs/assets/chapter6/av2-report-contributors-members.jpg)
 
-*Figura AV2-C2. Detalle acumulado de contribuciones. La tarjeta de `matiAAsc` muestra 11 commits en el periodo de la vista, anteriores a la integración de esta rama.*
+*Figura AV2-C2. Detalle acumulado de contribuciones. La tarjeta de `matiAAsc` muestra 11 commits en el periodo de la vista, según el periodo de la captura.*
 
 ### Evaluación y cierre de la colaboración
 
-El historial permite identificar quién incorporó cada cambio y cómo llegó a `develop`. La revisión del Sprint 2 relacionó trece tareas con catorce commits de cuatro componentes; los catorce registros corresponden a Juan Angulo. La distribución de responsabilidades de AV2 debe contrastarse con las contribuciones de código y los materiales de cada responsable antes del cierre.
+El historial permite identificar quién incorporó cada cambio y cómo llegó a `develop`. La revisión del Sprint 2 relacionó trece tareas con catorce commits de cuatro componentes; los catorce registros corresponden a Juan Angulo. Las responsabilidades de AV2 se documentan junto con las contribuciones de código y los materiales de ejecución.
 
-Matias facilitó el acceso demo y confirmó el tablero de Trello y la fecha de planificación consignados. Esta rama reúne las capturas actuales de colaboración y de la Landing, y documenta las vistas disponibles de la Web App. La comprobación de la Landing incluye español, inglés, vista móvil, menú, teclado y acceso al panel. La consulta autenticada de Trello confirmó diez historias por 53 SP, sin responsables asignados ni registro de horas; por eso las estimaciones se conservan como NR. Las capturas de Swagger, Landing y login integradas desde el PR #38 se complementan con las evidencias del montaje físico y modelado 3D, el registro y reconocimiento facial en Edge Console con ESP32-CAM, y las reglas y alertas en la Web App.
+Matias facilitó el acceso demo y confirmó el tablero de Trello y la fecha de planificación consignados. Las evidencias de AV2 reúnen capturas de colaboración, de la Landing Page y de la Web App. La comprobación de la Landing incluye español, inglés, vista móvil, menú, teclado y acceso al panel. La consulta autenticada de Trello confirmó diez historias por 53 SP, sin responsables asignados ni registro de horas; por eso las estimaciones se conservan como NR. Las capturas de Swagger, Landing y login integradas desde el PR #38 se complementan con las evidencias del montaje físico y modelado 3D, el registro y reconocimiento facial en Edge Console con ESP32-CAM, y las reglas y alertas en la Web App.
 
 ## Sprint 2 y Sprint 3
 
@@ -4333,7 +4333,7 @@ La publicación se observó directamente. Además, el HTML público de `index.ht
 
 *Figura 6.2.2.6-8. La versión actual presenta Basic, Standard y Plus y señala que la pasarela es simulada. La cuenta no tiene suscripción activa. Se comprobó la visualización; no se efectuó checkout ni se demostró una autorización de pago.*
 
-**Evidencias añadidas por el equipo (PR #38).** El 14/11/2026 se integraron capturas de Swagger, la Landing y el acceso público a la Web App. Las de Swagger se conservan en 6.2.2.7; las vistas autenticadas recopiladas en esta rama complementan la siguiente captura pública.
+**Evidencias añadidas por el equipo (PR #38).** El 14/11/2026 se integraron capturas de Swagger, la Landing y el acceso público a la Web App. Las capturas de Swagger se presentan en 6.2.2.7. Esta sección reúne las vistas públicas y autenticadas de la Web App.
 
 ![Inicio de sesión de la Web App incorporado por el equipo](docs/assets/chapter6/sprint3-webapp-login.png)
 
@@ -4341,9 +4341,9 @@ La publicación se observó directamente. Además, el HTML público de `index.ht
 
 **Resultado en hardware físico reportado por el líder.** El líder del equipo verificó sobre el ESP32-CAM físico lo siguiente: aprovisionamiento con el QR de configuración, actualización OTA, detección de personas con deltas de pan y tilt, detección de rostros, feed en vivo en la Web App y estado en línea del dispositivo. La captura del dispositivo cada 100 ms rinde cerca de 2,5 cuadros por segundo de extremo a extremo con YOLO y ArcFace corriendo en una computadora portátil. Un conflicto de temporizadores hacía que los servos apagaran la cámara, y el commit `28b3142` lo resolvió al mover el reloj de la cámara al temporizador LEDC 3.
 
-Este resultado se conserva como declaración de Juan Angulo en el [PR #38](https://github.com/securiot2026/securiot-report/pull/38). No sustituye las capturas del montaje y del monitor serial, que aún no se adjuntaron, ni garantiza la disponibilidad de Edge en el momento de esta revisión. La referencia a Mobile de esa actualización remite a las capturas originales del Sprint 1 en 6.2.1.6; no se presentan como nuevas pruebas del Sprint 2.
+Juan Angulo registró los resultados de esta ejecución en el [PR #38](https://github.com/securiot2026/securiot-report/pull/38). La figura 6.2.2.6-10 muestra el montaje utilizado. Las capturas de la App Móvil se presentan en 6.2.1.6, correspondiente al Sprint 1.
 
-**Límite observado de la integración con Edge.** La configuración del dispositivo apunta a `https://edge-local.juan-tech.com`. La consulta pública devolvió un fallo de resolución del nombre de host (`curl: (6) Could not resolve host`), mientras que la documentación de Cloud respondió HTTP 200. El [proxy de dispositivos](https://github.com/securiot2026/securiot-cloud-api/blob/develop/src/devices/devices.service.ts) usa esa URL y la [guía del Edge](https://github.com/securiot2026/securiot-edge-api/blob/develop/docs/LOCAL_DEPLOYMENT.md) exige un túnel público hacia la máquina local. La evidencia identifica un bloqueo de conectividad/DNS de la dirección configurada; no permite confirmar el estado de la cámara ni la causa administrativa del fallo del túnel. Para la demostración completa se necesita restaurar una dirección Edge accesible desde Cloud.
+**Límite observado de la integración con Edge.** La configuración del dispositivo apunta a `https://edge-local.juan-tech.com`. La consulta pública devolvió un fallo de resolución del nombre de host (`curl: (6) Could not resolve host`), mientras que la documentación de Cloud respondió HTTP 200. El [proxy de dispositivos](https://github.com/securiot2026/securiot-cloud-api/blob/develop/src/devices/devices.service.ts) usa esa URL y la [guía del Edge](https://github.com/securiot2026/securiot-edge-api/blob/develop/docs/LOCAL_DEPLOYMENT.md) exige un túnel público hacia la máquina local. El resultado corresponde al estado de conectividad observado durante la revisión. Una demostración desde Cloud requiere una dirección Edge accesible.
 
 **Evidencias de montaje físico, Edge Console, reglas y alertas incorporadas.** Además de las capturas previas, se incorporaron las evidencias visuales del prototipo físico y su modelado 3D, el registro y reconocimiento facial en la consola local de Edge con el ESP32-CAM, y la gestión de reglas y alertas en la Web App.
 
@@ -5591,7 +5591,7 @@ Esta sección contiene el video publicado de 3 minutos, su guion y la lista de t
 
 10. Corregir los cuatro hallazgos de la evaluación heurística: agregar a la Landing Page una acción visible para solicitar una demostración, traducir los mensajes de alerta según el idioma seleccionado, ofrecer la recuperación de contraseña en el estado de error móvil y etiquetar cada filtro de alertas.
 
-11. Completar la evidencia que todavía falta: capturas autenticadas de la Web App y de la App Móvil, registro de horas por tarea y pruebas de usabilidad con usuarios reales en campo.
+11. Registrar los tiempos de trabajo por tarea y documentar con capturas los recorridos autenticados de la Web App y la App Móvil durante las pruebas de usabilidad en campo.
 
 
 12. **Validar en campo la versión final.** Usar el prototipo ejecutable en una instalación real con participantes de los tres segmentos y un teléfono Android. Medir el tiempo desde la detección hasta la atención, las falsas alarmas y la recuperación tras una desconexión. Comparar los resultados con el proceso actual.
